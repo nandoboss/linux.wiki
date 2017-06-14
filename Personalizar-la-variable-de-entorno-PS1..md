@@ -66,6 +66,8 @@ inserting a number of backslash-escaped special characters that are decoded as f
 \\     a backslash
 \[     begin a sequence of non-printing characters, which could be used to embed  a  terminal  control sequence into the prompt
 \]     end a sequence of non-printing characters`
+
 Para generar el código base de la variable de entorno PS1 podemos utilizar los siguientes sitios web:
 http://bashrcgenerator.com/
+
 http://ezprompt.net/
