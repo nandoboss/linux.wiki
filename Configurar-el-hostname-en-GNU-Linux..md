@@ -1,6 +1,6 @@
 # ¿Qué es un host?
 
-Un host es cualquier equipo que esta conectado a la red y tiene asignado una dirección IP.
+Un host es cualquier equipo que está conectado a la red y que tiene asignada una dirección IP.
 
 ## ¿Qué es el hostname?
 
