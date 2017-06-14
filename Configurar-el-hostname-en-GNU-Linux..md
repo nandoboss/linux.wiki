@@ -30,6 +30,6 @@ Reiniciamos la red:
 
 `sudo service network restart`
 
-## Cambiar el hostname de forma permanente en CentOS7 mediante systemd:
+## Cambiar el hostname de forma permanente en CentOS 7 mediante systemd:
 
 En CentOS 7 el cambio del hostname es algo diferente que en Debian 8 o Ubuntu Server.
