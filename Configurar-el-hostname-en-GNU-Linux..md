@@ -22,4 +22,4 @@ Reiniciamos la red:
 
 `sudo service network restart`
 
-Cambiar el hostname de forma permanente en Debian:
+## Cambiar el hostname de forma permanente en CentOS:
