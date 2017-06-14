@@ -1,10 +1,14 @@
 ## Hay varias maneras para ver el hostname en GNU/Linux:
 
-hostname
-hostname -f
-uname -n
-cat /proc/sys/kernel/hostname
-sysctl kernel.hostname
+`hostname`
+
+`hostname -f`
+
+`uname -n`
+
+`cat /proc/sys/kernel/hostname`
+
+`sysctl kernel.hostname`
 
 ## Cambiar el hostname de forma permanente en Debian y en Ubuntu Server:
 
