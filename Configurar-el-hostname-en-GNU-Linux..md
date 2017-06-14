@@ -12,7 +12,7 @@
 
 ## Cambiar el hostname de forma permanente en Debian y en Ubuntu Server:
 
-Abrimos el siguiente archivo con el editor de texto Vi, entramos en modo INSTER pulsando la tecla “i” y editamos el archivo:
+Abrimos el siguiente archivo con el editor de textos Vi, entramos en modo INSTER pulsando la tecla “i” y editamos el archivo:
 
 `sudo vi /etc/hostname`
 
