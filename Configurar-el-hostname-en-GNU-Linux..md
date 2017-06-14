@@ -8,7 +8,7 @@ Hostname es el programa que se utiliza para establecer o mostrar el nombre del h
 
 ## ¿Qué es un nombre de dominio completo o (FQDN)?
 
-**¿Qué es un PTR, o inversa, y para qué sirven?**
+## ¿Qué es un registro PTR, o inversa "rDNS", y para qué sirven?
 
 ## Hay varias maneras para ver el hostname en GNU/Linux:
 
