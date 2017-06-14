@@ -4,7 +4,7 @@ Un host es cualquier equipo que está conectado a la red y que tiene asignada un
 
 ## ¿Qué es el hostname?
 
-Hostname es el programa que se utiliza para establecer o mostrar el nombre del host, dominio o nodo del sistema. Estos nombres son utilizados por muchos de los programas de red para identificar la máquina. El nombre de dominio también es utilizado por NIS / YP.
+Hostname es el programa que se utiliza para establecer o mostrar el nombre del host, dominio o nodo del sistema. Estos nombres son utilizados por muchos de los programas de red para identificar la máquina. El nombre de dominio también es utilizado por NIS/YP.
 
 ## Hay varias maneras para ver el hostname en GNU/Linux:
 
