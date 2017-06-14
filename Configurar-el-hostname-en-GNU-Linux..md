@@ -10,8 +10,6 @@ Hostname es el programa que se utiliza para establecer o mostrar el nombre del h
 
 `hostname`
 
-`hostname -f`
-
 `uname -n`
 
 `cat /proc/sys/kernel/hostname`
