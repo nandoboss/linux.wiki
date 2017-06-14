@@ -32,4 +32,4 @@ Reiniciamos la red:
 
 ## Cambiar el hostname de forma permanente en CentOS 7 mediante systemd:
 
-En CentOS 7 el cambio del hostname es algo diferente que en Debian 8 o Ubuntu Server.
+Para poder cambiar el hostname de forma permanente en CentOS 7, el cambio del hostname es algo diferente que en Debian 8 o Ubuntu Server.
