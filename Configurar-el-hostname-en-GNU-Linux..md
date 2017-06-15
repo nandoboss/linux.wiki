@@ -24,6 +24,8 @@ Hostname es el programa que se utiliza para establecer o mostrar el nombre del h
 
 `sysctl kernel.hostname`
 
+## En servidores llanos o sin panel de control:
+
 ## Cambiar el hostname de forma permanente en Debian y en Ubuntu Server:
 
 Tanto en Debian como en Ubuntu Server el hostname se configura de la misma forma. Puesto que Ubuntu Server es un derivado de Debian. Si sabemos configurar el hostname en Debian, también lo sabremos configurar en un Ubuntu Server.
@@ -41,6 +43,8 @@ Reiniciamos la red:
 ## Cambiar el hostname de forma permanente en CentOS 7 mediante systemd:
 
 Para poder cambiar el hostname de forma permanente en CentOS 7, el cambio del hostname es algo diferente que en Debian 8 o Ubuntu Server.
+
+## En servidores no llanos con panel de control:
 
 ## Cómo cambiar su nombre de host en cPanel/WHM:
 Nota:
