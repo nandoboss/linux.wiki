@@ -52,9 +52,15 @@ A continuación pulsamos la tecla ESC para salir del modo INSERT del editor Vi y
 
 ### Mediante systemd en Debian:
 
+Paso 1:
+
 `hostnamectl set-hostname mymachine`
 
-Dicha herramienta depende de dbus. Así que asegúrese de instalar dbus primero en el sistema.
+NOTA: Dicha herramienta depende de dbus. Así que asegúrese de instalar dbus primero en el sistema.
+
+Paso 2: Reiniciar la red.
+
+**sudo service network restart**
 
 ## Cambiar el hostname de forma permanente en CentOS 7 mediante systemd:
 
