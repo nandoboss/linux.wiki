@@ -42,8 +42,9 @@ Reiniciamos la red:
 
 Para poder cambiar el hostname de forma permanente en CentOS 7, el cambio del hostname es algo diferente que en Debian 8 o Ubuntu Server.
 
-## Cómo cambiar su nombre de host en cPanel/WHM
+## Cómo cambiar su nombre de host en cPanel/WHM:
 Nota:
+
 Siempre que cambie el nombre de host del servidor, debe utilizar uno de los métodos siguientes:
 
 Enter the new hostname in the **Setup Networking** section of WHM's **Initial Setup Wizard** interface.
