@@ -63,7 +63,7 @@ Call WHM API 1's sethostname function.
 
 Run the `/usr/local/cpanel/bin/set_hostname` utility as the root user.
 
-## Ejemplo de cómo cambiar el hostname en cPanel/WHM:
+### Ejemplo de cómo cambiar el hostname en cPanel/WHM:
 
 `su root`
 
