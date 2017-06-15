@@ -1,6 +1,6 @@
 Puede ser que ha veces no nos venga configurado el hostname correctamente en nuestra máquina. Esto normalmente suele pasar cuando alquilamos un vps/vds o un servidor dedicado no administrado. El hostname por defecto viene sin configurar y hay que proceder a configurarlo adecuadamente y de forma permanente.
 
-En este tutorial se enseña a configurar el hostname en GNU/Linux de forma permanente, tanto en servidores llanos, es decir, en servidores sin ningún tipo de panel de control y en servidores con los siguientes paneles de control: cPanel/WHM, Plesk y DirectAdmin.
+En este tutorial se enseña a configurar el hostname en GNU/Linux de forma permanente, tanto en servidores llanos, es decir, en servidores sin ningún tipo de panel de control instalado y en servidores que vengan con los siguientes paneles de control: cPanel/WHM, Plesk y DirectAdmin.
  
 # ¿Qué es un host?
 
