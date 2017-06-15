@@ -58,9 +58,9 @@ Paso 1:
 
 NOTA: Dicha herramienta depende de dbus. Así que asegúrese de instalar dbus primero en el sistema.
 
-Paso 2: Reiniciar la red.
+### Paso 2: Reiniciar la red.
 
-**sudo service network restart**
+`sudo service network restart`
 
 ## Cambiar el hostname de forma permanente en CentOS 7 mediante systemd:
 
@@ -109,3 +109,4 @@ Este método garantiza que se produzcan todos los cambios necesarios en el siste
 Fuente:
 
 https://documentation.cpanel.net/display/ALD/The+set_hostname+Utility
+https://wiki.debian.org/HowTo/ChangeHostname
