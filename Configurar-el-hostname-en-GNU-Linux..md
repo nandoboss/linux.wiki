@@ -1,3 +1,5 @@
+Puede ser que ha veces no venga configurado el hostname correctamente en nuestra máquina. Esto normalmente suele pasar cuando alquilamos un vps/vds o un servidor dedicado no administrado. El hostname por defecto viene sin configurar.
+
 # ¿Qué es un host?
 
 Un host es cualquier equipo que está conectado a la red y que tiene asignada una dirección IP.
@@ -39,3 +41,12 @@ Reiniciamos la red:
 ## Cambiar el hostname de forma permanente en CentOS 7 mediante systemd:
 
 Para poder cambiar el hostname de forma permanente en CentOS 7, el cambio del hostname es algo diferente que en Debian 8 o Ubuntu Server.
+
+## Cambiar el hostname en cPanel:
+
+Enter the new hostname in the Setup Networking section of WHM's Initial Setup Wizard interface.
+Use WHM's Change Hostname interface (Home >> Networking Setup >> Change Hostname).
+Call WHM API 1's sethostname function.
+Run the /usr/local/cpanel/bin/set_hostname utility as the root user.
+
+Estos métodos garantizan que se produzcan todos los cambios necesarios en el sistema y el servicio.
