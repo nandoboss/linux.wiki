@@ -1,4 +1,4 @@
-Puede ser que ha veces no venga configurado el hostname correctamente en nuestra máquina. Esto normalmente suele pasar cuando alquilamos un vps/vds o un servidor dedicado no administrado. El hostname por defecto viene sin configurar.
+Puede ser que ha veces no venga configurado el hostname correctamente en nuestra máquina. Esto normalmente suele pasar cuando alquilamos un vps/vds o un servidor dedicado no administrado. El hostname por defecto viene sin configurar y hay que proceder a configurarlo.
 
 # ¿Qué es un host?
 
