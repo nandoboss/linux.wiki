@@ -67,7 +67,7 @@ Run the `/usr/local/cpanel/bin/set_hostname` utility as the root user.
 
 `su root`
 
-`/usr/local/cpanel/bin/set_hostname newhostname`
+`/usr/local/cpanel/bin/set_hostname hostname.example.com`
 
 Cuando usted ejecuta este comando, la utilidad set_hostname realiza las siguientes acciones en cPanel/WHM:
 
