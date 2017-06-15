@@ -69,9 +69,9 @@ Run the `/usr/local/cpanel/bin/set_hostname` utility as the root user.
 
 `/usr/local/cpanel/bin/set_hostname newhostname`
 
-Cuando usted ejecuta este comando, la utilidad set_hostname realiza las siguientes acciones:
+Cuando usted ejecuta este comando, la utilidad set_hostname realiza las siguientes acciones en cPanel/WHM:
 
-* Actualiza el nombre de host en el archivo / etc / sysconfig / network y en el kernel.
+* Actualiza el nombre de host en el archivo /etc/sysconfig/network y en el kernel.
 * Actualiza la configuración de Apache del servidor.
 * Actualiza la licencia de cPanel.
 * Actualiza cPHulk.
