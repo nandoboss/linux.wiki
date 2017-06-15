@@ -79,4 +79,4 @@ Cuando usted ejecuta este comando, la utilidad set_hostname realiza las siguient
 * Reconstruye la caché global de cPanel & WHM.
 * Actualiza los certificados SSL de FTP, Exim, Dovecot y cPanel.
 
-Estos métodos garantizan que se produzcan todos los cambios necesarios en el sistema y el servicio.
+Este método garantiza que se produzcan todos los cambios necesarios en el sistema y en los servicios.
