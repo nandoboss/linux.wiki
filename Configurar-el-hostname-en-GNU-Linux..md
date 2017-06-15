@@ -53,12 +53,14 @@ A continuación pulsamos la tecla ESC para salir del modo INSERT del editor Vi y
 ### Paso 4: 
 
 `invoke-rc.d hostname.sh start`
+
 `invoke-rc.d networking force-reload`
+
 `invoke-rc.d network-manager force-reload`
 
-### Paso 4:
+### Paso 5:
 
-Ejecutar el comando hostname para ver si después del reload de dichos scripts los cambios han surgido efecto.
+Ejecutar el comando `hostname` para ver si después del reload de dichos scripts los cambios han surgido efecto.
 
 ### Mediante systemd en Debian:
 
