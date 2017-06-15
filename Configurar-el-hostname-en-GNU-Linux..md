@@ -63,6 +63,8 @@ Call WHM API 1's sethostname function.
 
 Run the `/usr/local/cpanel/bin/set_hostname` utility as the root user.
 
+`su root`
+
 Ejemplo: `/usr/local/cpanel/bin/set_hostname newhostname` 
 
 Estos métodos garantizan que se produzcan todos los cambios necesarios en el sistema y el servicio.
