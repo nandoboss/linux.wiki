@@ -60,10 +60,6 @@ Enter the new hostname in the **Setup Networking** section of WHM's **Initial Se
 
 Use WHM's **Change Hostname** interface (Home >> Networking Setup >> Change Hostname).
 
-Call WHM API 1's sethostname function.
-
-Run the `/usr/local/cpanel/bin/set_hostname` utility as the root user.
-
 ### Ejemplo de cómo cambiar el hostname en cPanel/WHM mediante CLI:
 
 `su root`
