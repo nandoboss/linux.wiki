@@ -77,3 +77,13 @@ Cuando usted ejecuta este comando, la utilidad set_hostname realiza las siguient
 * Actualiza los certificados SSL de FTP, Exim, Dovecot y cPanel.
 
 Este método garantiza que se produzcan todos los cambios necesarios en el sistema y en los servicios.
+
+## ¿Cómo cambiar el hostname en Plesk?
+
+## ¿Cómo cambiar el hostname en DirectAdmin?
+
+## ¿Cómo cambiar el hostname en Webmin?
+
+## ¿Cómo cambiar el hostname en ISPConfig?
+
+## ¿Cómo cambiar el hostname en VestaCP?
