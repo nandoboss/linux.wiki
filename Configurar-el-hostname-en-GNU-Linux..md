@@ -34,13 +34,19 @@ Hostname es el programa que se utiliza para establecer o mostrar el nombre del h
 
 Tanto en Debian como en Ubuntu Server el hostname se configura de la misma forma. Puesto que Ubuntu Server es un derivado de Debian. Si sabemos configurar el hostname en Debian, también lo sabremos configurar en un Ubuntu Server.
 
+### Paso 1: Editamos el archivo /etc/hosts
+
 Abrimos el siguiente archivo con el editor de textos Vi, entramos en modo INSTER pulsando la tecla “i” y editamos el archivo:
 
 `sudo vi /etc/hostname`
 
 A continuación pulsamos la tecla ESC para salir del modo INSERT del editor Vi y guardamos los cambios con :wq!
 
-Reiniciamos la red:
+### Paso 2: Editamos el archivo /etc/hosts
+
+`sudo vi /etc/hosts`
+
+### Paso 3: Reiniciamos la red:
 
 `sudo service network restart`
 
@@ -89,4 +95,5 @@ Este método garantiza que se produzcan todos los cambios necesarios en el siste
 ## ¿Cómo cambiar el hostname en VestaCP?
 
 Fuente:
+
 https://documentation.cpanel.net/display/ALD/The+set_hostname+Utility
