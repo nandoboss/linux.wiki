@@ -87,3 +87,6 @@ Este método garantiza que se produzcan todos los cambios necesarios en el siste
 ## ¿Cómo cambiar el hostname en ISPConfig?
 
 ## ¿Cómo cambiar el hostname en VestaCP?
+
+Fuente:
+https://documentation.cpanel.net/display/ALD/The+set_hostname+Utility
