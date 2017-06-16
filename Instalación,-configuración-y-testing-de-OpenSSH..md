@@ -78,10 +78,6 @@ Checks
 
 `sudo service network restart`
 
-# Some simple steps that allow to improve security of your SSH server
-#
-# Usage: wget -q -O - https://raw.github.com/vitalk/serv-recipes/master/install/secure-ssh.sh | sh
-
 # disable remote root login
 sed -ie 's/#\?PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
 
