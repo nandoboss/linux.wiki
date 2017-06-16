@@ -82,24 +82,34 @@ No mostrar el banner:
 
 `sudo service network restart`
 
-# disable remote root login
-sed -ie 's/#\?PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config
+disable remote root login
 
-# disable password login
-sed -ie 's/#\?PasswordAuthentication yes/PasswordAuthentication no/' /etc/ssh/sshd_config
+`sed -ie 's/#\?PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
 
-# disable empty password login
-sed -ie 's/#\?PermitEmptyPasswords yes/PermitEmptyPasswords no/' /etc/ssh/sshd_config
+disable password login
 
-# enable PAM
-sed -ie 's/#\?UsePAM no/UsePAM yes/' /etc/ssh/sshd_config
+`sudo sed -ie 's/#\?PasswordAuthentication yes/PasswordAuthentication no/' /etc/ssh/sshd_config`
 
-# increase key strength, once your change this regenerate your SSH host keys
-sed -ie 's/#\?ServerKeyBits 768/ServerKeyBits 2048/' /etc/ssh/sshd_config
-service ssh restart
-rm -v /etc/ssh/ssh_host*
+disable empty password login
+
+`sudo sed -ie 's/#\?PermitEmptyPasswords yes/PermitEmptyPasswords no/' /etc/ssh/sshd_config`
+
+enable PAM
+
+`sudo sed -ie 's/#\?UsePAM no/UsePAM yes/' /etc/ssh/sshd_config`
+
+increase key strength, once your change this regenerate your SSH host keys
+
+`sudo sed -ie 's/#\?ServerKeyBits 768/ServerKeyBits 2048/' /etc/ssh/sshd_config`
+
+`sudo service ssh restart`
+
+`sudo rm -v /etc/ssh/ssh_host*`
+
 for t in rsa dsa; do
-    ssh-keygen -q -t $t -N '' -f /etc/ssh/ssh_host_${t}_key;
+
+ssh-keygen -q -t $t -N '' -f /etc/ssh/ssh_host_${t}_key;
+
 done
 
 ## Creación de llaves SSH
