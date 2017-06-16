@@ -68,11 +68,15 @@ Instalar fail2ban en Debian o Ubuntu Server.
 
 Instalar fail2ban en cPanel/WHM con CSF/LFD.
 
-Checks
+Ocultar información del paquete en OpenSSH:
+
+`sudo sed -i 's/PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
+
+Ver la versión de OpenSSH mediante nmap:
 
 `sudo nmap -sS -sV -P0 IP | grep ssh`
 
-`sudo sed -i 's/PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
+No mostrar el banner:
 
 `sudo echo 'DebianBanner no' &gt;&gt; /etc/ssh/sshd_config`
 
