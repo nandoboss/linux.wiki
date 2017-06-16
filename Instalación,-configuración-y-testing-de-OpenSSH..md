@@ -48,11 +48,15 @@ Para proceder a realizar el hardening a SSH lo primero de todo es hacer un backu
 
 Paso 3: Edición del archivo sshd_config.
 
-¿Puerto estándar o otro puerto?
-
 `vi /etc/ssh/sshd_config`
 
 `PermitRootLogin no`
+
+chroot
+
+¿Puerto estándar o otro puerto?
+
+Instalar fail2ban
 
 ## Creación de llaves SSH
 
