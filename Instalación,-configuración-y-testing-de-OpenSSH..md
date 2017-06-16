@@ -22,9 +22,9 @@ O mediante aptitude:
 
 ## Hardening SSH
 
-Paso 1: Creación de un nuevo usuario "non-root".
-
 Para acceder remotamente a una máquina es recomendable crear un usuario sin permisos de root.
+
+Paso 1: Creación de un nuevo usuario "non-root".
 
 `adduser usuario`
 
