@@ -22,7 +22,7 @@ O mediante aptitude:
 
 Comprobar si se ha instalado:
 
-`sudo ps -aux | grep ssh`
+`sudo ps -aef | grep ssh `
 
 Comprobar la versión de OpenSSH:
 
@@ -76,7 +76,7 @@ Por defecto OpenSSH crea las llaves con el algoritmo **ECDSA**. Para lograr una 
 
 Asignación de los permisos:
 
-`chmod 700 ~/.ssh`
+`chmod 600 ~/.ssh`
 
 `chmod 600 ~/.ssh/config `
 
