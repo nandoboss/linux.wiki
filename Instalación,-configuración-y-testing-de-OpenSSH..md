@@ -56,7 +56,9 @@ chroot
 
 ¿Puerto estándar o otro puerto?
 
-Instalar fail2ban
+Instalar fail2ban en Debian o Ubuntu Server.
+
+Instalar fail2ban en cPanel/WHM con CSF/LFD.
 
 ## Creación de llaves SSH
 
