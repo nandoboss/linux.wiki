@@ -18,7 +18,7 @@ Paso 1: Backup, backup y más backup!
 
 Para proceder a realizar el hardening a SSH lo primero de todo es hacer un backup a su archivo de configuración.
 
-cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup
+`cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup`
 
 Paso 2: Editar el archivo sshd_config.
 
