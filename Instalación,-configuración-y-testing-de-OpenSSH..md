@@ -133,3 +133,9 @@ Asignación de los permisos:
 Comprobar la conexión mediante telnet:
 
 `echo quit | telnet IP 22 2>/dev/null | grep Connected`
+
+Fuente:
+
+https://raw.githubusercontent.com/vitalk/serv-recipes/master/install/secure-ssh.sh
+
+
