@@ -23,3 +23,7 @@ cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup
 Paso 2: 
 
 ## Creación de llaves SSH
+
+Por defecto OpenSSH crea las llaves con el algoritmo ECDSA. Para lograr una mayor seguridad es recomendable el uso del algoritmo Diffie-Hellman.
+
+ssh-keygen 
