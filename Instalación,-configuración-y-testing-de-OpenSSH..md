@@ -75,3 +75,5 @@ Asignación de los permisos:
 `chmod 600 ~/.ssh/authorized_keys`
 
 ## Testing SSH
+
+`ssh -p 2220 usuario@ipv4`
