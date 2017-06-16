@@ -22,6 +22,14 @@ O mediante aptitude:
 
 ## Hardening SSH
 
+Para acceder remotamente a una máquina es recomendable crear un usuario sin permisos de root.
+
+`adduser usuario`
+
+`adduser usuario sudo`
+
+`chmod -R 700 /home/usuario`
+
 Paso 1: Backup, backup y más backup!
 
 Para proceder a realizar el hardening a SSH lo primero de todo es hacer un backup a su archivo de configuración.
