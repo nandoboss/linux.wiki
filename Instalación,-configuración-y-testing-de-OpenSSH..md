@@ -20,7 +20,11 @@ Para proceder a realizar el hardening a SSH lo primero de todo es hacer un backu
 
 cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup
 
-Paso 2: 
+Paso 2: Editar el archivo sshd_config.
+
+`vi /etc/ssh/sshd_config`
+
+PermitRootLogin no
 
 ## Creación de llaves SSH
 
