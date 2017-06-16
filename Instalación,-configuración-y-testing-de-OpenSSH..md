@@ -1,5 +1,13 @@
 # Tutorial de OpenSSH
 
+Para medir la fortaleza de tus contraseñas puedes usar los siguientes sitios online:
+
+https://howsecureismypassword.net o http://www.passwordmeter.com
+
+Para gestionar los passwords te recomiendo la aplicación de Llaveros en macOS o KeePass en Windows.
+
+Para conectarte remotamente a tu máquina desde macOS puedes usar el programa iTerm2 o la misma Terminal. En Windows puedes usar el programa PuTTY.
+
 ## Instalar SSH
 
 En caso de que no se encuentre SSH instalado en el OS, procedemos a su instalación:
