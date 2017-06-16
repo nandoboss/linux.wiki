@@ -56,7 +56,7 @@ chroot
 
 ¿Puerto estándar o otro puerto?
 
-Por defecto SSH utiliza el puerto número 22. Los piratas informáticos o los crackers crean boots automatizados y los lanzan aleatoriamente a pools enteros de IP's
+Por defecto SSH utiliza el puerto número 22. Los piratas informáticos o los crackers crean boots automatizados y los lanzan aleatoriamente a pools enteros de IP's en Internet. Estos boots utilizan la fuerza bruta y ataques de diccionario contra contraseñas. Si da la casualidad de que algún boot automatizado pasa por su máquina, detecta que su máquina tiene configurado el puerto 22 por defecto en SSH o el 2222 dicho boot lanzara ataques de diccionario contra su máquina.
 
 Instalar fail2ban en Debian o Ubuntu Server.
 
