@@ -12,7 +12,7 @@ Comprobar si se ha instalado:
 
 `sudo ps -aux | grep ssh`
 
-Comprobar versión OpenSSH
+Comprobar la versión de OpenSSH:
 
 `ssh -V`
 
