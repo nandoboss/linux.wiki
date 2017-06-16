@@ -56,6 +56,8 @@ chroot
 
 ¿Puerto estándar o otro puerto?
 
+Por defecto SSH utiliza el puerto número 22. Los piratas informáticos o los crackers crean boots automatizados y los lanzan aleatoriamente a pools enteros de IP's
+
 Instalar fail2ban en Debian o Ubuntu Server.
 
 Instalar fail2ban en cPanel/WHM con CSF/LFD.
