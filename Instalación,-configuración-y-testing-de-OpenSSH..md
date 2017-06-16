@@ -68,6 +68,15 @@ Instalar fail2ban en Debian o Ubuntu Server.
 
 Instalar fail2ban en cPanel/WHM con CSF/LFD.
 
+Checks
+
+`sudo nmap -sS -sV -P0 IP | grep ssh`
+
+`sudo sed -i 's/PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
+
+`sudo echo 'DebianBanner no' &gt;&gt; /etc/ssh/sshd_config`
+
+`sudo service network restart`
 
 ## Creación de llaves SSH
 
