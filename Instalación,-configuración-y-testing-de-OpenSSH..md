@@ -52,7 +52,7 @@ Por defecto OpenSSH crea las llaves con el algoritmo **ECDSA**. Para lograr una 
 
 `ssh-keygen`
 
-Permisos:
+Asignación de los Permisos:
 
 `chmod 700 ~/.ssh`
 
