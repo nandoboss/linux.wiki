@@ -14,7 +14,11 @@ En caso de que no se encuentre SSH instalado en el OS, procedemos a su instalaci
 
 Mediante apt-get:
 
-`sudo apt-get install openssh-server`
+`sudo apt-get -y install openssh-server`
+
+O mediante aptitude:
+
+`sudo aptitude install openssh-server`
 
 Comprobar si se ha instalado:
 
@@ -23,10 +27,6 @@ Comprobar si se ha instalado:
 Comprobar la versión de OpenSSH:
 
 `ssh -V`
-
-O mediante aptitude:
-
-`sudo aptitude install openssh-server`
 
 ## Hardening SSH
 
