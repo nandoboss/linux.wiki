@@ -30,7 +30,7 @@ Paso 2: Editar el archivo sshd_config.
 
 Por defecto OpenSSH crea las llaves con el algoritmo **ECDSA**. Para lograr una mayor seguridad es recomendable el uso del algoritmo **Diffie-Hellman** o **Elliptic Curve Diffie-Hellman** puesto que es seguro contra ataques de **eavesdropper**. 
 
-ssh-keygen
+`ssh-keygen`
 
 Permisos:
 
