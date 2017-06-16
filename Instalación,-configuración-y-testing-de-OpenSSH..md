@@ -68,7 +68,6 @@ Instalar fail2ban en Debian o Ubuntu Server.
 
 Instalar fail2ban en cPanel/WHM con CSF/LFD.
 
-## Checks OWASP
 
 ## Creación de llaves SSH
 
