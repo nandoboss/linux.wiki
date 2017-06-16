@@ -72,33 +72,33 @@ Ocultar información del paquete en OpenSSH:
 
 `sudo sed -i 's/PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
 
-Ver la versión de OpenSSH mediante nmap:
+**Ver la versión de OpenSSH mediante Nmap:**
 
 `sudo nmap -sS -sV -P0 IP | grep ssh`
 
-No mostrar el banner:
+**Ocultar el banner:**
 
 `sudo echo 'DebianBanner no' &gt;&gt; /etc/ssh/sshd_config`
 
 `sudo service network restart`
 
-disable remote root login
+**Disable remote root login**
 
-`sed -ie 's/#\?PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
+`sudo sed -ie 's/#\?PermitRootLogin yes/PermitRootLogin no/' /etc/ssh/sshd_config`
 
-disable password login
+**Disable password login**
 
 `sudo sed -ie 's/#\?PasswordAuthentication yes/PasswordAuthentication no/' /etc/ssh/sshd_config`
 
-disable empty password login
+**Disable empty password login**
 
 `sudo sed -ie 's/#\?PermitEmptyPasswords yes/PermitEmptyPasswords no/' /etc/ssh/sshd_config`
 
-enable PAM
+**Enable PAM**
 
 `sudo sed -ie 's/#\?UsePAM no/UsePAM yes/' /etc/ssh/sshd_config`
 
-increase key strength, once your change this regenerate your SSH host keys
+**Increase key strength, once your change this regenerate your SSH host keys**
 
 `sudo sed -ie 's/#\?ServerKeyBits 768/ServerKeyBits 2048/' /etc/ssh/sshd_config`
 
