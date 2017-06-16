@@ -68,6 +68,8 @@ Instalar fail2ban en Debian o Ubuntu Server.
 
 Instalar fail2ban en cPanel/WHM con CSF/LFD.
 
+## Checks OWASP
+
 ## Creación de llaves SSH
 
 Por defecto OpenSSH crea las llaves con el algoritmo **ECDSA**. Para lograr una mayor seguridad es recomendable el uso del algoritmo **Diffie-Hellman** o **Elliptic Curve Diffie-Hellman**.
