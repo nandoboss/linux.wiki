@@ -8,6 +8,14 @@ Mediante apt-get:
 
 `sudo apt-get install openssh-server`
 
+Comprobar si se ha instalado:
+
+`sudo ps -aux | grep ssh`
+
+Comprobar versión OpenSSH
+
+`ssh -V`
+
 O mediante aptitude:
 
 `sudo aptitude install openssh-server`
