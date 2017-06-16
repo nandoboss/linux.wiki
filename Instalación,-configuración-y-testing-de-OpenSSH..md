@@ -30,6 +30,12 @@ Comprobar la versión de OpenSSH:
 
 ## Hardening SSH
 
+Para segurizar correctamente SSH es importante entender bien los diferentes tipos de ataques para este protocolo de conexión remota.
+
+Diferentes tipos de ataques a SSH:
+
+* Eavesdropping SSH
+
 Para acceder remotamente a una máquina es recomendable crear un usuario sin permisos de root (UID0).
 
 Paso 1: Creación de un nuevo usuario "non-root".
