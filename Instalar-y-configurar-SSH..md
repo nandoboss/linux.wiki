@@ -14,4 +14,8 @@ O mediante aptitude:
 
 ## Hardening SSH
 
+Para proceder a realizar el hardening a SSH lo primero de todo es hacer un backup a su archivo de configuración.
+
+cp /etc/ssh/sshd_config /etc/ssh/sshd_config.backup
+
 ## Creación de llaves SSH
