@@ -24,7 +24,7 @@ Paso 2: Editar el archivo sshd_config.
 
 `vi /etc/ssh/sshd_config`
 
-PermitRootLogin no
+`PermitRootLogin no`
 
 ## Creación de llaves SSH
 
