@@ -83,3 +83,7 @@ Asignación de los permisos:
 ## Testing SSH
 
 `ssh -p 2220 usuario@ipv4`
+
+Comprobar la conexión mediante telnet:
+
+`echo quit | telnet IP 22 2>/dev/null | grep Connected`
