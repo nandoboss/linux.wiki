@@ -137,5 +137,6 @@ Comprobar la conexión mediante telnet:
 Fuente:
 
 https://raw.githubusercontent.com/vitalk/serv-recipes/master/install/secure-ssh.sh
+https://twitter.com/n1mh: La parte de ocultar DebianBanner y la versión de SSH.
 
 
