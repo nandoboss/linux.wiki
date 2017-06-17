@@ -148,7 +148,7 @@ Con el parámetro -b seleccionamos el tamaño de la llave.
 
 `chmod 600 o chmod 400 ~/.ssh/authorized_keys`
 
-Hashing SSH
+**Hashing SSH**
 
 **Proteger el fichero known_host:**
 
@@ -166,5 +166,3 @@ Fuente:
 
 https://raw.githubusercontent.com/vitalk/serv-recipes/master/install/secure-ssh.sh
 https://twitter.com/n1mh: La parte de ocultar DebianBanner y de no mostrar la versión del paquete de OpenSSH.
-
-
