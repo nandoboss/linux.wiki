@@ -140,13 +140,19 @@ Con el parámetro -b seleccionamos el tamaño de la llave.
 
 `ssh-keygen -t ed25519`
 
-Asignación de los permisos:
+**Asignación de los permisos:**
 
 `chmod 700 ~/.ssh`
 
 `chmod 600 ~/.ssh/config `
 
 `chmod 600 o chmod 400 ~/.ssh/authorized_keys`
+
+Hashing SSH
+
+**Proteger el fichero known_host:**
+
+`ssh-keygen -H`
 
 ## Testing SSH
 
