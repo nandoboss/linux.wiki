@@ -116,7 +116,29 @@ done
 
 Por defecto OpenSSH crea las llaves con el algoritmo **ECDSA**.
 
-`ssh-keygen`
+Existen los siguientes algoritmos:
+
+RSA
+
+DSA
+
+ECDSA
+
+Ed25519
+
+Para seleccionar el algoritmo:
+
+Con el parámetro -t seleccionamos el algoritmo.
+
+Con el parámetro -b seleccionamos el tamaño de la llave.
+
+`ssh-keygen -t rsa -b 4096`
+
+`ssh-keygen -t dsa`
+
+`ssh-keygen -t ecdsa -b 521`
+
+`ssh-keygen -t ed25519`
 
 Asignación de los permisos:
 
