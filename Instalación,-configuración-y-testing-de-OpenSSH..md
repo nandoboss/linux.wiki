@@ -124,7 +124,7 @@ Asignación de los permisos:
 
 `chmod 600 ~/.ssh/config `
 
-`chmod 600 ~/.ssh/authorized_keys`
+`chmod 600 o chmod 400 ~/.ssh/authorized_keys`
 
 ## Testing SSH
 
