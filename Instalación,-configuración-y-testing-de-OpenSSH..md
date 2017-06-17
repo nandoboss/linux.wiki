@@ -64,7 +64,7 @@ chroot
 
 Por defecto SSH utiliza el puerto número 22. Los piratas informáticos o los crackers crean boots automatizados y los lanzan aleatoriamente contra pools enteros de IP's en Internet. Estos boots utilizan la fuerza bruta y ataques de diccionario contra contraseñas. Si da la casualidad de que algún boot automatizado pasa por su máquina o detecta que su máquina tiene configurado el puerto 22 por defecto en SSH o el 2222, dicho boot lanzara ataques dirigidos de diccionario contra su máquina para intentar obtener acceso de forma no autorizada. Usted se puede ahorrar estos ataques simplemente cambiando el puerto de escucha de SSH al número 2220. Nunca asigne el puerto número 22, ni el número 2222 a SSH.
 
-Cambiar el puerto de SSH solo soluciona 
+Cambiar el puerto de SSH solo soluciona los intentos que realizan los bots.
 
 Instalar fail2ban en Debian o Ubuntu Server.
 
@@ -163,15 +163,18 @@ Usaremos el algoritmo ed25519 para crear la llave en nuestro server. El algoritm
 
 `ssh-keygen -H`
 
-## TCP Wrapper
+## TCP Wrappers
 
 ## Testing SSH
-
-`ssh -p 2220 usuario@ipv4`
 
 Comprobar la conexión mediante telnet:
 
 `echo quit | telnet IP 22 2>/dev/null | grep Connected`
+
+Realizamos la conexión remota:
+
+`ssh -p 2220 usuario@ipv4`
+
 
 Fuente:
 
