@@ -155,6 +155,9 @@ Usaremos el algoritmo ed25519 para crear la llave en nuestro server. El algoritm
 **Hashing SSH**
 
 **Proteger el fichero known_host:**
+* MD5
+* SHA1
+* SHA256
 
 `ssh-keygen -H`
 
