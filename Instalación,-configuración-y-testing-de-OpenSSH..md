@@ -60,9 +60,11 @@ Paso 3: Edición del archivo sshd_config.
 
 chroot
 
-¿Puerto estándar o otro puerto?
+**¿Puerto estándar o otro puerto?**
 
 Por defecto SSH utiliza el puerto número 22. Los piratas informáticos o los crackers crean boots automatizados y los lanzan aleatoriamente contra pools enteros de IP's en Internet. Estos boots utilizan la fuerza bruta y ataques de diccionario contra contraseñas. Si da la casualidad de que algún boot automatizado pasa por su máquina o detecta que su máquina tiene configurado el puerto 22 por defecto en SSH o el 2222, dicho boot lanzara ataques dirigidos de diccionario contra su máquina para intentar obtener acceso de forma no autorizada. Usted se puede ahorrar estos ataques simplemente cambiando el puerto de escucha de SSH al número 2220. Nunca asigne el puerto número 22, ni el número 2222 a SSH.
+
+Cambiar el puerto de SSH solo soluciona 
 
 Instalar fail2ban en Debian o Ubuntu Server.
 
@@ -160,6 +162,8 @@ Usaremos el algoritmo ed25519 para crear la llave en nuestro server. El algoritm
 * SHA256
 
 `ssh-keygen -H`
+
+## TCP Wrapper
 
 ## Testing SSH
 
