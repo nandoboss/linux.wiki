@@ -58,6 +58,10 @@ Paso 3: Edición del archivo sshd_config.
 
 `PermitRootLogin no`
 
+En vez de ir editando manualmente los cambios con el editor vi en GNU/Linux, podemos hacer un script en bash para que automatice dichos cambios de forma totalmente automática.
+
+Deberemos usar sed para ello. 
+
 chroot
 
 **¿Puerto estándar o otro puerto?**
