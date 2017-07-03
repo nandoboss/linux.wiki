@@ -1,3 +1,17 @@
+Se debe tener instalado portmap.
+
+Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump.
+
+Para webs estáticas: 1 backup semanal.
+
+Para webs dinámicas: 1 backup diario.
+
+Los backups solo son para uso interno propio.
+
+El script en bash excluye los siguientes directorios:
+
+/backup/,/backups,/cpbackup,/home/backup,/home/cprestore,/tmp,/var/lib/mysql,/home/mysql,/dev
+
 ## CentOS:
 
 `sudo yum -y install nfs-utils`
@@ -20,7 +34,7 @@ Dicho archivo contiene una lista de recursos compartidos NFS, direcciones IP des
 
 ## Guarde el archivo “:wq” y ejecute el siguiente comando:
 
-`exportfs -r`
+`sudo exportfs -r`
 
 ## A continuación, puede iniciar el servicio NFS ejecutando el siguiente comando:
 
@@ -32,7 +46,7 @@ Dicho archivo contiene una lista de recursos compartidos NFS, direcciones IP des
 
 ## Para asegurarse de que el recurso compartido NFS esté visible para el cliente, ejecute el siguiente comando en el servidor NFS:
 
-`showmount -e`
+`sudo showmount -e`
 
 ## El comando debe devolver algo como esto:
 
