@@ -10,41 +10,42 @@
 
 `sudo mkdir /nfsroot`
 
-Editar /etc/exports:
+## Editar /etc/exports:
 
 `sudo vi /etc/exports`
 
 Dicho archivo contiene una lista de recursos compartidos NFS, direcciones IP desde donde se pueden montar, tipo de acceso (solo lectura o lectura-escritura) y otras opciones de uso compartido. Supongamos que su subred IP con los servidores de Bare-Metal Restore es 192.168.5.0/24. Agregue a /etc/exports la siguiente línea:
 
-/nfsroot 192.168.5.0/24(ro,no_root_squash,no_subtree_check)
+`/nfsroot 192.168.5.0/24(ro,no_root_squash,no_subtree_check)`
 
-Guarde el archivo “:wq” y ejecute el siguiente comando:
+## Guarde el archivo “:wq” y ejecute el siguiente comando:
 
-exportfs -r
+`exportfs -r`
 
-A continuación, puede iniciar el servicio NFS ejecutando el siguiente comando:
+## A continuación, puede iniciar el servicio NFS ejecutando el siguiente comando:
 
-sudo service nfs start
+`sudo service nfs start`
 
-Comprobamos que el servicio nfs está activo:
+## Comprobamos que el servicio nfs está activo:
 
-sudo service nfs status
+`sudo service nfs status`
 
-Para asegurarse de que el recurso compartido NFS esté visible para el cliente, ejecute el siguiente comando en el servidor NFS:
+## Para asegurarse de que el recurso compartido NFS esté visible para el cliente, ejecute el siguiente comando en el servidor NFS:
 
-showmount -e
+`showmount -e`
 
-El comando debe devolver algo como esto:
+## El comando debe devolver algo como esto:
 
-Export list for pxeserver:
-/nfsroot 192.168.5.0/24
+``Export list for pxeserver:``
+``/nfsroot 192.168.5.0/24``
 
 Nota:
 El servicio NFS depende del servicio portmap y por lo general no funcionará si portmap no se está ejecutando. Pero esta dependencia no siempre es codificada en el script de arranque, así que a veces el script intentará iniciar el servicio NFS sin intentar averiguar si el portmap ya está iniciado y comenzarlo si no lo está. En tal caso NFS no se puede iniciar. Por lo tanto, si por alguna razón el servicio NFS no se inicia, intente iniciar portmap primero ejecutando el siguiente comando:
 
-sudo service portman start
+`sudo service portman start`
 
-El script en bash:
+## El script en bash:
 
-Fuente:
+### Fuente:
+
 http://wiki.r1soft.com/display/ServerBackup/Configure+NFS+server+on+Linux
