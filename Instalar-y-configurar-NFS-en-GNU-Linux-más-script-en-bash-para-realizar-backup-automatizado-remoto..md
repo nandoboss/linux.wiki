@@ -1,5 +1,7 @@
 NOTA: Tanto el presente tutorial, como el script en bash, solo es compatible con cPanel/WHM.
 
+En la infraestructura de hosting debemos tener un SDC para backups. Los servidores de backups se montaran única y exclusivamente en RAID10 por hardware con discos SAS15k y tarjeta raid con caché y BBU. Nada de Raid 5 y discos SATAIII para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi o WD o HGST. En ningún caso Seagate.
+
 Se debe tener instalado portmap.
 
 Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump.
@@ -13,13 +15,21 @@ Los backups solo son para uso interno propio.
 El script en bash excluye los siguientes directorios:
 
 /backup/
+
 /backups
+
 /cpbackup
+
 /home/backup
+
 /home/cprestore
+
 /tmp
+
 /var/lib/mysql
+
 /home/mysql
+
 /dev
 
 He incluye los siguientes directorios:
