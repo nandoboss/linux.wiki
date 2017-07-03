@@ -12,7 +12,19 @@ Los backups solo son para uso interno propio.
 
 El script en bash excluye los siguientes directorios:
 
-/backup/,/backups,/cpbackup,/home/backup,/home/cprestore,/tmp,/var/lib/mysql,/home/mysql,/dev
+/backup/
+/backups
+/cpbackup
+/home/backup
+/home/cprestore
+/tmp
+/var/lib/mysql
+/home/mysql
+/dev
+
+He incluye los siguientes directorios:
+
+/home
 
 ## CentOS:
 
