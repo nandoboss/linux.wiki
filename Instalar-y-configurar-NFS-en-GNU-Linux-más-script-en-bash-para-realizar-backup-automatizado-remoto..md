@@ -1,6 +1,13 @@
 NOTA: Tanto el presente tutorial, como el script en bash, solo es compatible con cPanel/WHM.
 
-En la infraestructura de hosting debemos tener un SDC para backups. Los servidores de backups se montaran única y exclusivamente en RAID10 por hardware con discos SAS15k y tarjeta raid con caché y BBU. Nada de Raid 5 y discos SATAIII para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi o WD o HGST. En ningún caso Seagate.
+En la infraestructura de hosting debemos tener un SDC para backups. Los servidores de backups se montaran única y exclusivamente en RAID 10 más Hot Spare "discos de reserva" por hardware con discos SAS15k y tarjeta raid con caché y BBU. Nada de Raid 5 y discos SATAIII para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi o WD o HGST. En ningún caso Seagate.
+
+4 para el raid 10.
+2 para el hot spare.
+
+Servidores con doble fuente de alimentación.
+
+Discos Hot swap.
 
 Se debe tener instalado portmap.
 
