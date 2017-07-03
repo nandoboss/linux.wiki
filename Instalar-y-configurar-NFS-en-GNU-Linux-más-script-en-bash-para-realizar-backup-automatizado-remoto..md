@@ -1,10 +1,12 @@
+NOTA: Tanto el presente tutorial, como el script en bash, solo es compatible con cPanel/WHM.
+
 Se debe tener instalado portmap.
 
 Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump.
 
-Para webs estáticas: 1 backup semanal.
+Para webs estáticas: 1 backup semanal en Domingo.
 
-Para webs dinámicas: 1 backup diario.
+Para webs dinámicas: 1 backup diario en Domingo.
 
 Los backups solo son para uso interno propio.
 
