@@ -32,6 +32,10 @@
 
 `ping -c [el número de veces]`
 
+`traceroute`
+
+`dig`
+
 `ifconfig`
 
 `ifconfig eth0 | grep inet | awk '{ print 1 }'`
