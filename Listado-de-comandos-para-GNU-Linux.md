@@ -66,6 +66,10 @@
 
 ## Logs
 
+`tail -f /var/log/messages`
+
+### Correo
+
 `cat /usr/local/assp/maillog.txt | grep ip`
 
 `cat /var/log/exim_mainlog | grep dominio.com`
