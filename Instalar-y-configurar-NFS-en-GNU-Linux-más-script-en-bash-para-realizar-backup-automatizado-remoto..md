@@ -121,8 +121,8 @@ El servicio NFS depende del servicio portmap y por lo general no funcionará si 
 `sudo service portman start`
 
 ## El script en bash:
-
-#!/bin/bash
+``
+`#!/bin/bash
 #######################################################################################################
 #
 # Script en bash para realizar full backup a través de NFS.
@@ -157,7 +157,7 @@ date
 
 # Lista larga de archivos en $dest para comprobar el tamaño de los archivos.
 
-ls -lh $dest
+ls -lh $dest`
 
 ### Fuente:
 
