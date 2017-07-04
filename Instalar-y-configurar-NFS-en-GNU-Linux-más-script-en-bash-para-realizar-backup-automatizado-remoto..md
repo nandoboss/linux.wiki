@@ -14,7 +14,7 @@ ACHI activado en la BIOS.
 
 Se debe tener instalado portmap.
 
-Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump.
+Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump. O con el script automysqlbackup.
 
 Para webs estáticas: 1 backup semanal en Domingo.
 
