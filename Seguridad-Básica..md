@@ -18,6 +18,8 @@ Bueno. Aquí en el mercado del hosting personalmente yo veo dos tipos de mercado
 
 * Y sucedáneos! Piratillas everywhere!
 
+Con tantos proveedores de diferente calidad, entre las mentiras comerciales que cuentan otros en su sitio web, si no lleva tiempo en el mercado se puede perder usted.
+
 ## Instalar un SSH Gateway, Bastion Host o Jump SSH:
 
 Se debe instalar un ssh gateway para controlar el acceso de los empleados a los servidores dedicados. Bloquear la ejecución del comando rm -rf/ o rm -rf/* ¡Se han visto muchas cosas locas!
