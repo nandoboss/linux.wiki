@@ -42,7 +42,13 @@
 
 `ifconfig eth0 | grep inet | awk '{ print 2 }'`
 
-## Comandos Netstat:
+`ip`
+
+`arp`
+
+`route`
+
+`netstat`
 
 ## Logs
 
