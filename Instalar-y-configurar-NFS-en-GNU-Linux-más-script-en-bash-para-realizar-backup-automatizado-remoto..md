@@ -125,3 +125,5 @@ El servicio NFS depende del servicio portmap y por lo general no funcionará si 
 ### Fuente:
 
 http://wiki.r1soft.com/display/ServerBackup/Configure+NFS+server+on+Linux
+
+http://www.onlamp.com/pub/a/linux/2003/03/06/nfs_backup.html
