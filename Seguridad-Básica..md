@@ -28,7 +28,15 @@ Con tantos proveedores de diferente calidad, entre las mentiras comerciales o "m
 
 ## Instalar un SSH Gateway, Bastion Host o Jump SSH:
 
-Se debe instalar un ssh gateway para controlar el acceso de los empleados a los servidores dedicados. Bloquear la ejecución del comando rm -rf/ o rm -rf/* ¡Se han visto muchas cosas locas!
+Se debe instalar un ssh gateway para controlar el acceso de los empleados a los servidores dedicados y así grabar las sesiones de SSH. Bloquear la ejecución del comando rm -rf/ o rm -rf/* ¡Se han visto muchas cosas locas!
+
+También nos ayuda a cumplir la LOPD y la PCI-DSS.
 
 ## Proteger el sistema de facturación:
 Es recomendable usar una contraseña robusta y 2FA.
+
+## PAM
+
+## Firewall
+
+## TCP Wrappers
