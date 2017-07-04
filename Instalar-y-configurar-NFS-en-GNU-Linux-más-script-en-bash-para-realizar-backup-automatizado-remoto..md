@@ -22,58 +22,57 @@ Para webs dinámicas: 1 backup diario en Domingo.
 
 Los backups solo son para uso interno propio.
 
-El script en bash excluye los siguientes directorios:
+## El script en bash excluye los siguientes directorios:
 
-/backup/
+`/backup/`
 
-/backups
+`/backups`
 
-/cpbackup
+`/cpbackup`
 
-/home/backup
+`/home/backup`
 
-/home/cprestore
+`/home/cprestore`
 
-/tmp
+`/tmp`
 
-/var/lib/mysql
+`/var/lib/mysql`
 
-/home/mysql
+`/home/mysql`
 
-/dev
+`/dev`
 
-He incluye los siguientes directorios:
+## He incluye los siguientes directorios:
 
-/bin 
+`/bin `
 
-/boot
+`/boot`
 
-/etc
+``/etc``
 
-/home 
+`/home `
 
-/lib
+`/lib`
 
-/media
+`/media`
 
-/mnt
+`/mnt`
 
-/opt
+`/opt`
 
-/root
+`/root`
 
-/sbin
+`/sbin`
 
-/selinux
+`/selinux`
 
-/src
+`/src`
 
-/sys
+`/sys`
 
-/usr
+`/usr`
 
-/var
-
+`/var`
 
 ## CentOS:
 
