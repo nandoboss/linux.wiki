@@ -44,7 +44,36 @@ El script en bash excluye los siguientes directorios:
 
 He incluye los siguientes directorios:
 
-/home
+/bin 
+
+/boot
+
+/etc
+
+/home 
+
+/lib
+
+/media
+
+/mnt
+
+/opt
+
+/root
+
+/sbin
+
+/selinux
+
+/src
+
+/sys
+
+/usr
+
+/var
+
 
 ## CentOS:
 
