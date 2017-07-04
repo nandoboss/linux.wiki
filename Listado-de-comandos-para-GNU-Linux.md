@@ -49,3 +49,5 @@
 ## Backups
 
 `find /home/usuario/ -iname "backup-*.tar.gz" -type f -mtime +7 -print -delete`
+
+## Permisos Especiales:
