@@ -1,5 +1,4 @@
-NOTA: Tanto el presente tutorial, como el script en bash, solo es compatible con cPanel/WHM.
-
+NOTA: Tanto el presente tutorial, como el script en bash, ha sido pensado para OS CentOS 7 más cPanel/WHM.
 Para la recuperación de desastres y las copias de seguridad del sistema, una red de área extensa (WAN) es una consideración pertinente para empresas. El tiempo de actividad del centro de datos o "uptime", que puede medirse mediante ping, así como la latencia y el rendimiento de la red.
 
 Para medir la calidad de la red WAN podemos usar las siguientes herramientas: ping, iperf, mytraceroute "mrt".
