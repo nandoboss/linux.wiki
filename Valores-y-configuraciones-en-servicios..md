@@ -1,4 +1,6 @@
-Valores para los diferentes servicios.
+Valores y configuraciones para los diferentes servicios.
+
+## Perfiles en EasyApache 4:
 
 ## Apache:
 
