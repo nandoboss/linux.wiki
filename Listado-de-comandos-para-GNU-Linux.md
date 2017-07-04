@@ -42,6 +42,8 @@
 
 `dig`
 
+nslookup
+
 `ifconfig`
 
 `ifconfig eth0 | grep inet | awk '{ print 1 }'`
@@ -55,6 +57,12 @@
 `route`
 
 `netstat`
+
+`lsoft`
+
+`telnet`
+
+`netcat`
 
 ## Logs
 
