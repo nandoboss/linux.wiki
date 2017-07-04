@@ -6,7 +6,7 @@ Elegir a un buen proveedor es fundamental para alojar cualquier proyecto mediana
 
 ### ¿Qué es un buen proveedor?
 
-Bueno. Aquí en el mercado del hosting personalmente yo veo dos tipos de mercado: El Masivo "Low-Cost" o el de calidad business o industrial. Después estarían las empresas "chichinabo" o resellers. ¡Y los piratas!
+Bueno. Aquí en el mercado del hosting personalmente yo veo dos tipos de mercado: El Masivo "Low-Cost" o el de calidad business o industrial. Después estarían las empresas "chichinabo" o resellers. ¡Y los piratas! A bueno me queda el modelo del Freemium que algunos tanto abogan. Aunque la verdad que les sirve para captar clientes. La realidad es que les acabaran contratando un plan de pago al final.
 
 * Masivo Americano:
 
