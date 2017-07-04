@@ -150,10 +150,10 @@ echo
 # Copia de seguridad de los archivos utilizando tar.
 tar czf $dest/$archive_file $backup_files
 
-# Imprime el mensaje del estado final.
-echo
-echo "¡Backup terminado!"
-date
+`# Imprime el mensaje del estado final.`
+`echo`
+`echo "¡Backup terminado!"`
+`date`
 
 `# Lista larga de archivos en $dest para comprobar el tamaño de los archivos.`
 
