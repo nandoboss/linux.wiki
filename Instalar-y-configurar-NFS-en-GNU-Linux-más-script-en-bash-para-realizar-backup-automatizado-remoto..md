@@ -1,12 +1,16 @@
 NOTA: Tanto el presente tutorial, como el script en bash, solo es compatible con cPanel/WHM.
 
-En la infraestructura de hosting debemos tener un SDC para backups en un IDC "Internet Data Center TierIII o TierIV de calidad business o industrial. Los servidores de backups se montaran única y exclusivamente en RAID 10 más Hot Spare "discos de reserva" por hardware con discos SAS15k y tarjeta raid de la marca LSI o Adaptec con caché y BBU. Nada de Raid 5 y discos SATAIII para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi o WD o HGST. En ningún caso Seagate.
+Para la recuperación de desastres y las copias de seguridad del sistema, una red de área extensa (WAN) es una consideración pertinente para empresas. El tiempo de actividad del centro de datos o "uptime", que puede medirse mediante ping, así como la latencia y el rendimiento de la red.
+
+Para medir la calidad de la red WAN podemos usar las siguientes herramientas: ping, iperf, mytraceroute "mrt".
+
+En la infraestructura de hosting debemos tener un SDC para backups en un IDC "Internet Data Center" catalogado como TierIII o TierIV de calidad business o industrial. Los servidores de backups se montaran única y exclusivamente en RAID 10 más Hot Spare "discos de reserva" por hardware con discos SAS15k y tarjeta raid de la marca LSI o Adaptec con caché y BBU. Nada de Raid 5 y discos SATA III para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi, WD o HGST. En ningún caso Seagate.
 
 4 para el raid 10.
 
 2 para el hot spare.
 
-Servidores con doble fuente de alimentación.
+Servidores con doble fuente "PSU" de alimentación.
 
 Discos Hot swap.
 
