@@ -58,6 +58,10 @@
 
 `netstat`
 
+### Más opciones:
+
+`netstat -tanpu`
+
 `lsoft`
 
 `telnet`
