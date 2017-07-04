@@ -4,7 +4,7 @@
 
 `history`
 
-history | grep ssh
+`history | grep ssh`
 
 `export HISTTIMEFORMAT='%F %T'`
 
@@ -33,3 +33,5 @@ history | grep ssh
 ## Logs
 
 ## Backups
+
+`find /home/usuario/ -iname "backup-*.tar.gz" -type f -mtime +7 -print -delete`
