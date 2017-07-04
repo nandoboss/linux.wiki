@@ -26,6 +26,22 @@ Con tantos proveedores de diferente calidad, entre las mentiras comerciales o "m
 
 **¡Welcome to the Jungle!**
 
+## ¡Ten contratadas 2 VPN!
+
+Ten más de 1 VPN. Una como principal y otra como backup. Aquí un listado de proveedores de vpn serios:
+
+AirVPN
+Protonmail
+ipredator
+
+## No use servicios de Google y Microsoft para registrarse en sitios web o para contratar los servicios a su ISP.
+
+## Borre todos los correos de su ISP.
+
+## Proteger el inicio de sesión del correo electrónico.
+
+Se debe usar siempre 2FA en el correo electrónico.
+
 ## Instalar un SSH Gateway, Bastion Host o Jump SSH:
 
 Se debe instalar un ssh gateway para controlar el acceso de los empleados a los servidores dedicados y así grabar las sesiones de SSH. Bloquear la ejecución del comando rm -rf/ o rm -rf/* ¡Se han visto muchas cosas locas!
