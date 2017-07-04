@@ -4,6 +4,8 @@ Valores para los diferentes servicios.
 
 El Apache en cPanel/WHM se controla a través del EasyApache en el "WebHostManager". Por eso aquella frase de que se puede complicar la administración del sistema con paneles de control un tanto "intrusivos".
 
+### Los módulos MPM de Apache:
+
 * MPM Prefork
 * MPM Worker
 * MPM Event
