@@ -8,11 +8,15 @@ Elegir a un buen proveedor es fundamental para alojar cualquier proyecto mediana
 
 Bueno. Aquí en el mercado del hosting personalmente yo veo dos tipos de mercado: El Masivo "Low-Cost" o el de calidad business o industrial. Después estarían las empresas "chichinabo" o resellers. ¡Y los piratas!
 
-* Masivo Americano.
+* Masivo Americano:
+
+Bueno aquí entraría el grupo Endurance International Group o "EIG". Hosgator, Bluehost, iPage.
 
 * Masivo Español.
 
-* Business Americano.
+* Business Americano:
+
+Bueno no me gusta hablar mal de los Americanos. ¡Tantitas cosas que nos han dado! Pero a veces se lo dejan a medias. Aunque bueno digamos que también hay sector business americano de calidad.
 
 * Business Español.
 
