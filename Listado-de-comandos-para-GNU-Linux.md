@@ -66,6 +66,8 @@
 
 `telnet`
 
+`telnet localhost 80`
+
 `netcat`
 
 ## Logs
