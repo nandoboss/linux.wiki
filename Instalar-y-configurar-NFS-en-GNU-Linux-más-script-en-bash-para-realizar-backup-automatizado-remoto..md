@@ -155,9 +155,9 @@ echo
 echo "¡Backup terminado!"
 date
 
-# Lista larga de archivos en $dest para comprobar el tamaño de los archivos.
+`# Lista larga de archivos en $dest para comprobar el tamaño de los archivos.`
 
-ls -lh $dest`
+`ls -lh $dest`
 
 ### Fuente:
 
