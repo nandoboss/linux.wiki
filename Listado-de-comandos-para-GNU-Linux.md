@@ -1,8 +1,10 @@
+rpm -qa
+
 ## Shell
 
 echo $SHELL
 
-echo #PS1
+echo $PS1
 
 ## Ver los reboots:
 
@@ -19,3 +21,5 @@ ifconfig eth0 | grep inet | awk '{ print 2 }'
 ## Comandos Netstat:
 
 ## Logs
+
+## Backups
