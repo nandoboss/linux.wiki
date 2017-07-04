@@ -22,6 +22,12 @@
 
 `echo $PS1`
 
+`echo $PS2`
+
+`echo $PS3`
+
+`echo $PS4`
+
 ## Ver los reboots:
 
 `last reboot`
