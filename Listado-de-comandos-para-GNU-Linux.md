@@ -6,6 +6,8 @@
 
 ## Bash History Commands
 
+`echo $HISTFILE`
+
 `history`
 
 `history | grep ssh`
