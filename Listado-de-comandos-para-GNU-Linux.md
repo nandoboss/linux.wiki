@@ -58,6 +58,10 @@
 
 ## Logs
 
+`cat /usr/local/assp/maillog.txt | grep ip`
+
+`cat /var/log/exim_mainlog | grep dominio.com`
+
 ## Backups
 
 `find /home/usuario/ -iname "backup-*.tar.gz" -type f -mtime +7 -print -delete`
