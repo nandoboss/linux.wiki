@@ -42,7 +42,7 @@
 
 `dig`
 
-nslookup
+`nslookup`
 
 `ifconfig`
 
