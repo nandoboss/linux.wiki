@@ -1,4 +1,5 @@
 NOTA: Tanto el presente tutorial, como el script en bash, ha sido pensado para OS CentOS 7 más cPanel/WHM.
+
 Para la recuperación de desastres y las copias de seguridad del sistema, una red de área extensa (WAN) es una consideración pertinente para empresas. El tiempo de actividad del centro de datos o "uptime", que puede medirse mediante ping, así como la latencia y el rendimiento de la red.
 
 Para medir la calidad de la red WAN podemos usar las siguientes herramientas: ping, iperf, mytraceroute "mrt".
@@ -24,6 +25,10 @@ Para webs estáticas: 1 backup semanal en Domingo.
 Para webs dinámicas: 1 backup diario en Domingo.
 
 Los backups solo son para uso interno propio.
+
+## Check del estado de los discos con Smartmontools:
+
+## Check de la red:
 
 ## El script en bash excluye los siguientes directorios:
 
