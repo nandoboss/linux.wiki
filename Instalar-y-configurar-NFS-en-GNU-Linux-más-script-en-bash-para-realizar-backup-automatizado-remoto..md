@@ -122,6 +122,42 @@ El servicio NFS depende del servicio portmap y por lo general no funcionará si 
 
 ## El script en bash:
 
+`#!/bin/bash`
+`#######################################################################################################`
+`#`
+`# Script en bash para realizar full backup a través de NFS.`
+`# Se incluyen los siguientes directorios: /bin /boot /etc /home /lib /media /mnt /opt /root /sbin /selinux /src /sys /tmp /usr /var	`
+`# Se excluyen los siguientes directorios: /backup/,/backups,/cpbackup,/home/backup,/home/cprestore,/tmp,/var/lib/mysql,/home/mysql,/dev,/proc`
+`#`
+`#######################################################################################################`
+
+`# Directorios a incluir para el backup. `
+`backup_files="/bin /boot /etc /home /lib /media /mnt /opt /root /sbin /selinux /src /sys /tmp /usr /var"`
+
+`# Enviar el backup al siguiente punto de montaje.`
+`dest="/mnt/backup"`
+
+`# Crear archivo y nombre de archivo.`
+`day=$(date +%A)`
+`hostname=$(hostname -s)`
+`archive_file="$hostname-$day.tgz"`
+
+`# Imprime el mensaje del estado de inicio.`
+`echo "Backup $backup_files a $dest/$archive_file"`
+`date`
+`echo`
+
+`# Copia de seguridad de los archivos utilizando tar.`
+`tar czf $dest/$archive_file $backup_files`
+
+`# Imprime el mensaje del estado final.`
+`echo`
+`echo "¡Backup terminado!"`
+`date`
+
+`# Lista larga de archivos en $dest para comprobar el tamaño de los archivos.`
+`ls -lh $dest`
+
 ### Fuente:
 
 http://wiki.r1soft.com/display/ServerBackup/Configure+NFS+server+on+Linux
