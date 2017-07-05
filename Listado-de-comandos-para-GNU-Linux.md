@@ -27,6 +27,8 @@
 
 `rpm -qpR`
 
+## YUM Commands
+
 ## Bash History Commands
 
 `echo $HISTFILE`
