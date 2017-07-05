@@ -133,3 +133,7 @@ Verificar las conexiones TIME_WAIT:
 ## Permisos Especiales:
 
 ## Borrado de discos:
+
+mdadm
+
+LVM
