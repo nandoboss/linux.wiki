@@ -4,6 +4,10 @@
 
 `rpm -qa`
 
+`rpm -qa | less`
+
+`rpm -Uvh`
+
 ## Bash History Commands
 
 `echo $HISTFILE`
