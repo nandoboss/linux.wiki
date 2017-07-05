@@ -9,6 +9,8 @@ El comando ssh es un reemplazo seguro para los comandos rlogin, rsh y telnet. Pe
 
 `ssh -p220 usuario@ipv4`
 
+`ssh-keygen -t rsa`
+
 ## RPM Commands
 
 ### Algunos hechos sobre RPM.
@@ -100,9 +102,11 @@ El comando ssh es un reemplazo seguro para los comandos rlogin, rsh y telnet. Pe
 
 `netstat`
 
-### Más opciones:
-
 `netstat -tanpu`
+
+Verificar las conexiones TIME_WAIT:
+
+`netstat -nat | awk '{print }' | sort | uniq -c`
 
 `lsoft`
 
