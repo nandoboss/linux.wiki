@@ -2,11 +2,19 @@
 
 ## RPM Commands
 
+### Listado de los paquetes instalados
+
 `rpm -qa`
 
 `rpm -qa | less`
 
+### Instalar paquetes .rpm
+
 `rpm -Uvh`
+
+### Lista las dependencias:
+
+`rpm -qpR`
 
 ## Bash History Commands
 
