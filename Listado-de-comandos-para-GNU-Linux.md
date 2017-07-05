@@ -137,3 +137,9 @@ Verificar las conexiones TIME_WAIT:
 mdadm
 
 LVM
+
+Firewall
+
+sed
+
+awk
