@@ -1,6 +1,8 @@
 `source`
 ## SSH Commands
 
+El comando ssh es un reemplazo seguro para los comandos rlogin, rsh y telnet. Permite iniciar sesión en una máquina remota, así como ejecutar comandos en una máquina remota.
+
 `ssh root@ipv4`
 
 `ssh usuario@ipv4`
