@@ -3,6 +3,10 @@ cmp
 wich
 find
 locate
+fdisk
+cfdisk
+grep
+egrep
 
 ## SSH Commands
 
