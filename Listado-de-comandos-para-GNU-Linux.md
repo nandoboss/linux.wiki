@@ -1,4 +1,11 @@
 `source`
+## SSH Commands
+
+`ssh root@ipv4`
+
+`ssh usuario@ipv4`
+
+`ssh -p220 usuario@ipv4`
 
 ## RPM Commands
 
