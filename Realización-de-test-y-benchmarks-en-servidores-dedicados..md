@@ -2,6 +2,8 @@ Phoronix Test Suite
 
 UnixBench
 
+Sysbench
+
 Iperf
 
 Mytraceroute
