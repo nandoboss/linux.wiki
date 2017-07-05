@@ -15,7 +15,11 @@
 
 `rpm -qa | less`
 
-### Instalar paquetes .rpm
+### Comprobar la firma:
+
+`rpm --checksig`
+
+### Instalar paquetes .rpm:
 
 `rpm -Uvh`
 
