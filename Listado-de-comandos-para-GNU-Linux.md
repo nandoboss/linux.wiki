@@ -11,6 +11,8 @@ El comando ssh es un reemplazo seguro para los comandos rlogin, rsh y telnet. Pe
 
 `ssh-keygen -t rsa`
 
+`ssh-copy-id username@remotehost`
+
 ## RPM Commands
 
 ### Algunos hechos sobre RPM.
