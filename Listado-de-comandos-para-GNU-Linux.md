@@ -9,6 +9,13 @@
 
 ## RPM Commands
 
+### Algunos hechos sobre RPM.
+
+* RPM es gratuito y publicado bajo GPL (Licencia Pública General).
+* RPM mantiene la información de todos los paquetes instalados en la base de datos / var / lib / rpm.
+* RPM es la única forma de instalar paquetes bajo sistemas Linux, si ha instalado paquetes utilizando código fuente, entonces rpm no lo administrará.
+* RPM trata con archivos .rpm, que contiene la información real acerca de los paquetes, tales como: qué es, de dónde proviene, información de las dependencias, información de la versión, etc.
+
 ### Listado de los paquetes instalados
 
 `rpm -qa`
