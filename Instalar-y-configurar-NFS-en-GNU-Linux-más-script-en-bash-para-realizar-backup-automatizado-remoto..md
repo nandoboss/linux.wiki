@@ -26,9 +26,9 @@ Para webs dinámicas: 1 backup diario a las 12 de la noche.
 
 Los backups solo son para uso interno propio.
 
-## Backup vs redundancy
+## Backup vs Redundancy.
 
-## Full e incrementenal
+## Full e incremental.
 
 ## Check del estado de los discos con Smartmontools:
 
