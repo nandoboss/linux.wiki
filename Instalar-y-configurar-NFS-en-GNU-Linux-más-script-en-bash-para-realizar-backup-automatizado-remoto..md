@@ -129,24 +129,17 @@ El servicio NFS depende del servicio portmap y por lo general no funcionará si 
 `sudo service portman start`
 
 ## El script en bash:
-``
-`#!/bin/bash
 
-`#######################################################################################################`
+#!/bin/bash
 
-`#`
-
-`# Script en bash para realizar full backup a través de NFS.`
-
-`# Se incluyen los siguientes directorios: /bin /boot /etc /home /lib /media /mnt /opt /root /sbin /selinux /src /sys /tmp /usr /var`
-
-`# Se excluyen los siguientes directorios: `
-
-`/backup/,/backups,/cpbackup,/home/backup,/home/cprestore,/tmp,/var/lib/mysql,/home/mysql,/dev,/proc`
-
-`#`
-
-`#######################################################################################################`
+#######################################################################################################`
+#
+# Script en bash para realizar full backup a través de NFS.
+# Se incluyen los siguientes directorios: /bin /boot /etc /home /lib /media /mnt /opt /root /sbin /selinux /src /sys /tmp /usr /var
+# Se excluyen los siguientes directorios:
+/backup/,/backups,/cpbackup,/home/backup,/home/cprestore,/tmp,/var/lib/mysql,/home/mysql,/dev,/proc
+#
+#######################################################################################################
 
 `# Directorios a incluir para el backup.`
 
