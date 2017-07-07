@@ -136,13 +136,18 @@ El servicio NFS depende del servicio portmap y por lo general no funcionará si 
 
 ## El script en bash:
 
-#!/bin/bash
+Bueno lo primero de todo para empezar a escribir un shell script para realizar un backup es pensar en la estructura de directorios que vamos a tener que incluir para poder realizar el backup.
+
+`#!/bin/bash`
 
 `#####################################################################`
+
 `Script sencillo en bash para realizar full backup a través de NFS.`
 `Se incluyen los siguientes directorios: /bin /boot /etc /home /lib /media /mnt /opt /root /sbin /selinux /src /sys /tmp /usr /var`
 `Se excluyen los siguientes directorios:`
+
 `/backup/,/backups,/cpbackup,/home/backup,/home/cprestore,/tmp,/var/lib/mysql,/home/mysql,/dev,/proc`
+
 `#####################################################################`
 
 `# Directorios a incluir para el backup.`
