@@ -4,21 +4,23 @@ Para la recuperación de desastres y las copias de seguridad del sistema, una re
 
 Para medir la calidad de la red WAN podemos usar las siguientes herramientas: ping, iperf, mytraceroute "mrt".
 
-En la infraestructura de hosting debemos tener un SDC para backups en un IDC "Internet Data Center" catalogado como TierIII o TierIV de calidad business o industrial. Los servidores de backups se montaran única y exclusivamente en RAID 10 más Hot Spare "discos de reserva" por hardware con discos SAS15k y tarjeta raid de la marca LSI o Adaptec con caché y BBU. Nada de Raid 5 y discos SATA III para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi, WD o HGST. En ningún caso Seagate.
+En la infraestructura de hosting debemos tener un SDC para backups en un IDC "Internet Data Center" catalogado como TierIII o TierIV de calidad business o industrial. Los servidores de backups se montaran única y exclusivamente en RAID 10 más Hot Spare "discos de reserva" por hardware con discos SAS15k y tarjeta raid de la marca LSI o Adaptec con caché y BBU. Nada de Raid 5 y discos SATA III para ahorrar en costes. Y a poder ser bajo discos de la marca Hitachi, WD o HGST. En ningún caso Seagate. Y mucho menos los de 1TB.
 
-4 para el raid 10.
+* 4 para el raid 10.
 
-2 para el hot spare.
+* 2 para el hot spare.
 
-Servidores con doble fuente "PSU" de alimentación.
+* Servidores con doble fuente "PSU" de alimentación.
 
-Discos Hot swap.
+* Discos Hot swap.
 
-ACHI activado en la BIOS.
+* ACHI activado en la BIOS.
 
-Se debe tener instalado portmap.
+* Actualizar el firmware de los discos duros.
 
-Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump. O con el script automysqlbackup.
+* Se debe tener instalado portmap.
+
+* Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump. O con el script automysqlbackup.
 
 Para webs estáticas: 1 backup semanal en Domingo a las 12 de la noche.
 
