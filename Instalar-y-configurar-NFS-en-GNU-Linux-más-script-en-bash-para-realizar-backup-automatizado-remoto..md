@@ -20,11 +20,15 @@ Se debe tener instalado portmap.
 
 Para realizar backups a MySQL, es recomendable hacerlos usando la herramienta mysqldump. O con el script automysqlbackup.
 
-Para webs estáticas: 1 backup semanal en Domingo.
+Para webs estáticas: 1 backup semanal en Domingo a las 12 de la noche.
 
-Para webs dinámicas: 1 backup diario en Domingo.
+Para webs dinámicas: 1 backup diario a las 12 de la noche.
 
 Los backups solo son para uso interno propio.
+
+## Backup vs redundancy
+
+## Full e incrementenal
 
 ## Check del estado de los discos con Smartmontools:
 
