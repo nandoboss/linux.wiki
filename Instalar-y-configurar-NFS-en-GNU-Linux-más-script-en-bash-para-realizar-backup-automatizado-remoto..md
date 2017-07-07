@@ -132,7 +132,7 @@ El servicio NFS depende del servicio portmap y por lo general no funcionará si 
 
 #!/bin/bash
 
-#######################################################################################################`
+#######################################################################################################
 #
 # Script en bash para realizar full backup a través de NFS.
 # Se incluyen los siguientes directorios: /bin /boot /etc /home /lib /media /mnt /opt /root /sbin /selinux /src /sys /tmp /usr /var
