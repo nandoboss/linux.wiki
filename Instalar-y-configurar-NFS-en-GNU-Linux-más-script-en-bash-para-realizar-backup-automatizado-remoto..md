@@ -195,3 +195,5 @@ http://wiki.r1soft.com/display/ServerBackup/Configure+NFS+server+on+Linux
 https://help.ubuntu.com/lts/serverguide/backup-shellscripts.html
 
 http://www.onlamp.com/pub/a/linux/2003/03/06/nfs_backup.html
+
+https://www.sdc.com.jo/english/index.php?option=com_content&task=view&id=696&Itemid=67
