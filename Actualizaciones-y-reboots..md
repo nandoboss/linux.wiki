@@ -10,3 +10,7 @@
 ## Actualizar SuSE
 
 ## ¿Reboots o no reboots y cuándo hacerlos?
+
+KernelCare
+
+Ksplice
