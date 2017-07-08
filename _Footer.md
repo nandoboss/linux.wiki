@@ -1,1 +1,1 @@
-Footer.
+Todos los derechos reservados. Si he utilizado fuentes externas para realizar la documentación, las mismas se citan en todos los artículos de la wiki.
