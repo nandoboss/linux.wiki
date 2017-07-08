@@ -37,4 +37,4 @@ Comprensión Gzip = 5
 
 ### Fuente:
 
-https://wiki.mikejung.biz/Apache
+https://wiki.mikejung.biz/
