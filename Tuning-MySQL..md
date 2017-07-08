@@ -24,3 +24,9 @@ Desde el proyecto oficial:
 
 `./mysqltuner.pl`
 
+Localizar el archivo "my.cnf"
+
+`mysql --help | grep "Default options" -A 1`
+
+
+
