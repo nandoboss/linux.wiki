@@ -1,9 +1,5 @@
 En construcción...
 
-## ¿Qué es una Variable?
-
-Una variable es un dato que se almacena en la memoria.
-
 ## ¡El Hola Mundo en bash scripting!
 
 `#!/bin/bash`
@@ -13,6 +9,14 @@ Una variable es un dato que se almacena en la memoria.
 `echo "Hello World!"`
 
 ### ¡El hola mundo un poco más avanzado!
+
+## ¿Qué es una Variable?
+
+Una variable es un dato que se almacena en la memoria.
+
+## Declarar una variable.
+
+## Funciones.
 
 ## ¿Cómo ejecutar un shell script?
 
