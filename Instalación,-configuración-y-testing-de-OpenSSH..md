@@ -174,7 +174,7 @@ Realizamos la conexión remota:
 
 `ssh -p 2220 usuario@ipv4`
 
-## Script para automatizar la configuración de SSH:
+## Script en bash para automatizar la configuración de SSH:
 
 `#!/bin/bash`
 
