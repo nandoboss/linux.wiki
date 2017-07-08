@@ -30,6 +30,8 @@ Desde el proyecto oficial:
 
 ## Algunos valores:
 
+Estos valores son recomendables añadirlos al archivo de configuración de MySQL "my.cnf". Es más, ayudaran a mejorar el rendimiento a MySQL.
+
 `echo -e "query_cache_type = 1" >> /etc/my.cnf`
 
 
