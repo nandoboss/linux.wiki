@@ -34,8 +34,9 @@ Estos valores son recomendables añadirlos al archivo de configuración de MySQL
 
 Es más, ayudaran a mejorar el rendimiento a MySQL.
 
-`echo -e "query_cache_type = 1" >> /etc/my.cnf`
+`echo -e "collation_server = utf8_unicode_ci" >> /etc/my.cnf`
 
+`echo -e "query_cache_type = 1" >> /etc/my.cnf`
 
 **NOTA:** ¡Pasar el script cada 24/48 horas! ¡Mejor cada 48 horas si sois muy obsesos del tuning para que el script pueda coger mejores valores para poder afinar!
 
