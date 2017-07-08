@@ -8,11 +8,13 @@ Una variable es un dato que se almacena en la memoria.
 
 `#!/bin/bash`
 
-`# Mi primer script`
+`# Mi primer shell script`
 
 `echo "Hello World!"`
 
-## ¿Cómo ejecutar un script?
+### El hola mundo un poco más avanzado!
+
+## ¿Cómo ejecutar un shell script?
 
 `chmod +x script.sh`
 
