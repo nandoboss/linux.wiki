@@ -12,7 +12,7 @@ Una variable es un dato que se almacena en la memoria.
 
 `echo "Hello World!"`
 
-### El hola mundo un poco más avanzado!
+### ¡El hola mundo un poco más avanzado!
 
 ## ¿Cómo ejecutar un shell script?
 
