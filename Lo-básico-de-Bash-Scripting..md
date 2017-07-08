@@ -14,6 +14,6 @@ Una variable es un dato que se almacena en la memoria.
 
 ## ¿Cómo ejecutar un script?
 
-chmod +x scipt.sh
+`chmod +x script.sh`
 
-./script.sh
+`./script.sh`
