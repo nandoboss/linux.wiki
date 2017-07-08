@@ -36,7 +36,7 @@ Es más, introducir los siguientes valores ayudara a mejorar el rendimiento de M
 
 `echo -e "collation_server = utf8_unicode_ci" >> /etc/my.cnf`
 
-echo -e "# Configuración de la caché y del búfer" >> /etc/my.cnf
+`echo -e "# Configuración de la caché y del búfer" >> /etc/my.cnf`
 
 `echo -e "query_cache_type = 1" >> /etc/my.cnf`
 
