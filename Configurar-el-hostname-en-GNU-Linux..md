@@ -118,7 +118,7 @@ Este método garantiza que se produzcan todos los cambios necesarios en el siste
 
 ## ¿Cómo cambiar el hostname en VestaCP?
 
-Fuente:
+### Fuente:
 
 https://documentation.cpanel.net/display/ALD/The+set_hostname+Utility
 https://wiki.debian.org/HowTo/ChangeHostname
