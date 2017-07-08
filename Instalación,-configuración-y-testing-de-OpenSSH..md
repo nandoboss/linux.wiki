@@ -180,7 +180,7 @@ Realizamos la conexión remota:
 
 `sed -i 's/#Port 22/Port 2220/g' /etc/ssh/sshd_config`
 
-`sed -i 's/# %wheel/%wheel/g' /etc/sudoers`
+`sed -i 's/#%wheel/%wheel/g' /etc/sudoers`
 
 `systemctl restart sshd.service`
 
