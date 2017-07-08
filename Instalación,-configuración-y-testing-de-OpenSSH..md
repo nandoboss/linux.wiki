@@ -160,13 +160,6 @@ Usaremos el algoritmo ed25519 para crear la llave en nuestro server. El algoritm
 
 **Hashing SSH**
 
-**Proteger el fichero known_host:**
-* MD5
-* SHA1
-* SHA256
-
-`ssh-keygen -H`
-
 ## TCP Wrappers
 
 ## Testing SSH
@@ -179,8 +172,7 @@ Realizamos la conexión remota:
 
 `ssh -p 2220 usuario@ipv4`
 
-
-Fuente:
+### Fuente:
 
 https://raw.githubusercontent.com/vitalk/serv-recipes/master/install/secure-ssh.sh
 https://twitter.com/n1mh: La parte de ocultar DebianBanner y de no mostrar la versión del paquete de OpenSSH.
