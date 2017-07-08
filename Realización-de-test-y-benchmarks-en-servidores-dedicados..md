@@ -8,6 +8,8 @@ Iperf
 
 Mytraceroute
 
+iozone
+
 ## CPU:
 
 tscp:
