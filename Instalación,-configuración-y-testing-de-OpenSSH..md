@@ -184,7 +184,7 @@ Realizamos la conexión remota:
 
 `sed -i 's/#%wheel/%wheel/g' /etc/sudoers`
 
-`systemctl restart sshd.service`
+`sudo systemctl restart sshd.service`
 
 ### Fuente:
 
