@@ -14,13 +14,13 @@ En Debian, desde aptitude:
 
 Desde el proyecto oficial:
 
-cd /sbin
+`cd /sbin`
 
-rm -f mysqltuner.pl
+`rm -f mysqltuner.pl`
 
-wget -N --no-check-certificate https://raw.githubusercontent.com/major/MySQLTuner-perl/master/mysqltuner.pl
+`wget -N --no-check-certificate https://raw.githubusercontent.com/major/MySQLTuner-perl/master/mysqltuner.pl`
 
-chmod 700 mysqltuner
+`chmod 700 mysqltuner`
 
-./mysqltuner.pl
+`./mysqltuner.pl`
 
