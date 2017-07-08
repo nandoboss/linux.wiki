@@ -1,5 +1,7 @@
 # Tutorial de OpenSSH
 
+En construcción...
+
 Para medir la fortaleza de tus contraseñas puedes usar los siguientes sitios online:
 
 https://howsecureismypassword.net o http://www.passwordmeter.com
