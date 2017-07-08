@@ -20,5 +20,3 @@ O mediante aptitude:
 ## KernelCare
 
 ## Ksplice
-
-### Fuente:
