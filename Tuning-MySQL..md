@@ -30,6 +30,9 @@ Desde el proyecto oficial:
 
 ## Algunos valores:
 
+`echo -e "query_cache_type = 1" >> /etc/my.cnf`
+
+
 **NOTA:** ¡Pasar el script cada 24/48 horas! ¡Mejor cada 48 horas si sois muy obsesos del tuning para que el script pueda coger mejores valores para poder afinar!
 
 **NOTA 2:** ¡Activar el ACHI en la BIOS a través del KVM para ganar en velocidad de rotación en los discos! 
