@@ -11,6 +11,6 @@
 
 ## ¿Reboots o no reboots y cuándo hacerlos?
 
-KernelCare
+## KernelCare
 
-Ksplice
+## Ksplice
