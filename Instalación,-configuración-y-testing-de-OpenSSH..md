@@ -189,4 +189,3 @@ Realizamos la conexión remota:
 ### Fuente:
 
 https://raw.githubusercontent.com/vitalk/serv-recipes/master/install/secure-ssh.sh
-https://twitter.com/n1mh: La parte de ocultar DebianBanner y de no mostrar la versión del paquete de OpenSSH.
