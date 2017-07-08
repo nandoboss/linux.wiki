@@ -174,6 +174,16 @@ Realizamos la conexión remota:
 
 `ssh -p 2220 usuario@ipv4`
 
+## Script para automatizar la configuración de SSH:
+
+`#!/bin/bash`
+
+`sed -i 's/#Port 22/Port 2220/g' /etc/ssh/sshd_config`
+
+`sed -i 's/# %wheel/%wheel/g' /etc/sudoers`
+
+`systemctl restart sshd.service`
+
 ### Fuente:
 
 https://raw.githubusercontent.com/vitalk/serv-recipes/master/install/secure-ssh.sh
