@@ -32,7 +32,7 @@ Desde el proyecto oficial:
 
 Estos valores son recomendables añadirlos al archivo de configuración de MySQL "my.cnf".
 
-Es más, ayudaran a mejorar el rendimiento a MySQL.
+Es más, introducir los siguientes valores ayudara a mejorar el rendimiento de MySQL.
 
 `echo -e "collation_server = utf8_unicode_ci" >> /etc/my.cnf`
 
