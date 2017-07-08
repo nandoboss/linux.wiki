@@ -1,1 +1,1 @@
-El contenido de esta wiki es completamente libre. Usted puede usarlo para su propio beneficio. Si he utilizado fuentes externas para realizar la documentación, las mismas se citan en todos los artículos de la wiki.
+El contenido de esta wiki es completamente libre. Usted puede usarlo para su propio beneficio. Si he utilizado fuentes externas para realizar la documentación, las mismas se citan en todos los artículos de la wiki. Los tutoriales y scripts publicados aquí han sido probados previamente.
