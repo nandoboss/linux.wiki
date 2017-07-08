@@ -1,6 +1,6 @@
 Para shells en bash la PS1 se configura en el archivo: ~/.bashrc
 
-Para saber que shell utilizamos:
+## Para saber que shell utilizamos:
 
 `echo $SHELL`
 
