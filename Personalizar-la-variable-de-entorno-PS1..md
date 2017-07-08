@@ -6,27 +6,29 @@ Para shells en bash la PS1 se configura en el archivo: ~/.bashrc
 
 Aunque normalmente nos vendrá la shell bash configurada ya por defecto.
 
+## Personalizar la variable de entorno PS1
+
 Desde la terminal:
 
 `echo $PS1`
 
-Hacemos un backup del archivo ~/.bashrc
+Hacemos un backup del archivo `~/.bashrc`
 
-Nos situamos en el directorio /etc
+Nos situamos en el directorio `/etc`
 
 `cd /etc`
 
 `cp ~/.bashrc ~/.bashrc.backup`
 
-Editamos el archivo ~/.bashrc
+Editamos el archivo `~/.bashrc`
 
 `vi ~/.bashrc`
 
-Personalizamos la variable PS1:
+## Personalizamos la variable PS1:
 
 `PS1='[\u@\h \W]\$ '`
 
-Y finalmente recargamos el entorno con:
+## Y finalmente recargamos el entorno con:
 
 `source ~/.bashrc`
 
