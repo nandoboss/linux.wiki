@@ -176,7 +176,9 @@ Realizamos la conexión remota:
 
 ## Script en bash para automatizar la configuración de SSH:
 
-El script cambia el puerto default de ssh, que es el número 22, por el puerto número 2220 para impedir los ataques de fuerza bruta en ssh. 
+`El script cambia el puerto default de ssh, que es el número 22, por el puerto número 2220 para impedir los ataques de fuerza bruta en ssh.`
+
+`Cambia el estado de PermitRootLogin yes, a PermitRootLogin no.`
 
 `#!/bin/bash`
 
