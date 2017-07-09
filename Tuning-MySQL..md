@@ -1,5 +1,3 @@
-En construcción...
-
 ## Debian
 
 En Debian, desde aptitude:
