@@ -4,7 +4,7 @@ En construcción...
 
 LAMP son las siglas en inglés de Linux, Apache, MySQL y PHP. Mediante la combinación de estás tecnologías podemos montar un servidor web tanto para entorno de desarrollo como para entorno de proudcción 100% profesional, estable y seguro. Aunque esto último ya depende más de la capacidad técnica del propio sysadmin y de si hace o no la instalación y configuración de forma chapuzera o bien echa...
 
-Cuando instalemos el entorno LAMP tenemos que medir si queremos más seguridad o más rendimiento para nuestro proyecto. Hay que hacer un balance medio. Por ejemplo: Si instalamos el módulo mod_php "DSO" en php ganaremos en recursos pero perderemos en seguridad. Actualmente se está instalando FastCGI o PHP-FPM. Antes se instalaba el mod_php "DSO".
+Cuando instalemos el entorno LAMP tenemos que medir si queremos más seguridad o más rendimiento para nuestro proyecto. Hay que hacer un balance medio. ¿Qué queremos más seguridad o más rendimiento? Por ejemplo: Si instalamos el módulo mod_php "DSO" en php ganaremos en recursos pero perderemos en seguridad. Actualmente se está instalando FastCGI o PHP-FPM. Antes se instalaba el mod_php "DSO". En apache también disponemos de varios módulos de multi procesamiento o "MPM". Actualmente Event es el que más se usa si queremos ganar en rendimiento. Con el "MPM ITK", todavía en fase experimental, ganamos en seguridad, pues dicho módulo permite ejecutar cada "Virtual Host" bajo un "uid" y "gid" separados.  
 
 ## Entorno de desarrollo y entorno de producción.
 
