@@ -16,7 +16,11 @@ Para poder instalar un entorno LAMP necesitaremos una distro GNU/Linux para ento
 
 Deberemos de realizar una instalación **"Minimal"**, es decir, sin entorno gráfico y solo los paquetes necesarios, y a continuación instalar los compiladores, las librerías y los módulos que requiera dicho proyecto. Normalmente en los servidores compartidos de hosting se suelen poner niveles de seguridad bastante estrictos al compartir el mismo servidor con otras webs.
 
-Los compiladores de C y C++.
+En el **OS base** habría que instalar el siguiente software:
+
+* Flex
+
+* Los compiladores de C y C++.
 
 En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. ¿Qué es lo que instala el grupo Development Tools en CentOS? Pues instala lo siguiente:
 
