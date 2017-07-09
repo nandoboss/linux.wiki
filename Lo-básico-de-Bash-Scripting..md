@@ -30,8 +30,8 @@ function name_function(){
 	code_of_function
 }
 
-if [expression]; then
+`if [expression]; then`
 
-sed -i 's//g'
+`sed -i 's//g'`
 
-sed -e 'query_cache_type = 1' >> /etc/my.cnf
+`sed -e 'query_cache_type = 1' >> /etc/my.cnf`
