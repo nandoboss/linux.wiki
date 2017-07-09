@@ -68,6 +68,8 @@ Habilitado: On.
 
 Y 2: Bajo solicitud.
 
+## Monitor de MySQL.
+
 ### Listar max_connections:
 
 `show variables like "max_connections";`
