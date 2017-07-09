@@ -1,3 +1,5 @@
+Hay dos formas únicas posibles para optimizar o tunear MySQL. Una es a mano y monitorizando la aplicación con el programa Zabbix y la otra con el script MySQLTuner.
+
 ## Debian
 
 En Debian, desde aptitude:
