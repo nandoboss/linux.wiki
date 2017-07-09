@@ -7,6 +7,9 @@ fdisk
 cfdisk
 grep
 egrep
+cat /proc/cpuinfo
+cat /proc/cpuinfo | grep "model name"
+cat /proc/meminfo
 
 ## SSH Commands
 
