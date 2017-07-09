@@ -24,5 +24,7 @@ Los compiladores de C y C++.
 
 ## Instalar MySQL.
 
+Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de MySQL para funcionar correctamente.
+
 ## Instalar PHP.
 
