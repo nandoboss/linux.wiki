@@ -74,6 +74,8 @@ Y 2: Bajo solicitud.
 
 ### Listar max_connections:
 
+Para asignar el valor `max_connections` en MySQL primero se deben ver las conexiónes con el comando `SHOW STATUS;` en el monitor de MySQL.
+
 `show variables like "max_connections";`
 
 Por defecto viene configurado en: 100.
