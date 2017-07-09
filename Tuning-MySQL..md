@@ -58,6 +58,8 @@ Es más, introducir los siguientes valores ayudara a mejorar el rendimiento de M
 
 `echo -e "# Configuración de la caché y del búfer" >> /etc/my.cnf`
 
+`echo -e "max_connections = 200" >> /etc/my.cnf`
+
 `echo -e "query_cache_type = 1" >> /etc/my.cnf`
 
 Para `query_cache_type` hay tres posibles opciones:
