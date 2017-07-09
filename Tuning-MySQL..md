@@ -68,7 +68,7 @@ Y 2: Bajo solicitud.
 
 ### Listar max_connections:
 
-show variables like "max_connections";
+`show variables like "max_connections";`
 
 Por defecto: 100
 
