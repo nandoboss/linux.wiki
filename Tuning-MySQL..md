@@ -2,6 +2,8 @@ Hay dos formas únicas posibles de optimizar o tunear MySQL. Una es de cabeza y 
 
 Si lo haces de cabeza tienes que saber muy bien lo que haces, o en caso de que no sepas lo que haces puedes llegar a empeorar el rendimiento de MySQL.
 
+Aunque siempre hay algunos tips generales que se pueden aplicar si estás empezando en esto del tuning de MySQL.
+
 ## Monitorear MySQL con Zabbix.
 
 ## Debian
