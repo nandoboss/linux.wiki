@@ -18,7 +18,7 @@ Deberemos de realizar una instalación **"Minimal"**, es decir, sin entorno grá
 
 Los compiladores de C y C++.
 
-En CentOS basta con instalar el grupo **"Development Tools"** en **YUM**.
+En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**.
 
 `sudo yum groupinstall 'Development Tools'`
 
@@ -33,7 +33,6 @@ Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 ## Comprobar el MPM:
 
 `sudo httpd -V | grep MPM`
-
 
 ### Los diferentes MPM de Apache.
 
