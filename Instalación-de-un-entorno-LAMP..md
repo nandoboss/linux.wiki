@@ -14,7 +14,7 @@ Cuando instalemos el entorno LAMP tenemos que medir si queremos más seguridad o
 
 Para poder instalar un entorno LAMP necesitaremos una distro GNU/Linux para entorno de servidor y con soporte "LTS" como puede ser: Debian, Ubuntu Server, RedHat, CentOS o SuSE.
 
-Deberemos de realizar una instalación **"Minimal"**, es decir, sin entorno gráfico y solo los paquetes necesarios, y a continuación instalar los compiladores, las librerías y los módulos que requiera dicho proyecto.
+Deberemos de realizar una instalación **"Minimal"**, es decir, sin entorno gráfico y solo los paquetes necesarios, y a continuación instalar los compiladores, las librerías y los módulos que requiera dicho proyecto. Normalmente en los servidores compartidos de hosting se suelen poner niveles de seguridad bastante estrictos al compartir el mismo servidor con otras webs.
 
 Los compiladores de C y C++.
 
