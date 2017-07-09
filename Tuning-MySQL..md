@@ -6,7 +6,7 @@ Aunque siempre hay algunos tips generales que se pueden aplicar si estás empeza
 
 ## Algunos tips:
 
-* Siempre plataforma x86_64 para aprovechar lo máximo posible la RAM. El MySQL para sistemas operativos de x86 solo mapea hasta 2GB de memoria.
+* Siempre arquitectura x86_64 para aprovechar lo máximo posible la RAM. El MySQL para sistemas operativos de x86 solo mapea hasta 2GB de memoria.
 
 * Tener la última versión disponible instalada ayuda a mejorar el rendimiento general a MySQL.
 
