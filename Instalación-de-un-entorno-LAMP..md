@@ -18,7 +18,9 @@ Deberemos de realizar una instalación **"Minimal"**, es decir, sin entorno grá
 
 Los compiladores de C y C++.
 
-En CentOS basta con instalar el grupo **"Development"** en **YUM**.
+En CentOS basta con instalar el grupo **"Development Tools"** en **YUM**.
+
+`sudo yum groupinstall 'Development Tools'`
 
 ## Instalar Apache 2.4.
 
