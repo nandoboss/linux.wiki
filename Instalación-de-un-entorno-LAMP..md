@@ -22,7 +22,9 @@ Los compiladores de C y C++.
 
 ### ¿Cómo elegir un MPM?
 
-Actualmente se está usando el MPM Event para montar servidores web bajo Apache. **MPM Event** es el módulo de **Apache** que actualmente ofrece un mayor rendimiento. Bastante similar a la velocidad de despacho que puede alcanzar el webserver ligero **Nginx**.
+Actualmente se está usando el MPM Event para montar servidores web bajo Apache. **MPM Event** es el módulo de **Apache** que actualmente ofrece un mayor rendimiento. Bastante similar a la velocidad de despacho que puede alcanzar el webserver ligero **Nginx**. **Nginx** es ideal para servir contenido estático.
+
+Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 
 ## Comprobar el MPM:
 
