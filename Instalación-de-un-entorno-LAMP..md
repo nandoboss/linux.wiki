@@ -10,7 +10,7 @@ LAMP son las siglas en inglés de Linux, Apache, MySQL y PHP. Mediante la combin
 
 ### ¿Qué es el sistema operativo base?
 
-Para poder instalar un entorno LAMP necesitaremos una distro GNU/Linux para entorno servidor y con soporte "LTS" como puede ser: Debian, Ubuntu Server, RedHat, CentOS o SuSE.
+Para poder instalar un entorno LAMP necesitaremos una distro GNU/Linux para entorno de servidor y con soporte "LTS" como puede ser: Debian, Ubuntu Server, RedHat, CentOS o SuSE.
 
 Deberemos de realizar una instalación **"Minimal"** y instalar los compiladores, las librerías y los módulos que requiera dicho proyecto.
 
