@@ -78,7 +78,7 @@ Y 2: Bajo solicitud.
 
 Por defecto viene configurado en: 100.
 
-Se debe aumentar el valor `max_connections` **con precaución**. Normalmente no a más de 200. Si se aumenta por un valor más alto el MySQL empezara a consumir RAM.
+Se debe aumentar el valor `max_connections` **con precaución**. Normalmente no a más de 200. Si se aumenta por un valor más alto el MySQL empezara a consumir RAM y es cuando empezaran los problemas de inestabilidad. **Cuidado** con asignar valores altos.
 
 **NOTA:** ¡Pasar el script cada 24/48 horas! ¡Mejor cada 48 horas si sois muy obsesos del tuning para que el script pueda coger mejores valores para poder afinar!
 
