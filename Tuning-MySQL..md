@@ -58,7 +58,7 @@ Es más, introducir los siguientes valores ayudara a mejorar el rendimiento de M
 
 `echo -e "# Configuración de la caché y del búfer" >> /etc/my.cnf`
 
-`echo -e "max_connections = 200" >> /etc/my.cnf`
+`echo -e "max_connections = 100" >> /etc/my.cnf`
 
 `echo -e "query_cache_type = 1" >> /etc/my.cnf`
 
@@ -78,7 +78,7 @@ Y 2: Bajo solicitud.
 
 Por defecto viene configurado en: 100.
 
-Se debe aumentar el valor `max_connections` **con precaución**. Normalmente no a más de 200.
+Se debe aumentar el valor `max_connections` **con precaución**. Normalmente no a más de 100.
 
 Si se aumenta por un valor más alto el MySQL empezara a consumir RAM y es cuando empezaran los problemas de inestabilidad. 
 
