@@ -30,7 +30,7 @@ function name_function(){
 	code_of_function
 }
 
-if []; then
+if [expression]; then
 
 sed -i 's//g'
 
