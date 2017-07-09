@@ -33,6 +33,8 @@ Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 
 ### Los diferentes MPM de Apache.
 
+## Algunos valores para FastCGI.
+
 ## Instalar MySQL.
 
 Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de MySQL para funcionar correctamente.
