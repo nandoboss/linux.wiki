@@ -1,4 +1,6 @@
-Hay dos formas únicas posibles de optimizar o tunear MySQL. Una es a mano y monitorizando la aplicación con el programa Zabbix y la otra forma es hacerlo con el script MySQLTuner.
+Hay dos formas únicas posibles de optimizar o tunear MySQL. Una es de cabeza y monitorizando la aplicación con el programa Zabbix y la otra forma es hacerlo con el script MySQLTuner.
+
+Si lo haces de cabeza tienes que saber muy bien lo que haces, o en caso de que no sepas lo que haces puedes llegar a empeorar el rendimiento de MySQL.
 
 ## Monitorear MySQL con Zabbix.
 
