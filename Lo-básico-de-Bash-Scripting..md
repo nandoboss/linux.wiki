@@ -23,3 +23,15 @@ Una variable es un dato que se almacena en la memoria.
 `chmod +x script.sh`
 
 `./script.sh`
+
+#!/bin/bash
+
+function name_function(){
+	code_of_function
+}
+
+if []; then
+
+sed -i 's//g'
+
+sed -e 'query_cache_type = 1' >> /etc/my.cnf
