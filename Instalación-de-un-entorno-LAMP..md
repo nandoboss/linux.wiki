@@ -18,7 +18,24 @@ Deberemos de realizar una instalación **"Minimal"**, es decir, sin entorno grá
 
 Los compiladores de C y C++.
 
-En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**.
+En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. ¿Qué es lo que instala el grupo Development Tools en CentOS? Pues instala lo siguiente:
+
+* flex
+* gcc c/c++ compiler
+* redhat-rpm-config
+* strace
+* rpm-build
+* make
+* pkgconfig
+* gettext
+* automake
+* strace64
+* gdb
+* bison
+* libtool
+* autoconf
+* gcc-c++ compiler
+* binutils and all dependencies.
 
 `sudo yum groupinstall 'Development Tools'`
 
