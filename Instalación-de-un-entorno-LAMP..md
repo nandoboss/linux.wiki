@@ -14,7 +14,7 @@ Para poder instalar un entorno LAMP necesitaremos una distro GNU/Linux para ento
 
 Deberemos de realizar una instalación **"Minimal"** y instalar los compiladores, las librerías y los módulos que requiera dicho proyecto.
 
-Los compiladores C y C++
+Los compiladores de C y C++.
 
 ## Instalar Apache 2.4.
 
