@@ -36,6 +36,8 @@ function name_function(){
 
 `if [expression]; then`
 
+## ¡Un poco de sed!
+
 `sed -i 's//g'`
 
 `sed -e 'query_cache_type = 1' >> /etc/my.cnf`
