@@ -36,7 +36,7 @@ Desde el proyecto oficial:
 
 `./mysqltuner.pl`
 
-## Localizar el archivo "my.cnf"
+## Localizar el archivo de configuración "my.cnf" de MySQL.
 
 Puedes utilizar mysql más grep para encontrar el archivo de configuración. Aunque normalmente en CentOS se encuentra en el path `/etc/my.cnf` y en Debian en el siguiente path: `/etc/mysql/my.cnf `
 
