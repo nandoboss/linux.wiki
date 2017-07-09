@@ -38,6 +38,8 @@ Desde el proyecto oficial:
 
 ## Localizar el archivo "my.cnf"
 
+Puedes utilizar mysql más grep para encontrar el archivo de configuración. Aunque normalmente en CentOS se encuentra en el path `/etc/my.cnf` y en Debian en el siguiente path: `/etc/mysql/my.cnf `
+
 `mysql --help | grep "Default options" -A 1`
 
 ## Algunos valores:
