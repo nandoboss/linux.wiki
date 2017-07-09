@@ -4,6 +4,8 @@ En construcción...
 
 LAMP son las siglas en inglés de Linux, Apache, MySQL y PHP. Mediante la combinación de estás tecnologías podemos montar un servidor web tanto para entorno de desarrollo como para entorno de proudcción 100% profesional, estable y seguro.
 
+Cuando instalemos el entorno LAMP tenemos que medir si queremos más seguridad o más rendimiento para nuestro proyecto. Hay que hacer un balance medio. Por ejemplo: Si instalamos mod_php ganaremos en recursos pero perderemos en seguridad.
+
 ## Entorno de desarrollo y entorno de producción.
 
 ## Instalar el OS base.
