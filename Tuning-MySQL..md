@@ -72,6 +72,8 @@ Y 2: Bajo solicitud.
 
 Por defecto: 100
 
+Aumentar el `max_connections` con precaución. Normalmente no a más de 200.
+
 **NOTA:** ¡Pasar el script cada 24/48 horas! ¡Mejor cada 48 horas si sois muy obsesos del tuning para que el script pueda coger mejores valores para poder afinar!
 
 **NOTA 2:** ¡Activar el ACHI en la BIOS a través del KVM para ganar en velocidad de rotación en los discos! En algunos CPD puede que ACHI ya venga activado por defecto. No esta demás comprobarlo...
