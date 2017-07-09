@@ -24,6 +24,11 @@ Los compiladores de C y C++.
 
 Actualmente se está usando el MPM Event para montar servidores web bajo Apache. **MPM Event** es el módulo de **Apache** que actualmente ofrece un mayor rendimiento. Bastante similar a la velocidad de despacho que puede alcanzar el webserver ligero **Nginx**.
 
+## Comprobar el MPM:
+
+`sudo httpd -V | grep MPM`
+
+
 ### Los diferentes MPM de Apache.
 
 ## Instalar MySQL.
