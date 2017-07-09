@@ -4,6 +4,12 @@ Si lo haces de cabeza tienes que saber muy bien lo que haces, o en caso de que n
 
 Aunque siempre hay algunos tips generales que se pueden aplicar si estás empezando en esto del tuning de MySQL.
 
+## Algunos tips:
+
+* Siempre plataforma x86_64 para aprovechar lo máximo posible la RAM. El MySQL para sistemas operativos de x86 solo mapea hasta 2GB de memoria.
+
+* Tener la última versión disponible instalada ayuda a mejorar el rendimiento general a MySQL.
+
 ## Monitorear MySQL con Zabbix.
 
 ## Debian
