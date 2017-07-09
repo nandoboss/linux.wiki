@@ -1,5 +1,9 @@
 En construcción...
 
+## ¡Shebang!
+
+`#!/bin/bash`
+
 ## ¡El Hola Mundo en bash scripting!
 
 `#!/bin/bash`
