@@ -20,6 +20,10 @@ Los compiladores de C y C++.
 
 ## Instalar Apache 2.4.
 
+### ¿Cómo elegir un MPM?
+
+Actualmente se está usando el MPM Event para montar servidores web bajo Apache. **MPM Event** es el módulo de **Apache** que actualmente ofrece un mayor rendimiento. Bastante similar a la velocidad de despacho que puede alcanzar el webserver **Nginx**.
+
 ### Los diferentes MPM de Apache.
 
 ## Instalar MySQL.
