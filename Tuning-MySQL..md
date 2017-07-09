@@ -70,9 +70,9 @@ Y 2: Bajo solicitud.
 
 `show variables like "max_connections";`
 
-Por defecto: 100
+Por defecto: 100.
 
-Aumentar el `max_connections` con precaución. Normalmente no a más de 200.
+Aumentar el `max_connections` con precaución. Normalmente no a más de 200. Si se aumenta por un valor más alto el MySQL empezara a consumir RAM.
 
 **NOTA:** ¡Pasar el script cada 24/48 horas! ¡Mejor cada 48 horas si sois muy obsesos del tuning para que el script pueda coger mejores valores para poder afinar!
 
