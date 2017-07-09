@@ -1,0 +1,22 @@
+En construcción...
+
+## ¿Qué es LAMP?
+
+LAMP son las siglas en inglés de Linux, Apache, MySQL y PHP. Mediante la combinación de estás tecnologías podemos montar un servidor web tanto para entorno de desarrollo como para entorno de proudcción 100% profesional, estable y seguro.
+
+## Instalar el OS base.
+
+### ¿Qué es el sistema operativo base?
+
+Para poder instalar un entorno LAMP necesitaremos una distro GNU/Linux para entorno servidor y con soporte "LTS" como puede ser: Debian, Ubuntu Server, RedHat, CentOS o SuSE.
+
+Deberemos de realizar una instalación **"Minimal"** y instalar los compiladores, las librerías y los módulos que requiera dicho proyecto.
+
+Los compiladores C y C++
+
+## Instalar Apache 2.4.
+
+## Instalar MySQL.
+
+## Instalar PHP.
+
