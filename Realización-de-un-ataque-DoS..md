@@ -2,12 +2,16 @@ En construcción...
 
 ***DISCLAIMER***
 
-La ley y los ataques de Denegación de Servicio o DoS.
+## La ley y los ataques de Denegación de Servicio o DoS.
 
 A fucker wannabe!
 
-hping3.
+`ping -l -t`
 
 Slowloris.
 
+hping3.
+
 UFONet.
+
+## Posibles defensas.
