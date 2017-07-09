@@ -32,6 +32,8 @@ Estos valores son recomendables añadirlos al archivo de configuración de MySQL
 
 Es más, introducir los siguientes valores ayudara a mejorar el rendimiento de MySQL.
 
+`#!/bin/bash`
+
 `echo -e "collation_server = utf8_unicode_ci" >> /etc/my.cnf`
 
 `echo -e "character-set-server = utf8" >> /etc/my.cnf`
