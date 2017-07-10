@@ -10,6 +10,7 @@ egrep
 cat /proc/cpuinfo
 cat /proc/cpuinfo | grep "model name"
 cat /proc/meminfo
+cat /proc/partitions
 
 ## SSH Commands
 
