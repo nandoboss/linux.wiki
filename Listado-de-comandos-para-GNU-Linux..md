@@ -173,13 +173,13 @@ LVM
 
 Firewall
 
-sed
+`sed`
 
-sed -i 's/=1/=0/g'
+`sed -i 's/=1/=0/g'`
 
-sed e
+`sed e`
 
-awk
+`awk`
 
 ### Fuente:
 https://www.gnu.org/software/sed/manual/sed.html
