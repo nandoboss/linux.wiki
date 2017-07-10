@@ -23,3 +23,7 @@ En construcción...
 ## Black hat
 
 ## Elite hackers
+
+## El camino para llegar a ser hacker...
+
+SysAdmin, DevOps, PenTest y finalmene Hacker.
