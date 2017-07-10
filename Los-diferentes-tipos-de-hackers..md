@@ -8,6 +8,8 @@ En construcción...
 
 ## ¿Qué es un ciberdelincuente?
 
+## ¿Cómo actuan los ciberdelincuentes?
+
 # Los diferentes tipos de hackers.
 
 Fucker wannabes
