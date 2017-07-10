@@ -1,5 +1,7 @@
 En construcción...
 
+`Hola, $USER!` Aquí encontraras lo más básico de bash scripting para empezar y algunos ejemplos...
+
 ## ¡Shebang!
 
 `#!/bin/bash`
@@ -41,5 +43,3 @@ function name_function(){
 `sed -i 's//g'`
 
 `sed -e 'query_cache_type = 1' >> /etc/my.cnf`
-
-`Hola, $USER!`
