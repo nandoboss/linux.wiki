@@ -1,10 +1,14 @@
 En construcción...
 
+# Definiciones.
+
 ## ¿Qué es un hacker?
 
 ## ¿Qué es un cracker?
 
 ## ¿Qué es un ciberdelincuente?
+
+# Los diferentes tipos de hackers.
 
 Fucker wannabes
 
