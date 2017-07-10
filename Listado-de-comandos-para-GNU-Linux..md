@@ -53,7 +53,11 @@ El comando ssh es un reemplazo seguro para los comandos rlogin, rsh y telnet. Pe
 
 `rpm --checksig`
 
-### Instalar paquetes .rpm:
+### Instalar paquetes .rpm
+
+`rpm -ivh`
+
+### Actualizar paquetes .rpm:
 
 `rpm -Uvh`
 
