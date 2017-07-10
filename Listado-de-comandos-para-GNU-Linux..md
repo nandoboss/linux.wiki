@@ -175,6 +175,10 @@ Firewall
 
 sed
 
+sed -i 's/=1/=0/g'
+
+sed e
+
 awk
 
 ### Fuente:
