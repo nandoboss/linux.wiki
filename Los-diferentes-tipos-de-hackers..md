@@ -12,14 +12,14 @@ En construcción...
 
 # Los diferentes tipos de hackers.
 
-Fucker wannabes
+## Fucker wannabes o "aspirantes putos".
 
-Script kiddies
+## Script kiddies
 
-Blue hat
+## Blue hat
 
-White hat
+## White hat
 
-Black hat
+## Black hat
 
-Elite hackers
+## Elite hackers
