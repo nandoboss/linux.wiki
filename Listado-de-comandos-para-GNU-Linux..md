@@ -141,7 +141,7 @@ Verificar las conexiones TIME_WAIT:
 
 `netstat -nat | awk '{print }' | sort | uniq -c`
 
-`netstat -ant | grep 80 | awk ‘{print }’ | sort | uniq -c | sort -n`
+`netstat -ant | grep 80 | awk ‘{print $6}’ | sort | uniq -c | sort -n`
 
 `lsoft`
 
