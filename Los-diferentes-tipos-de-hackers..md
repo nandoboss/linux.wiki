@@ -26,6 +26,6 @@ En construcción...
 
 ## El camino para llegar a ser hacker...
 
-SysAdmin, DevOps, PenTest y finalmente Hacker.
+SysAdmin, DevOps, Pentester, Programador y finalmente Hacker.
 
 ## Conocimientos que debe tener cada personaje.
