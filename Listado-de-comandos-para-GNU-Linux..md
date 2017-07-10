@@ -1,16 +1,30 @@
 `source`
-cmp
-wich
-find
-locate
-fdisk
-cfdisk
-grep
-egrep
-cat /proc/cpuinfo
-cat /proc/cpuinfo | grep "model name"
-cat /proc/meminfo
-cat /proc/partitions
+
+`cmp`
+
+`wich`
+
+`find`
+
+`locate`
+
+`fdisk`
+
+`cfdisk`
+
+`grep`
+
+`egrep`
+
+`cat /proc/cpuinfo`
+
+`cat /proc/cpuinfo | grep "model name"`
+
+`cat /proc/meminfo`
+
+`cat /proc/partitions`
+
+`hostnamectl`
 
 ## SSH Commands
 
