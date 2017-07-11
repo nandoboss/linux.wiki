@@ -4,7 +4,7 @@ Bueno. Está es la pregunta del millón. Desde un sólo sitio web o hasta 1.000 
 
 Para empezar podemos alquilar un servidor con la siguiente configuración.
 
-CPU: QuadCore.
+CPU: Single QuadCore.
 
 RAM:16 GB.
 
