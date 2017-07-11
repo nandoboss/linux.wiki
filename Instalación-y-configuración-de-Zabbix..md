@@ -6,7 +6,7 @@ En construcción...
 
 Apache.
 
-PHP: 5.4.0 o superior (PHP 7 no está soportado).
+PHP: 5.4.16. (PHP 7 no está soportado). 
 
 MySQL: 5.0.3 o superior.
 
