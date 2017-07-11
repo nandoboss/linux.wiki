@@ -4,11 +4,11 @@ En construcción...
 
 ## Requisitos básicos para instalar Zabbix.
 
-Apache.
+Apache 2.4.
 
-PHP: 5.4.16. (PHP 7 no está soportado). 
+PHP 5.4.16. (PHP 7 no está soportado). 
 
-MySQL: 5.0.3 o superior.
+MySQL 5.0.3.
 
 OpenIPMI: Requerido para la compatibilidad con IPMI.
 
