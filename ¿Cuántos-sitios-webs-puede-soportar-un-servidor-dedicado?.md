@@ -4,9 +4,12 @@ Bueno. Está es la pregunta del millón. Desde un sólo sitio web o hasta 1.000 
 
 Para empezar podemos alquilar un servidor con la siguiente configuración.
 
-CUP: QuadCore.
+CPU: QuadCore.
+
 RAM:16 GB.
+
 Discos:
+
 Sistema RAID 10 más "+ 2 discos de spare" por hardware con caché y BBU.
 
 Otra opción sería:
