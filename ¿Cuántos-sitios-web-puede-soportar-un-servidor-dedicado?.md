@@ -8,7 +8,7 @@ También cambiar Apache por el fork LiteSpeed en cPanel/WHM.
 
 O cambiar el MPM Prefor de Apache a MPM Event.
 
-O instalar Nginx con algún plugin a través del EasyApache.
+O instalar Nginx con algún plugin de terceros a través del EasyApache en cPanel/WHM.
 
 Para empezar podemos alquilar un servidor con la siguiente configuración.
 
