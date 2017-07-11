@@ -80,7 +80,7 @@ Para asignar el valor `max_connections` en MySQL primero se deben ver las conexi
 
 Por defecto viene configurado en: 100.
 
-Se debe aumentar el valor `max_connections` **con precaución**. Normalmente no a más de 100.
+Se debe aumentar el valor `max_connections` **con precaución**. Normalmente no a más de 100 o 200.
 
 Si se aumenta por un valor más alto el MySQL empezara a consumir RAM y es cuando empezaran los problemas de inestabilidad. 
 
