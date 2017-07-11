@@ -14,7 +14,7 @@ Para empezar podemos alquilar un servidor con la siguiente configuración.
 
 CPU: Single QuadCore.
 
-RAM: 16GB DDR3 1333Mhz ECC.
+RAM: 16GB DDR3 1333Mhz ECC. Intentar que no sea la "ValueRAM" de Kingston a ser posible. Samsung ATP mejor. Kingston es muy genérico.
 
 Discos:
 
