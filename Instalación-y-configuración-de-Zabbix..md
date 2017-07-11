@@ -33,6 +33,18 @@ Apache ya viene instalado en CentOS 7 por defecto, así que no hay que volverlo 
 
 Sólo hay que verificar si el servicio está levantado correctamente.
 
-`sudo yum -y update && sudo yum install`
+`sudo systemctl status httpd`
+
+En caso de que el servicio httpd no se encuentre iniciado:
+
+`sudo systemctl start httpd`
+
+Y para arrancarlo en el booteo:
+
+`sudo systemctl enable httpd`
+
+`sudo yum -y update && sudo yum install zabbix-server-mysql zabbix-web-mysql`
 
 ## Paso 2: Configurar repositorio Yum:
+
+`rpm -ivh http://repo.zabbix.com/zabbix/3.4/rhel/7/x86_64/zabbix-release-3.4-1.el7.noarch.rpm`
