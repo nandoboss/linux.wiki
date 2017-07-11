@@ -29,7 +29,9 @@ net-snmp: Requerido para el soporte SNMP.
 
 ## Paso 1: LAMP:
 
-Apache ya viene instalado en CentOS 7 por defecto, así que no hay que volverlo a instalar. Hay que verificar si el servicio está levantado correctamente.
+Apache ya viene instalado en CentOS 7 por defecto, así que no hay que volverlo a instalar.
+
+Sólo hay que verificar si el servicio está levantado correctamente.
 
 `sudo yum -y update && sudo yum install`
 
