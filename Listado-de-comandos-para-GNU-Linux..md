@@ -36,7 +36,7 @@ El comando ssh es un reemplazo seguro para los comandos rlogin, rsh y telnet. Pe
 
 `ssh -p220 usuario@ipv4`
 
-`ssh-keygen -t rsa`
+`ssh-keygen -b 2048 -t rsa`
 
 `ssh-copy-id usuario@hostremoto`
 
