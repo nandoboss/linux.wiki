@@ -13,7 +13,7 @@ Apache 2.4.
 
 PHP 5.4.16. (PHP 7 no está soportado). 
 
-MySQL 5.0.3.
+MySQL Server/proxy.
 
 OpenIPMI: Requerido para la compatibilidad con IPMI.
 
