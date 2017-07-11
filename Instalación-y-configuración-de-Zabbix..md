@@ -31,6 +31,8 @@ net-snmp: Requerido para el soporte SNMP.
 
 Apache ya viene instalado en CentOS 7 por defecto, así que no hay que volverlo a instalar.
 
+sudo rpm -qa | grep httpd
+
 Sólo hay que verificar si el servicio está levantado correctamente.
 
 `sudo systemctl status httpd`
