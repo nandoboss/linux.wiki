@@ -14,7 +14,7 @@ Para empezar podemos alquilar un servidor con la siguiente configuración.
 
 CPU: Single QuadCore.
 
-RAM: 16 GB ECC.
+RAM: 16GB DDR3 1333Mhz ECC.
 
 Discos:
 
