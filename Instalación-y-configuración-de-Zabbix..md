@@ -29,6 +29,6 @@ net-snmp: Requerido para el soporte SNMP.
 
 ## Paso 1: LAMP:
 
-`sudo yum instal httpd`
+`sudo yum install httpd`
 
 ## Paso 2: Configurar repositorio Yum:
