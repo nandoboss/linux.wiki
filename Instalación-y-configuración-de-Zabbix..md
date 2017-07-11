@@ -29,6 +29,6 @@ net-snmp: Requerido para el soporte SNMP.
 
 ## Paso 1: LAMP:
 
-`sudo yum install httpd`
+`sudo yum -y update && sudo yum install httpd php mysql mysql-server`
 
 ## Paso 2: Configurar repositorio Yum:
