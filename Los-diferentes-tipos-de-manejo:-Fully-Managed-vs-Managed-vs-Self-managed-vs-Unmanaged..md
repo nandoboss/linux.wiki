@@ -2,8 +2,8 @@ En construcción...
 
 ## Fully Managed.
 
-**Managed.**
+## Managed.
 
-**Self-managed.**
+## Self-managed.
 
-**Unmanaged**
+## Unmanaged.
