@@ -29,6 +29,8 @@ net-snmp: Requerido para el soporte SNMP.
 
 ## Paso 1: LAMP:
 
-`sudo yum -y update && sudo yum install httpd php mysql mysql-server`
+Apache ya viene instalado en CentOS 7 por defecto, así que no hay que volverlo a instalar. Hay que verificar si está levantado.
+
+`sudo yum -y update && sudo yum install`
 
 ## Paso 2: Configurar repositorio Yum:
