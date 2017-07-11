@@ -140,17 +140,7 @@ Con el parámetro -t seleccionamos el algoritmo.
 
 Con el parámetro -b seleccionamos el tamaño de la llave.
 
-`ssh-keygen -t rsa -b 4096`
-
-`ssh-keygen -t dsa`
-
-`ssh-keygen -t ecdsa -b 521`
-
-`ssh-keygen -t ed25519`
-
-Usaremos el algoritmo ed25519 para crear la llave en nuestro server. El algoritmo ed25519 ofrece una mayor seguridad, robustez y una buena performance frente a los algoritmos ECDSA y RSA. Recomendamos altamente su uso en servidores en producción.
-
-`ssh-keygen -t ed25519`
+`ssh-keygen -b 2048 -t rsa`
 
 **Asignación de los permisos:**
 
