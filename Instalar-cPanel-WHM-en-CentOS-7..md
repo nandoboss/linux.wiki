@@ -5,12 +5,17 @@ En construcción...
 ## Networking Requirements:
 
 FQDN.
+
 Valid ip address, subnet address and default gateway.
+
 Ethernet device with a static IP & hostname.
+
 Disable OS Firewall.
 
 ## Hardware Requirements:
 
 Processor: 226 Mhz.
+
 RAM: 1GB.
+
 Disk Space: Minimun 20GB. 40GB recommended.
