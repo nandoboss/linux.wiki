@@ -4,20 +4,20 @@ En construcción...
 
 ## Networking Requirements:
 
-FQDN.
+* FQDN.
 
-Valid ip address, subnet address and default gateway.
+* Valid ip address, subnet address and default gateway.
 
-Ethernet device with a static IP & hostname.
+* Ethernet device with a static IP & hostname.
 
-Disable OS Firewall.
+* Disable OS Firewall.
 
-Disable SELinux.
+* Disable SELinux.
 
 ## Hardware Requirements:
 
-Processor: 226 Mhz.
+* Processor: 226 Mhz.
 
-RAM: 1GB.
+* RAM: 1GB.
 
-Disk Space: Minimun 20GB. 40GB recommended.
+* Disk Space: Minimun 20GB. 40GB recommended.
