@@ -105,3 +105,55 @@ Salir de screen:
 ## Acceder a WHM.
 
 ## Cambiar el FQDN.
+
+## Software a instalar:
+
+Instalar CloudLinux.
+
+Instalar CloudLinux CageFS.
+
+Instalar CloudLinux Alt Packages
+
+Instalar cPRemote.
+
+Instalar Composer
+
+Instalar Pyxsoft Anti-Malware.
+
+Instalar CSF
+
+Instalar CSF-CMC.
+
+Instalar CSF-CMM.
+
+Instalar CSF-CMQ.
+
+Instalar CSF-CSE.
+
+Instalar CSF-CXS.
+
+Instalar Softaculous.
+
+Instalar Attracta.
+
+Instalar PostgreSQL.
+
+Instalar RFX-LMD.
+
+Instalar RFX-LSM.
+
+Instalar RFX-PRM.
+
+Instalar RFX-SIM.
+
+Instalar Reglas Comodo WAF.
+
+Opcional:
+
+Instalar Rvskin.
+
+Instalar Rvsitebuilder.
+
+Instalar Cloudflare.
+
+Instalar inmunify 360.
