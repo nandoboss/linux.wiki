@@ -38,7 +38,7 @@ Hay que tener la licencia activa y verificarla.
 
 ## Disable SELinux
 
-Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**.
+### Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**.
 
 `vi /etc/selinux/config`
 
@@ -62,15 +62,15 @@ Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**
 
 `SELINUXTYPE=targeted`
 
-Guardamos la configuración:
+### Guardamos la configuración:
 
 `:wq`
 
-Hacemos un reboot a la máquina:
+### Hacemos un reboot a la máquina:
 
 `sudo reboot`
 
-Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
+### Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
 
 `getenforce`
 
