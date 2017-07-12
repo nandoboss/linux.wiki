@@ -155,6 +155,12 @@ Verificar las conexiones TIME_WAIT:
 
 `tail -f /var/log/messages`
 
+`/var/log/messages` en cPanel/WHM, sólo guarda los logs de las siguientes aplicaciones:
+
+* BIND nameserver
+* ProFTP FTP server
+* Pure-FTP FTP server
+
 ### Correo
 
 `cat /usr/local/assp/maillog.txt | grep ip`
