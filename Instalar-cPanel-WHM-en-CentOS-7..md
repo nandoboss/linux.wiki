@@ -24,6 +24,12 @@ En construcción...
 
 ## Disable OS Firewall
 
+`sudo iptables-save > ~/firewall.rules`
+
+`sudo systemctl stop firewalld.service`
+
+`sudo systemctl disable firewalld.service`
+
 ## Disable SELinux
 
 ## Partitions
