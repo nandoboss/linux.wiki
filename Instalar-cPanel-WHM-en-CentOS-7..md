@@ -106,7 +106,7 @@ Salir de screen:
 
 ## Cambiar el FQDN.
 
-## Software a instalar:
+## Software adicional a instalar:
 
 Instalar CloudLinux.
 
