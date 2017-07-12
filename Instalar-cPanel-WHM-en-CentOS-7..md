@@ -38,7 +38,7 @@ Hay que tener la licencia activa y verificarla.
 
 ## Disable SELinux
 
-### Editamos el archivo de configuración de SELinux y ponemos: `SELINUX=disabled`.
+Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**.
 
 `vi /etc/selinux/config`
 
