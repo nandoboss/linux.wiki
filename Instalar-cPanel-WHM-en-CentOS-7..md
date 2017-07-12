@@ -87,3 +87,7 @@ Hay que tener la licencia activa y verificar la misma una vez que se haya comple
 ## Revisión de los logs.
 
 ## Verificar la licencia.
+
+## Acceder a WHM.
+
+## Cambiar el FQDN.
