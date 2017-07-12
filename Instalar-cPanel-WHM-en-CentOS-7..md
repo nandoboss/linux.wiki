@@ -86,6 +86,18 @@ Hay que tener la licencia activa y verificar la misma una vez que se haya comple
 
 `sudo yum -y update && sudo yum install screen`
 
+Ejecutar screen:
+
+`screen`
+
+Listas sesiones en funcionamiento de screen:
+
+`screen -ls`
+
+Salir de screen:
+
+`exit`
+
 ## Revisión de los logs.
 
 ## Verificar la licencia.
