@@ -106,7 +106,7 @@ Salir de screen:
 
 ## Cambiar el FQDN.
 
-## Software adicional a instalar:
+## Listado de software adicional a instalar en servidores con cPanel & WHM:
 
 Instalar CloudLinux.
 
