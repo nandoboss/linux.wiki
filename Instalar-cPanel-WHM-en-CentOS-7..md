@@ -25,3 +25,5 @@ En construcción...
 ## Disable OS Firewall
 
 ## Disable SELinux
+
+## Partitions
