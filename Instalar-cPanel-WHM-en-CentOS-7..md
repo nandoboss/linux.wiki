@@ -2,6 +2,10 @@ En construcción...
 
 # Instalar cPanel/WHM.
 
+Para comprar la licencia de cPanel/WHM: www.licensepal.com
+
+Hay que tener la licencia activa y verificarla.
+
 ## Networking Requirements:
 
 * FQDN.
