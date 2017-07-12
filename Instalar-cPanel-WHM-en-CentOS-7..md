@@ -12,6 +12,8 @@ Ethernet device with a static IP & hostname.
 
 Disable OS Firewall.
 
+Disable SELinux.
+
 ## Hardware Requirements:
 
 Processor: 226 Mhz.
