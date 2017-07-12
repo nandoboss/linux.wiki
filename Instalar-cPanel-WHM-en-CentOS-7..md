@@ -66,9 +66,9 @@ Guardamos la configuración:
 
 `:wq`
 
-### Hacemos un reboot a la máquina.
+Hacemos un reboot a la máquina:
 
-sudo reboot
+`sudo reboot`
 
 Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
 
