@@ -2,6 +2,8 @@ En construcción...
 
 # Instalar cPanel/WHM.
 
+Es importante que durante el proceso de la instalación no se pierda la conectividad con Internet. Recomendamos usar una conexión por cable durante el proceso de instalación. El tiempo estimado suele ser de 3o minutos aprox. dependiendo de la potencía de la máquina y de la velocidad de Internet.
+
 ## Obtener la licencia de cPanel/WHM.
 
 Para obtener la licencia de cPanel/WHM: www.licensepal.com
@@ -78,6 +80,6 @@ Hay que tener la licencia activa y verificarla.
 
 ## Partitions
 
-## Instalar Screen:
+## Instalar Screen.
 
 sudo yum -y update && sudo yum install screen
