@@ -86,4 +86,4 @@ sudo yum -y update && sudo yum install screen
 
 ## Revisión de los logs.
 
-Verificar licencia.
+## Verificar la licencia.
