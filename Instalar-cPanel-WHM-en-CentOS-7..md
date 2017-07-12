@@ -2,7 +2,7 @@ En construcción...
 
 # Instalar cPanel/WHM.
 
-Es importante que durante el proceso de la instalación no se pierda la conectividad con Internet. Recomendamos usar una conexión por cable durante el proceso de instalación. El tiempo estimado suele ser de 3o minutos aprox. dependiendo de la potencía de la máquina y de la velocidad de Internet.
+Es importante que durante el proceso de instalación no perdamos la conectividad con Internet. Recomendamos usar una conexión por cable durante el proceso de instalación. El tiempo estimado suele ser de unos 30 minutos aprox. dependiendo de la potencia de la máquina y de la velocidad de Internet.
 
 ## Obtener la licencia de cPanel/WHM.
 
