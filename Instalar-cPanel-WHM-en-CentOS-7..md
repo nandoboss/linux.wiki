@@ -68,7 +68,7 @@ Guardamos la configuración:
 
 Hacemos un reboot a la máquina.
 
-Y a continuación verificamos el estado de SELinux con el siguiente comando:
+Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
 
 `getenforce`
 
