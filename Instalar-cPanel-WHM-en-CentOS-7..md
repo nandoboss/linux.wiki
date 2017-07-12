@@ -10,7 +10,7 @@ Durante el proceso de instalación activaremos el servidor de ftp **Pure-FTPD** 
 
 Para obtener la licencia de cPanel/WHM: www.licensepal.com
 
-Hay que tener la licencia activa y verificar la misma una vez que se haya completado la instalación.
+Hay que tener la licencia activa y verificar la misma una vez haya finalizado  la instalación de cPanel/WHM.
 
 ## Networking Requirements:
 
