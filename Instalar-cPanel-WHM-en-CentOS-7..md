@@ -21,3 +21,7 @@ En construcción...
 * RAM: 1GB.
 
 * Disk Space: Minimun 20GB. 40GB recommended.
+
+## Disable OS Firewall
+
+## Disable SELinux
