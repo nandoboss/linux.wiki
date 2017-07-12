@@ -150,8 +150,8 @@ Instalar Reglas Comodo WAF.
 
 Opcional:
 
-Instalar Rvskin.
+Instalar RVSkin.
 
-Instalar Rvsitebuilder.
+Instalar RVsitebuilder.
 
-Instalar inmunify 360.
+Instalar Imunify360.
