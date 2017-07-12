@@ -30,6 +30,8 @@ En construcción...
 
 `sudo systemctl disable firewalld.service`
 
+`sudo systemctl status firewalld.service`
+
 ## Disable SELinux
 
 ## Partitions
