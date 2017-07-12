@@ -8,7 +8,7 @@ Es importante que durante el proceso de instalación no perdamos la conectividad
 
 Para obtener la licencia de cPanel/WHM: www.licensepal.com
 
-Hay que tener la licencia activa y verificarla.
+Hay que tener la licencia activa y verificarla una vez hayamos terminado la instalación.
 
 ## Networking Requirements:
 
