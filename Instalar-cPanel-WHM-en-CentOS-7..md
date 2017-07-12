@@ -47,7 +47,6 @@ Editamos el archivo de configuración de SELinux y ponemos: `SELINUX=disabled`.
 `# SELINUX= can take one of these three values:`
 
 `#       enforcing - SELinux security policy is enforced.`
-
 `#       permissive - SELinux prints warnings instead of enforcing.`
 
 `#       disabled - No SELinux policy is loaded.`
