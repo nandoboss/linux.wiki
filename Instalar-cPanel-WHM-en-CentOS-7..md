@@ -78,6 +78,6 @@ Hay que tener la licencia activa y verificarla.
 
 ## Partitions
 
-## Instalar screen
+## Instalar Screen:
 
 sudo yum -y update && sudo yum install screen
