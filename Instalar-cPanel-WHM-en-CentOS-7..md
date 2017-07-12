@@ -18,7 +18,7 @@ En construcción...
 
 * Processor: 226 Mhz.
 
-* RAM: 1GB.
+* RAM: 1GB Minimun.
 
 * Disk Space: Minimun 20GB. 40GB recommended.
 
