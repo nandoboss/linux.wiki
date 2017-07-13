@@ -134,7 +134,7 @@ Durante el proceso de instalación activaremos el servidor de dns **BIND**, el s
 
 ## Revisión de los logs.
 
-`tail -f`
+`tail -f /var/log/cpanel-install.log`
 
 ## Verificar la licencia.
 
