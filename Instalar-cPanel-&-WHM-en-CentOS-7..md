@@ -126,6 +126,8 @@ Durante el proceso de instalación activaremos el servidor de dns **BIND**, el s
 
 ## Verificar la licencia.
 
+`/usr/local/cpanel/cpkeyclt`
+
 ## Acceder a WHM.
 
 ## Cambiar el FQDN.
