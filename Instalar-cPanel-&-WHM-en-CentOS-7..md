@@ -154,15 +154,15 @@ Durante el proceso de instalación activaremos el servidor de dns **BIND**, el s
 
 `sudo systemctl status firewalld.service`
 
-`firewall-cmd --zone=public --add-port=2087/udp`
+`sudo firewall-cmd --zone=public --add-port=2087/udp`
 
-`firewall-cmd --zone=public --add-port=2086/udp`
+`sudo firewall-cmd --zone=public --add-port=2086/udp`
 
-`firewall-cmd --zone=public --add-port=2086/tcp`
+`sudo firewall-cmd --zone=public --add-port=2086/tcp`
 
-`firewall-cmd --zone=public –add-port=2087/tcp`
+`sudo firewall-cmd --zone=public –add-port=2087/tcp`
 
-`firewall-cmd --reload`
+`sudo firewall-cmd --reload`
 
 ## Instalar CSF.
 
