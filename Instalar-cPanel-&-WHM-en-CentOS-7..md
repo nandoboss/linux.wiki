@@ -142,7 +142,14 @@ Durante el proceso de instalación activaremos el servidor de dns **BIND**, el s
 
 ## Acceder a WHM.
 
-## Cambiar el FQDN.
+Para acceder a WHM, introduce una de las siguientes URL en tu navegador preferido:
+
+https://192.168.0.1:2087 — Access WHM over an encrypted connection with your IP address.
+https://example.com:2087 — Access over an encrypted connection with your domain name.
+
+## Cambiar el hostname en cPanel & WHM.
+
+/usr/local/cpanel/bin/set_hostname hostname.example.com
 
 ## Listado de software adicional a instalar en servidores con cPanel & WHM:
 
