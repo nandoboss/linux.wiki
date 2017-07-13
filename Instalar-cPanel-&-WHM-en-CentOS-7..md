@@ -147,6 +147,30 @@ Para acceder a WHM, introduce una de las siguientes URL en tu navegador preferid
 https://192.168.0.1:2087 — Access WHM over an encrypted connection with your IP address.
 https://example.com:2087 — Access over an encrypted connection with your domain name.
 
+## Use WHM account.
+
+Perform the following steps:
+
+Enter your WHM username in the Username text box.
+
+Enter your password in the Password text box.
+
+Click Log in.
+
+If your server uses Two-factor authentication (2FA), perform the following additional steps:
+
+Open your preferred 2FA appinyour smartphone to retrieve the six-digit security code.
+
+Note:
+The 2FA app generates a new six-digit security code for your cPanel account every 30 seconds.
+
+Enter the six-digit security code that the app provides.
+
+Note:
+You must enter the security code within 30 seconds. After time expires, the app will generate a new six-digit code.
+
+Click Continue.
+
 ## Cambiar el hostname en cPanel & WHM.
 
 /usr/local/cpanel/bin/set_hostname hostname.example.com
