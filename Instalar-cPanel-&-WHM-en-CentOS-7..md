@@ -110,15 +110,13 @@ Salir de screen:
 
 `exit`
 
-## Steps prior to installation:
+## Pre-installation steps:
 
 `nslookup cpanel.net`
 
 `echo -e "nameserver 4.2.2.1\nnameserver 4.2.2.2" >> /etc/resolv.conf`
 
 `yum -y install wget perl screen`
-
-
 
 ## Installation cPanel & WHM.
 
