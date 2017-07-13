@@ -110,6 +110,16 @@ Salir de screen:
 
 `exit`
 
+## Steps prior to installation:
+
+`nslookup cpanel.net`
+
+`echo -e "nameserver 4.2.2.1\nnameserver 4.2.2.2" >> /etc/resolv.conf`
+
+`yum -y install wget perl screen`
+
+
+
 ## Installation cPanel & WHM.
 
 **NOTA:** Para poder instalar cPanel & WHM correctamente es importante entrar con privilegios de **root** o **"UID0"**. Para poder acceder como usuario root al sistema, tecleamos el comando `su`.
@@ -181,3 +191,6 @@ Instalar Imunify360.
 Instalar RVSkin.
 
 Instalar RVsitebuilder.
+
+### Adicional:
+https://www.tummy.com/articles/famous-dns-server/
