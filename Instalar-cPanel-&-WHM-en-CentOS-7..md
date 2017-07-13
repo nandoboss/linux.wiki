@@ -44,9 +44,9 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 * New installations of cPanel & WHM default to the fast installation mode. To disable the fast installation mode, use the steps in our Customize Your Installation documentation.
 
-## Partitions
+## Partitions.
 
-## Disable OS Firewall
+## Disable OS Firewall.
 
 `sudo iptables-save > ~/firewall.rules`
 
@@ -138,15 +138,15 @@ Instalar CloudLinux.
 
 Instalar CloudLinux CageFS.
 
-Instalar CloudLinux Alt Packages
+Instalar CloudLinux Alt Packages.
 
 Instalar cPRemote.
 
-Instalar Composer
+Instalar Composer.
 
 Instalar Pyxsoft Anti-Malware.
 
-Instalar CSF
+Instalar CSF.
 
 Instalar CSF-CMC.
 
@@ -176,8 +176,8 @@ Instalar Reglas Comodo WAF.
 
 Opcional:
 
+Instalar Imunify360.
+
 Instalar RVSkin.
 
 Instalar RVsitebuilder.
-
-Instalar Imunify360.
