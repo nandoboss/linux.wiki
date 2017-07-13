@@ -4,8 +4,6 @@ En construcción...
 
 Es importante que durante el proceso de instalación no perdamos la conectividad con Internet. Recomendamos usar una conexión por cable durante el proceso de instalación. El tiempo estimado suele ser de unos 30 minutos aprox. dependiendo de la potencia de la máquina y de la velocidad de Internet.
 
-Durante el proceso de instalación activaremos el servidor de ftp **Pure-FTPD** y la protección **cPHulk**.
-
 ## Obtener la licencia de cPanel/WHM.
 
 Para obtener la licencia de cPanel/WHM: www.licensepal.com
@@ -99,6 +97,8 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 `cd /home && curl -o latest -L https://securedownloads.cpanel.net/latest && sh latest`
 
 ### Durante la instalación:
+
+Durante el proceso de instalación activaremos el servidor de dns **BIND**, el servidor de ftp **Pure-FTPD**, habilitaremos las **quotas** y la protección **cPHulk**.
 
 ## Partitions
 
