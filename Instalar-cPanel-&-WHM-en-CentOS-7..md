@@ -94,13 +94,13 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 ## Pre-installation steps:
 
-`nslookup cpanel.net`
+`sudo nslookup cpanel.net`
 
-`yum install bind-utils`
+`sudo yum -y update && sudo yum install bind-utils`
 
-`echo -e "nameserver 4.2.2.1\nameserver 4.2.2.2" >> /etc/resolv.conf`
+`sudo echo -e "nameserver 4.2.2.1\nameserver 4.2.2.2" >> /etc/resolv.conf`
 
-`yum -y install wget perl screen`
+`sudo yum -y update && sudo yum -y install wget perl screen`
 
 Ejecutar screen:
 
