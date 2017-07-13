@@ -2,6 +2,8 @@
 
 Es importante que durante el proceso de instalación no perdamos la conectividad con Internet. Recomendamos usar una conexión por cable durante el proceso de instalación. El tiempo estimado suele ser de unos 30 minutos aprox. dependiendo de la potencia de la máquina y de la velocidad de Internet.
 
+Para cPanel & WHM deberemos de crear una llave RSA de 2048 bits. Con: `-b 2048`.
+
 ## Obtener la licencia de cPanel & WHM.
 
 Para obtener la licencia de cPanel & WHM: www.licensepal.com
