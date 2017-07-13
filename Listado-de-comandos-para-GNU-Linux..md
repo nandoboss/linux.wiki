@@ -16,6 +16,8 @@
 
 `egrep`
 
+`chown`
+
 `cat /proc/cpuinfo`
 
 `cat /proc/cpuinfo | grep "model name"`
