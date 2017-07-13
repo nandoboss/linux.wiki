@@ -1,16 +1,16 @@
 En construcción...
 
-# Instalar cPanel/WHM.
+# Instalar cPanel & WHM.
 
 Es importante que durante el proceso de instalación no perdamos la conectividad con Internet. Recomendamos usar una conexión por cable durante el proceso de instalación. El tiempo estimado suele ser de unos 30 minutos aprox. dependiendo de la potencia de la máquina y de la velocidad de Internet.
 
-## Obtener la licencia de cPanel/WHM.
+## Obtener la licencia de cPanel & WHM.
 
-Para obtener la licencia de cPanel/WHM: www.licensepal.com
+Para obtener la licencia de cPanel & WHM: www.licensepal.com
 
 Hay que tener la licencia activa y verificar la misma una vez haya finalizado  la instalación de cPanel/WHM.
 
-## Networking Requirements:
+## Networking Requirements.
 
 * FQDN.
 
@@ -22,7 +22,7 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 * Disable SELinux.
 
-## Hardware Requirements:
+## Hardware Requirements.
 
 * Processor: 226 Mhz.
 
@@ -92,6 +92,22 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 `sudo getenforce`
 
+## Install Screen.
+
+`sudo yum -y update && sudo yum install screen`
+
+Ejecutar screen:
+
+`screen`
+
+Mostrar las sesiones actuales abiertas de screen:
+
+`screen -ls`
+
+Salir de screen:
+
+`exit`
+
 ## Installation cPanel & WHM.
 
 **NOTA:** Para poder instalar cPanel & WHM correctamente es importante entrar con privilegios de **root** o **"UID0"**. Para poder acceder como usuario root al sistema, tecleamos el comando `su`.
@@ -103,22 +119,6 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 Durante el proceso de instalación activaremos el servidor de dns **BIND**, el servidor de ftp **Pure-FTPD**, habilitaremos las **quotas** y la protección **cPHulk**.
 
 ## Partitions
-
-## Instalar Screen.
-
-`sudo yum -y update && sudo yum install screen`
-
-Ejecutar screen:
-
-`screen`
-
-Listas sesiones en funcionamiento de screen:
-
-`screen -ls`
-
-Salir de screen:
-
-`exit`
 
 ## Revisión de los logs.
 
