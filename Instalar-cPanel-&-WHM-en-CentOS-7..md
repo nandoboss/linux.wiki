@@ -130,7 +130,7 @@ Para continuar la sesión anterior con screen en caso de que hayas perdido la co
 
 ## Installation cPanel & WHM.
 
-**NOTA:** Para poder instalar cPanel & WHM correctamente es importante entrar con privilegios de **root** o **"UID0"**. Para poder acceder como usuario root al sistema, tecleamos el comando `su`.
+**NOTA:** Para poder instalar cPanel & WHM correctamente es importante tener privilegios de **root** o **"UID0"**. Para poder acceder como usuario root al sistema, tecleamos el comando `su`.
 
 `cd /home && curl -o latest -L https://securedownloads.cpanel.net/latest && sh latest`
 
