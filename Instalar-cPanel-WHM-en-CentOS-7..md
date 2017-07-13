@@ -32,6 +32,20 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 * Disk Space: Minimun 20GB. 40GB recommended.
 
+## Important.
+
+* cPanel, Inc. designs software for commercial hosting. Therefore, we only license publicly visible, static IP addresses. We do not license dynamic, reserved, sticky, or internal IP addresses.
+
+* We do not provide an uninstaller. If you wish to remove our software, you must reformat the server.
+
+* Only install cPanel & WHM on a freshly-installed operating system.
+
+* You must log in to the server as the root user in order to install cPanel & WHM. If you do not possess root-level access, contact your system administrator or hosting provider for assistance.
+
+* We recommend that you use the cPanel & WHM installer, which installs all of the services that it requires. If you install services before you install cPanel & WHM, you will encounter compatibility issues.
+
+* New installations of cPanel & WHM default to the fast installation mode. To disable the fast installation mode, use the steps in our Customize Your Installation documentation.
+
 ## Disable OS Firewall
 
 `sudo iptables-save > ~/firewall.rules`
