@@ -42,7 +42,7 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 `sudo systemctl status firewalld.service`
 
-## Disable SELinux
+## Disable SELinux permanently.
 
 ### Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**.
 
@@ -79,6 +79,12 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 ### Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
 
 `getenforce`
+
+## Installation cPanel & WHM.
+
+`cd /home && curl -o latest -L https://securedownloads.cpanel.net/latest && sh latest`
+
+### Durante la instalación:
 
 ## Partitions
 
