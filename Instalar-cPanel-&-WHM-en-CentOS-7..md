@@ -94,9 +94,13 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 `sudo getenforce`
 
-## Install Screen.
+## Pre-installation steps:
 
-`sudo yum -y update && sudo yum install screen`
+`nslookup cpanel.net`
+
+`echo -e "nameserver 4.2.2.1\nnameserver 4.2.2.2" >> /etc/resolv.conf`
+
+`yum -y install wget perl screen`
 
 Ejecutar screen:
 
@@ -110,13 +114,13 @@ Salir de screen:
 
 `exit`
 
-## Pre-installation steps:
+Crea una sesión de screen para poder reiniciar la instalación de cPanel & WHM más tarde y ver su estado por si cierras la ventana o pierdes la conexión.
 
-`nslookup cpanel.net`
+`screen -S cpanel_install`
 
-`echo -e "nameserver 4.2.2.1\nnameserver 4.2.2.2" >> /etc/resolv.conf`
+Para continuar la sesión anterior con screen en caso de que hayas perdido la conexión a Internet.
 
-`yum -y install wget perl screen`
+`screen -r cpanel_install`
 
 ## Installation cPanel & WHM.
 
