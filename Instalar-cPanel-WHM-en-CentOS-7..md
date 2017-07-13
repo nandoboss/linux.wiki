@@ -44,6 +44,8 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 * New installations of cPanel & WHM default to the fast installation mode. To disable the fast installation mode, use the steps in our Customize Your Installation documentation.
 
+## Partitions
+
 ## Disable OS Firewall
 
 `sudo iptables-save > ~/firewall.rules`
@@ -118,9 +120,9 @@ Salir de screen:
 
 Durante el proceso de instalación activaremos el servidor de dns **BIND**, el servidor de ftp **Pure-FTPD**, habilitaremos las **quotas** y la protección **cPHulk**.
 
-## Partitions
-
 ## Revisión de los logs.
+
+`tail -f`
 
 ## Verificar la licencia.
 
