@@ -164,6 +164,8 @@ Durante el proceso de instalación activaremos el servidor de dns **BIND**, el s
 
 `firewall-cmd --reload`
 
+## Instalar CSF.
+
 ## Acceder a WHM.
 
 Para acceder a WHM, introduce una de las siguientes URL en tu navegador preferido:
