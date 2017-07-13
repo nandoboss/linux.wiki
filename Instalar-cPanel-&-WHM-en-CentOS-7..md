@@ -12,7 +12,7 @@ Primero de todo deberemos de instalar **CloudLinux** y **KernelCare** en el serv
 
 Para obtener la licencia de cPanel & WHM: www.licensepal.com
 
-Hay que tener la licencia activa y verificar la misma una vez haya finalizado  la instalación de cPanel/WHM.
+Hay que tener la licencia activa y verificar la misma una vez que haya finalizado la instalación de cPanel & WHM.
 
 ## Networking Requirements.
 
