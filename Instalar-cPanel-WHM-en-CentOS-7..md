@@ -94,7 +94,7 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 ## Installation cPanel & WHM.
 
-**NOTA:** Para poder instalar cPanel & WHM correctamente es importante entrar con privilegios root **"UID0"**. Para poder entrar como root, tecleamos el comando `su`.
+**NOTA:** Para poder instalar cPanel & WHM correctamente es importante entrar con privilegios de **root** o **"UID0"**. Para poder acceder como usuario root al sistema, tecleamos el comando `su`.
 
 `cd /home && curl -o latest -L https://securedownloads.cpanel.net/latest && sh latest`
 
