@@ -100,7 +100,7 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 `yum install bind-utils`
 
-`echo -e "nameserver 4.2.2.1\nnameserver 4.2.2.2" >> /etc/resolv.conf`
+`echo -e "nameserver 4.2.2.1\nameserver 4.2.2.2" >> /etc/resolv.conf`
 
 `yum -y install wget perl screen`
 
