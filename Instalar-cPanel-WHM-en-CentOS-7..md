@@ -58,7 +58,7 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 ### Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**.
 
-`vi /etc/selinux/config`
+`sudo vi /etc/selinux/config`
 
 `# This file controls the state of SELinux on the system.`
 
@@ -90,9 +90,11 @@ Hay que tener la licencia activa y verificar la misma una vez haya finalizado  l
 
 ### Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
 
-`getenforce`
+`sudo getenforce`
 
 ## Installation cPanel & WHM.
+
+**NOTA:** Para poder instalar cPanel & WHM correctamente es importante entrar con privilegios root **"UID0"**. Para poder entrar como root, tecleamos el comando `su`.
 
 `cd /home && curl -o latest -L https://securedownloads.cpanel.net/latest && sh latest`
 
