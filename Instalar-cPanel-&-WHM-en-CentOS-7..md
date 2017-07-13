@@ -6,7 +6,7 @@ Es importante que durante el proceso de instalación no perdamos la conectividad
 
 Para cPanel & WHM deberemos de crear una llave RSA de 2048 bits. Con el parámetro: `-b 2048`.
 
-Primero de todo deberemos de instalar **CloudLinux** y **KernelCare** en el servidor.
+Primero de todo deberemos de instalar **CloudLinux** y **KernelCare** en el servidor antes de instalar cPanel & WHM.
 
 ## Obtener la licencia de cPanel & WHM.
 
