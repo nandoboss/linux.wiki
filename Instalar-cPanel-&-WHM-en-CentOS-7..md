@@ -148,6 +148,12 @@ Durante el proceso de instalación activaremos el servidor de dns **BIND**, el s
 
 ## Añadir puertos 2087/2086 al firewall
 
+`sudo systemctl status firewalld.service`
+
+`sudo systemctl enable firewalld.service`
+
+`sudo systemctl status firewalld.service`
+
 `firewall-cmd --zone=public --add-port=2087/udp`
 
 `firewall-cmd --zone=public --add-port=2086/udp`
