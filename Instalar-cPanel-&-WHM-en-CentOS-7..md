@@ -173,9 +173,9 @@ You must enter the security code within 30 seconds. After time expires, the app 
 
 Click Continue.
 
-## Cambiar el hostname en cPanel & WHM.
+## Cambiar el hostname o FQDN en cPanel & WHM.
 
-/usr/local/cpanel/bin/set_hostname hostname.example.com
+`/usr/local/cpanel/bin/set_hostname hostname.example.com`
 
 ## Listado de software adicional a instalar en servidores con cPanel & WHM:
 
