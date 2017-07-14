@@ -6,7 +6,11 @@ Aquí encontraras lo más básico de bash scripting para poder empezar y algunos
 
 ## ¡Sha bang!
 
-`#!`
+A la secuencia `#!` se la denomina "sha-bang". Su función
+es indicarle al sistema que se trata de un conjunto de comandos para que sean
+interpretados. En realidad, es un número mágico de dos bytes. El número mágico es un
+marcador especial para indicar el tipo de archivo, en este caso, indica que se trata de un
+script de shell ejecutable.
 
 ## ¡El Hola Mundo en bash scripting!
 
