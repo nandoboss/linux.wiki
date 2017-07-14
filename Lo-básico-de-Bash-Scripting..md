@@ -2,9 +2,9 @@ En construcción...
 
 `Hola, $USER!` Aquí encontraras lo más básico de bash scripting para poder empezar y algunos ejemplos básicos...
 
-## ¡Shebang!
+## ¡Sha bang!
 
-`#!/bin/bash`
+`#!`
 
 ## ¡El Hola Mundo en bash scripting!
 
