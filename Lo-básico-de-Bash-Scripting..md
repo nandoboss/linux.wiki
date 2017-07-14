@@ -4,7 +4,7 @@ En construcción...
 
 Aquí encontraras lo más básico de bash scripting para poder empezar y algunos ejemplos básicos...
 
-## ¡Sha bang!
+## ¡Sha Bang!
 
 A la secuencia `#!` se la denomina "sha-bang". Su función
 es indicarle al sistema que se trata de un conjunto de comandos para que sean
