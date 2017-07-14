@@ -1,6 +1,8 @@
 En construcción...
 
-`Hola, $USER!` Aquí encontraras lo más básico de bash scripting para poder empezar y algunos ejemplos básicos...
+`Hola, $USER!`
+
+Aquí encontraras lo más básico de bash scripting para poder empezar y algunos ejemplos básicos...
 
 ## ¡Sha bang!
 
