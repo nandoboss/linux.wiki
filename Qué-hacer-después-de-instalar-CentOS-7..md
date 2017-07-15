@@ -76,7 +76,7 @@ o
 
 Si no vamos a montar un rsyslog externo lo eliminamos.
 
-## sudo ps -aef | grep rsyslog
+`sudo ps -aef | grep rsyslog`
 
 ## Minimize attack surface area
 
