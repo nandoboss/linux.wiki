@@ -48,6 +48,10 @@ Comprobar con:
 
 ## Configurar Locales.
 
+## Ver servicios corriendo.
+
+`sudo systemctl | grep service | grep running`
+
 ## Eliminar Apache 2.4
 
 `sudo ps -aef | grep httpd`
