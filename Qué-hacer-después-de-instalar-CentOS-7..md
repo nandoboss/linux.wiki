@@ -128,7 +128,7 @@ o
 
 `chmod 640 /etc/security/access.conf`
 
-`chmod 600 /etc/sysctl.conf``
+`chmod 600 /etc/sysctl.conf`
 
 `chmod 705 /usr/bin/perl`
 
