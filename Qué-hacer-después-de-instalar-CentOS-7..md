@@ -1,3 +1,14 @@
+## Documentar la información del host.
+
+Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo documento que contenga lo siguiente:
+
+Nombre de la máquina.
+Dirección IP.
+Dirección MAC.
+Nombre de la persona que está haciendo el endurecimiento (lo más probable es que seas tú).
+Fecha.
+Número de activo (si estás trabajando para una empresa, tienes que incluir el número de activo que la empresa utiliza para etiquetar los hosts).
+
 ## Añadir password en GRUB.
 
 ## Modificar fstab.
