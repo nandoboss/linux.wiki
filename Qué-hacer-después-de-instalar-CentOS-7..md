@@ -1,12 +1,12 @@
-## Configurar la red y eliminar el Network Manager
+## Configurar la red y eliminar el Network Manager.
 
 https://ferranvillalba.wordpress.com/2017/07/15/configurar-la-red-en-centos-7-con-ip-estatica/
 
-## Instalar el repositorio EPEL:
+## Instalar el repositorio EPEL.
 
 https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7-m%C3%A1s-cPanel-&-WHM.
 
-## Añadir usuario:
+## Añadir usuario.
 
 `visudo`
 
@@ -20,6 +20,10 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `yum groupinstall "Development Tools"`
 
-## Instalar paquetes extras:
+## Instalar paquetes extras.
 
 `sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors`
+
+## Desactivar IPV6.
+
+## Configurar Locales.
