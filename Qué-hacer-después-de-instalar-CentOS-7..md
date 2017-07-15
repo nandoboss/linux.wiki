@@ -93,3 +93,8 @@ Si no vamos a montar un rsyslog externo lo eliminamos.
 ## Minimize attack surface area
 
 `rpm -qa | less`
+
+## Limitar Permisos
+
+`chmod 700 /root`
+
