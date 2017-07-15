@@ -147,7 +147,7 @@ o
 
 `allow-recursion {localnets; };`
 
-Las versiones más recientes de named pueden requerir estos ajustes:
+Las versiones más recientes de named pueden requerir de estos ajustes:
 
 `allow-query     { any; };`
 
