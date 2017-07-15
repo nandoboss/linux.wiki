@@ -180,7 +180,7 @@ Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar
 
 * En la tercera página, EasyApache le permitirá seleccionar entre las últimas versiones de PHP que son compatibles con la instalación de cPanel de su servidor.
 
-En la cuarta página (Short options list) selecciona "Mod suPHP" en la parte inferior de la página y click en “Save and Build.”
+* En la cuarta página (Short options list) selecciona "Mod suPHP" en la parte inferior de la página y click en **“Save and Build.”**
 
 ### Fuente:
 
