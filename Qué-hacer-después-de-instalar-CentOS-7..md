@@ -44,7 +44,9 @@ o
 
 ### Comprobar con:
 
-`ip add`
+`su - usuario`
+
+`sudo ip add`
 
 `sudo ip add | grep enp0s3`
 
