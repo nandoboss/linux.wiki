@@ -116,8 +116,6 @@ Si no vamos a montar un rsyslog externo lo eliminamos.
 
 `chmod 600 /etc/sysctl.conf`
 
-`chmod 600 /etc/cron.allow`
-
 ## Activar PAM.
 
 ## Activar TCPWrappers.
