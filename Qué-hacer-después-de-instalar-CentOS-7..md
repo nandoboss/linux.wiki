@@ -234,6 +234,16 @@ o
 
 `passwd -l usuario`
 
+## Disable Uncommon Protocols.
+
+`echo "install dccp /bin/false" > /etc/modprobe.d/dccp.conf`
+
+`echo "install sctp /bin/false" > /etc/modprobe.d/sctp.conf`
+
+`echo "install rds /bin/false" > /etc/modprobe.d/rds.conf`
+
+`echo "install tipc /bin/false" > /etc/modprobe.d/tipc.conf`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
