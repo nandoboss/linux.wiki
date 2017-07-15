@@ -102,6 +102,18 @@ Si no vamos a montar un rsyslog externo lo eliminamos.
 
 `rpm -qa | less`
 
+`rpm -qa > list.txt`
+
+o
+
+`yum list installed >> ~/installed.txt`
+
+`less list.txt`
+
+o
+
+`cat list.txt | less`
+
 ## Limitar Permisos
 
 `chmod 700 /root`
