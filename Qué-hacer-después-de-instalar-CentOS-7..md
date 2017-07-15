@@ -138,6 +138,10 @@ o
 
 ## Activar TCPWrappers.
 
+## MySQL
+
+`bind-address = 127.0.0.1`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
