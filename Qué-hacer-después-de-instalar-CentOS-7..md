@@ -24,6 +24,8 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `usuario  ALL=(All)       ALL`
 
+## Crear llave RSA 2048 bits.
+
 ## Instalar el grupo "Development Tools".
 
 `yum groupinstall "Development Tools"`
