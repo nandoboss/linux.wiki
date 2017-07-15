@@ -18,10 +18,31 @@ swap = 128 o 256 actualmente. Antiguamente era x2.
 
 ## Para servidores dedicados:
 
+### Esquema básico:
+
+/boot - 100MB.
+
+/tmp - 2048MB.
+
+swap - 256MB.
+
+### Esquema Avanzado:
+
+/ - expand to fill disk
+
+/boot = 100MB.
+
+/var = 16GB.
+
+/usr = 16GB.
+
+/tmp = 2048MB.
+
+swap = 256MB.
+
+/home = expand to fill disk
 
 ## Notas:
-
-**/home** solo hay que separarla en **equipos de escritorio**. No en servidores dedicados.
 
 **/boot** es a menudo simplemente un directorio en la partición del disco duro principal (o sólo). Sin embargo, puede ser una partición separada. Una partición separada generalmente sólo se utiliza cuando los cargadores de arranque son incapaces de leer el sistema de archivos principal (por ejemplo, SILO no reconoce XFS) u otros problemas que los usuarios no resuelven fácilmente.
 
