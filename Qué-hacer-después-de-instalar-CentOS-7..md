@@ -16,7 +16,7 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `usuario  ALL=(All)       ALL`
 
-Instalar Perl
+## Instalar Perl
 
 `sudo yum -y install perl`
 
