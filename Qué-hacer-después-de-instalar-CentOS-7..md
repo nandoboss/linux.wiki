@@ -124,6 +124,10 @@ o
 
 `chmod 700 /var/log/audit`
 
+`chmod 644 /etc/passwd`
+
+`chown root:root /etc/passwd`
+
 `chmod -R 700 /etc/skel`
 
 `chmod 600 /etc/rsyslog.conf`
@@ -195,6 +199,10 @@ o
 `/scripts/chownpublichtmls`
 
 `for i in *;do find /home/$i/public_html -iname "*.php" -exec chmod -v 600 {} \;; find /home/$i/public_html/ -type d -exec chmod -v 711 {} \;;done`
+
+## Restringir Core Dumps.
+
+## ASLR.
 
 ### Fuente:
 
