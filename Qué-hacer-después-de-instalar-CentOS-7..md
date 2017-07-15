@@ -142,6 +142,10 @@ o
 
 `chmod -R 700 /home/usuario`
 
+`chown root:root /etc/ssh/sshd_config`
+
+`chmod 600 /etc/ssh/sshd_config`
+
 `chmod 700 /var/log/audit`
 
 `chmod 644 /etc/passwd`
