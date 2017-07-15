@@ -132,6 +132,8 @@ o
 
 `chmod 705 /usr/bin/perl`
 
+`chmod 705 /usr/bin/wget`
+
 ## Activar PAM.
 
 ## Activar TCPWrappers.
