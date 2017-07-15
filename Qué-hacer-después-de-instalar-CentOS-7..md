@@ -18,4 +18,4 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `root    ALL=(ALL)       ALL`
 
-`ferran  ALL=(All)       ALL`
+`usuario  ALL=(All)       ALL`
