@@ -26,6 +26,8 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Crear llave RSA 2048 bits.
 
+`ssh-keygen -t rsa -b 2048`
+
 ## Instalar el grupo "Development Tools".
 
 `yum groupinstall "Development Tools"`
