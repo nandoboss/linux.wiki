@@ -133,3 +133,9 @@ o
 ## Activar PAM.
 
 ## Activar TCPWrappers.
+
+### Fuente:
+
+https://wiki.centos.org/HowTos/OS_Protection
+
+https://highon.coffee/blog/security-harden-centos-7/
