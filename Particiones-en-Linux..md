@@ -27,7 +27,7 @@ swap = 128 o 256 actualmente. Antiguamente era x2.
 
 ## Particionar el disco.
 
-Para particionar el recomiendo utilizar cfdisk o fdisk.
+Para particionar el disco duro recomiendo utilizar la herramienta cfdisk o fdisk.
 
 ### Fuente:
 https://en.wikipedia.org/wiki//boot/
