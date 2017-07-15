@@ -26,6 +26,10 @@
 
 `cat /proc/partitions`
 
+`systemctl | grep service | grep running`
+
+`ip addr`
+
 `hostnamectl`
 
 ## SSH Commands
