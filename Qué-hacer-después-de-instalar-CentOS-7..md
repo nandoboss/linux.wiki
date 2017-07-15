@@ -1,0 +1,21 @@
+## Configurar la red y eliminar Network Manager
+
+https://ferranvillalba.wordpress.com/2017/07/15/configurar-la-red-en-centos-7-con-ip-estatica/
+
+## Instalar el repositorio EPEL:
+
+https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7-m%C3%A1s-cPanel-&-WHM.
+
+## Instalar paquetes extras:
+
+`sudo yum -y install wget perl sudo lsof mrt screen nmon numa`
+
+## Añadir usuario:
+
+`visudo`
+
+`## Allow root to run any commands anywhere`
+
+`root    ALL=(ALL)       ALL`
+
+`ferran  ALL=(All)       ALL`
