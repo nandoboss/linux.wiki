@@ -8,6 +8,10 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Añadir usuario.
 
+`adduser usuario`
+
+`passwd`
+
 `visudo`
 
 `## Allow root to run any commands anywhere`
