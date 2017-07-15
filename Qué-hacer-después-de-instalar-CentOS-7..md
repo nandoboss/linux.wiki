@@ -170,11 +170,11 @@ Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar
 
 * Iniciar sesión en WHM o "WebHostManager".
 
-* Home >> Software >> EasyApache 4 (Apache Update).
+* **Home >> Software >> EasyApache 4 (Apache Update).**
 
-* Begin by selecting a profile to load. <-- Seleccionamos el perfil a cargar.
+* **Begin by selecting a profile to load.** <-- Seleccionamos el perfil a cargar.
 
-*  Clic en Start customizing based on profile.
+*  Click en **Start customizing based on profile.**
 
 * En la segunda página (versión de Apache), actualiza a la última versión disponible si no está ya seleccionada. A continuación, hacer clic en "Next Step".
 
