@@ -164,7 +164,7 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 
 ## Instalar SuPHP.
 
-Para aumentar la seguridad en un servidor con cPanel & WHM deberemos de instalar SuPHP. Para ello los pasos a seguir son los siguientes:
+Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar el **handler** SuPHP. Para ello los pasos a seguir son los siguientes:
 
 * Iniciar sesión en WHM o "WebHostManager".
 
