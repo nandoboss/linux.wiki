@@ -186,6 +186,8 @@ o
 
 `/scripts/easyapache`
 
+### Configurar SuPHP.
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
