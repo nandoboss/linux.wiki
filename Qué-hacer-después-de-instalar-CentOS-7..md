@@ -42,9 +42,9 @@ o
 
 `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
-Comprobar con:
+### Comprobar con:
 
-`ip addr`
+`ip add`
 
 ## Configurar Locales.
 
