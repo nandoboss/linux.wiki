@@ -162,7 +162,13 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 
 `bind-address = 127.0.0.1`
 
-## Instalar SuPHP
+## Instalar SuPHP.
+
+Para aumentar la seguridad en un servidor con cPanel & WHM deberemos de instalar SuPHP. Para ello los pasos a seguir son los siguientes:
+
+* Iniciar sesión en WHM o "WebHostManager".
+
+* Home >> Software >> EasyApache 4.
 
 ### Fuente:
 
