@@ -110,6 +110,6 @@ Si no vamos a montar un rsyslog externo lo eliminamos.
 
 `chmod 600 /etc/sysctl.conf`
 
-`Activar PAM.`
+## Activar PAM.
 
 ## Activar TCPWrappers.
