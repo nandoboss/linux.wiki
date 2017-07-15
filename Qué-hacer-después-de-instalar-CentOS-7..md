@@ -42,6 +42,10 @@ o
 
 `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
+Comprobar con:
+
+`ip addr`
+
 ## Configurar Locales.
 
 ## Eliminar Apache 2.4
