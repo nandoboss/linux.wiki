@@ -244,6 +244,12 @@ o
 
 `echo "install tipc /bin/false" > /etc/modprobe.d/tipc.conf`
 
+## Enable UMASK 077.
+
+`perl -npe 's/umask\s+0\d2/umask 077/g' -i /etc/bashrc`
+
+`perl -npe 's/umask\s+0\d2/umask 077/g' -i /etc/csh.cshrc`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
