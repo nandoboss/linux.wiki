@@ -166,6 +166,8 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 
 Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar el **handler** SuPHP. Para ello los pasos a seguir son los siguientes:
 
+### Recompilar Apache/PHP en EasyApache 4 en cPanel & WHM.
+
 * Iniciar sesión en WHM o "WebHostManager".
 
 * Home >> Software >> EasyApache 4 (Apache Update).
