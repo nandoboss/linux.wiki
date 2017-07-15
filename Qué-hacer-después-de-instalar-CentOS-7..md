@@ -34,7 +34,7 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Instalar paquetes extras.
 
-`sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors`
+`sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors smartmoontools`
 
 ## Desactivar IPv6.
 
