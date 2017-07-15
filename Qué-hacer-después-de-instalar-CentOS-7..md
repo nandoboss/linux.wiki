@@ -6,10 +6,6 @@ https://ferranvillalba.wordpress.com/2017/07/15/configurar-la-red-en-centos-7-co
 
 https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7-m%C3%A1s-cPanel-&-WHM.
 
-## Instalar paquetes extras:
-
-`sudo yum -y install wget perl sudo lsof mrt screen nmon numa`
-
 ## Añadir usuario:
 
 `visudo`
@@ -19,3 +15,7 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 `root    ALL=(ALL)       ALL`
 
 `usuario  ALL=(All)       ALL`
+
+## Instalar paquetes extras:
+
+`sudo yum -y install wget perl sudo lsof mrt screen nmon numa`
