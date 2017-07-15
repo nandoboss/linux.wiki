@@ -22,6 +22,8 @@ swap = 128 o 256 actualmente. Antiguamente era x2.
 
 /boot - 100MB.
 
+/ =
+
 /tmp - 2048MB.
 
 swap - 256MB.
