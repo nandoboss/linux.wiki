@@ -108,6 +108,12 @@ Si no vamos a montar un rsyslog externo lo eliminamos.
 
 `chmod 700 /var/log/audit`
 
+`chmod -R 700 /etc/skel`
+
+`chmod 600 /etc/rsyslog.conf`
+
+`chmod 640 /etc/security/access.conf`
+
 `chmod 600 /etc/sysctl.conf`
 
 ## Activar PAM.
