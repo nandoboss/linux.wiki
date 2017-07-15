@@ -42,7 +42,9 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `sudo systemctl start smartd`
 
-`sudo systemctl enable smartd on`
+Como root:
+
+`systemctl enable smartd on`
 
 ## Desactivar IPv6.
 
