@@ -30,6 +30,8 @@
 
 `ip addr`
 
+`ip add`
+
 `hostnamectl`
 
 `df -h `
