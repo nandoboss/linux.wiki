@@ -6,7 +6,7 @@ Bueno reconozco que este puede ser un tema peliagudo cuando uno empieza. El como
 
 / =
 
-/boot
+/boot (No es necesaria).
 
 /tmp = 1024 o 2048.
 
