@@ -2,6 +2,8 @@ Hola,
 
 Bueno reconozco que este puede ser un tema peliagudo cuando uno empieza. El como asignar correctamente las particiones en un servidor dedicado.
 
+La mayoría de las distribuciones de Linux utiliza ext3 o ext4 como sistema de archivos en la actualidad, CentOS 7 XFS, que tiene un mecanismo de "autolimpieza" integrado para que no haya que desfragmentar. Sin embargo, para que esto funcione mejor, debe haber espacio libre entre 25-35% de la partición.
+
 ## Para montar las máquinas virtuales en VirtualBox recomiendo el siguiente esquema:
 
 / =
