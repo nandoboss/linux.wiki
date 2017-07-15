@@ -1,5 +1,7 @@
 ## Añadir password en GRUB.
 
+## Modificar fstab.
+
 ## Configurar la variable de entorno PS1.
 
 ## Desactivar SELinux.
