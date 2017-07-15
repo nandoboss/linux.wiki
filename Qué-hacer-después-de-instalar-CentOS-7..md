@@ -20,7 +20,7 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `yum groupinstall "Development Tools"`
 
-## EPEL
+## Instalar htop.
 
 `yum -y install --enablerepo=epel htop`
 
@@ -31,3 +31,5 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 ## Desactivar IPV6.
 
 ## Configurar Locales.
+
+## Eliminar Exim4.
