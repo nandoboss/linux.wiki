@@ -176,7 +176,7 @@ Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar
 
 *  Click en **Start customizing based on profile.**
 
-* En la segunda página (versión de Apache), actualiza a la última versión disponible si no está ya seleccionada. A continuación, hacer clic en "Next Step".
+* En la segunda página (versión de Apache), actualiza a la última versión disponible si no está ya seleccionada. A continuación, hacer click en **"Next Step".**
 
 * En la tercera página, EasyApache le permitirá seleccionar entre las últimas versiones de PHP que son compatibles con la instalación de cPanel de su servidor.
 
