@@ -188,6 +188,14 @@ o
 
 ### Configurar SuPHP.
 
+### Arreglar permisos en archivos y carpetas.
+
+`cd /var/cpanel/users/`
+
+`/scripts/chownpublichtmls`
+
+`for i in *;do find /home/$i/public_html -iname "*.php" -exec chmod -v 600 {} \;; find /home/$i/public_html/ -type d -exec chmod -v 711 {} \;;done`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
@@ -195,3 +203,5 @@ https://wiki.centos.org/HowTos/OS_Protection
 https://highon.coffee/blog/security-harden-centos-7/
 
 https://help.directadmin.com/item.php?id=115
+
+https://www.ndchost.com/wiki/cpanel/enable-suphp
