@@ -52,6 +52,10 @@ o
 
 `sudo systemctl | grep service | grep running`
 
+## Eliminar Network Manager.
+
+sudo ps -aef | grep NetworkManager
+
 ## Eliminar Apache 2.4
 
 `sudo ps -aef | grep httpd`
