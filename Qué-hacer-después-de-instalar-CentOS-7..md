@@ -26,4 +26,4 @@ Instalar Perl
 
 ## Instalar paquetes extras:
 
-`sudo yum -y install wget perl sudo lsof mrt screen nmon numa`
+`sudo yum -y install wget perl sudo lsof mtr screen nmon numa`
