@@ -40,7 +40,7 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Instalar paquetes extras.
 
-`sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors smartmoontools lynis iperf`
+`sudo yum -y install wget perl sudo lsof mtr screen nmon numactl lm_sensors smartmoontools lynis iperf logrotate gdb tcpdump strace`
 
 `sudo systemctl start smartd`
 
