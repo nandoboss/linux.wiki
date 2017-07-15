@@ -8,7 +8,7 @@ Bueno reconozco que este puede ser un tema peliagudo cuando uno empieza. El como
 
 /tmp = 1024 o 2048.
 
-swap = 128 o 256 actualmente. Antiguamente era X2.
+swap = 128 o 256 actualmente. Antiguamente era x2.
 
 ## Para servidores dedicados:
 
