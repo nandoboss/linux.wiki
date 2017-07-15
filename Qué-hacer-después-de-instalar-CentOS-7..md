@@ -74,6 +74,10 @@ o
 
 ## Ver servicios corriendo.
 
+`sudo systemctl list-units`
+
+o
+
 `sudo systemctl | grep service | grep running`
 
 ## Eliminar Network Manager.
