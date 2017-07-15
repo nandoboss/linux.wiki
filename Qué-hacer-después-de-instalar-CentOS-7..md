@@ -208,6 +208,8 @@ o
 
 `cat /etc/shadow | awk -F: '(==""){print }'`
 
+`passwd -l usuario`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
