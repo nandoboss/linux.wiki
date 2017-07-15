@@ -30,6 +30,8 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Desactivar IPv6.
 
+Ejecutar los siguientes comandos como root:
+
 `echo 1 > /proc/sys/net/ipv6/conf/all/disable_ipv6`
 
 `echo 1 > /proc/sys/net/ipv6/conf/default/disable_ipv6`
