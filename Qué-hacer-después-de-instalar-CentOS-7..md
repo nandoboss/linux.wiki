@@ -22,4 +22,4 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Instalar paquetes extras:
 
-`sudo yum -y install wget perl sudo htop lsof mtr screen nmon numa`
+`sudo yum -y install wget perl sudo lsof mtr screen nmon numa`
