@@ -182,6 +182,10 @@ Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar
 
 * En la cuarta página **(Short options list)** selecciona **"Mod suPHP"** en la parte inferior de la página y click en **“Save and Build.”**
 
+o
+
+`/scripts/easyapache`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
