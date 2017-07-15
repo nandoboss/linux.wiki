@@ -162,7 +162,7 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 
 `bind-address = 127.0.0.1`
 
-## Instalar SuPHP.
+## Instalar SuPHP en cPanel & WHM.
 
 Para aumentar la seguridad de un servidor con cPanel & WHM deberemos de instalar el **handler** SuPHP. Para ello los pasos a seguir son los siguientes:
 
