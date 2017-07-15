@@ -16,6 +16,10 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 ## Añadir password en GRUB.
 
+## Encriptar el disco duro.
+
+Puedes usar LUKS.
+
 ## Modificar fstab.
 
 ## Configurar la variable de entorno PS1.
