@@ -5,7 +5,9 @@ Bueno reconozco que este puede ser un tema peliagudo cuando uno empieza. El como
 ## Para montar las máquinas virtuales en VirtualBox recomiendo lo siguiente:
 
 / =
+
 /tmp = 1024 o 2048.
+
 swap = 128 o 256.
 
 ## Para servidores dedicados:
