@@ -28,7 +28,17 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors`
 
-## Desactivar IPV6.
+## Desactivar IPv6.
+
+`echo 1 > /proc/sys/net/ipv6/conf/all/disable_ipv6`
+
+`echo 1 > /proc/sys/net/ipv6/conf/default/disable_ipv6`
+
+o
+
+`sysctl -w net.ipv6.conf.all.disable_ipv6=1`
+
+`sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
 ## Configurar Locales.
 
