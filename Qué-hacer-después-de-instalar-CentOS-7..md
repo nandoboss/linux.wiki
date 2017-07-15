@@ -102,3 +102,5 @@ Si no vamos a montar un rsyslog externo lo eliminamos.
 
 `chmod 700 /root`
 
+`chmod 700 /var/log/audit`
+
