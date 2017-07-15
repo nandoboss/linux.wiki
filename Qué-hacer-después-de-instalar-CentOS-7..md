@@ -130,6 +130,8 @@ o
 
 `chmod 600 /etc/sysctl.conf`
 
+`chmod 705 /usr/bin/curl`
+
 `chmod 705 /usr/bin/perl`
 
 `chmod 705 /usr/bin/wget`
