@@ -8,6 +8,8 @@ La mayoría de las distribuciones de Linux utiliza ext3 o ext4 como sistema de a
 
 / =
 
+/home
+
 /boot (No es realmente necesaria).
 
 /tmp = 1024 o 2048.
