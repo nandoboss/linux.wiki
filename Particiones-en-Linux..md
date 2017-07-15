@@ -2,7 +2,7 @@ Hola,
 
 Bueno reconozco que este puede ser un tema peliagudo cuando uno empieza. El como asignar correctamente las particiones en un servidor dedicado.
 
-## Para montar las máquinas virtuales en VirtualBox recomiendo lo siguiente:
+## Para montar las máquinas virtuales en VirtualBox recomiendo el siguiente esquema:
 
 / =
 
