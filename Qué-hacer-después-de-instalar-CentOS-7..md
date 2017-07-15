@@ -20,6 +20,10 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `yum groupinstall "Development Tools"`
 
+## EPEL
+
+`yum -y install --enablerepo=epel htop`
+
 ## Instalar paquetes extras.
 
 `sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors`
