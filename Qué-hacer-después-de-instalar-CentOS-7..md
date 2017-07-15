@@ -162,6 +162,8 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 
 `bind-address = 127.0.0.1`
 
+## Instalar SuPHP
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
