@@ -71,3 +71,13 @@ o
 ## Eliminar Exim4.
 
 `sudo ps -aef | grep exim4`
+
+## Eliminar rsyslog
+
+Si no vamos a montar un rsyslog externo lo eliminamos.
+
+## sudo ps -aef | grep rsyslog
+
+## Minimize attack surface area
+
+`rpm -qa | less`
