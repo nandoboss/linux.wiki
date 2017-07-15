@@ -167,3 +167,5 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 https://wiki.centos.org/HowTos/OS_Protection
 
 https://highon.coffee/blog/security-harden-centos-7/
+
+https://help.directadmin.com/item.php?id=115
