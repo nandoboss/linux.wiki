@@ -46,6 +46,8 @@ o
 
 `ip add`
 
+`sudo ip add | grep enp0s3`
+
 ## Configurar Locales.
 
 ## Ver servicios corriendo.
