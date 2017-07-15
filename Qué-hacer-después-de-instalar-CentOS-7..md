@@ -120,6 +120,8 @@ o
 
 `echo "tty1" > /etc/securetty` y `chmod 700 /root`
 
+`chmod -R 700 /home/usuario`
+
 `chmod 700 /var/log/audit`
 
 `chmod -R 700 /etc/skel`
