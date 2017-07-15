@@ -1,3 +1,5 @@
+## Configurar la variable de entorno PS1.
+
 ## Configurar la red y eliminar el Network Manager.
 
 https://ferranvillalba.wordpress.com/2017/07/15/configurar-la-red-en-centos-7-con-ip-estatica/
