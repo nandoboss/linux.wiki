@@ -32,4 +32,10 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 ## Configurar Locales.
 
+## Eliminar Apache 2.4
+
+`sudo ps -aef | grep httpd`
+
 ## Eliminar Exim4.
+
+`sudo ps -aef | grep exim4`
