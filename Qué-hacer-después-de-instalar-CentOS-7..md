@@ -204,7 +204,7 @@ o
 
 ## ASLR.
 
-## Comprobar cuentas sin contaseña.
+## Comprobar cuentas sin contraseña.
 
 `cat /etc/shadow | awk -F: '(==""){print }'`
 
