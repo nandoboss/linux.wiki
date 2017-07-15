@@ -1,6 +1,6 @@
 ## Configurar la variable de entorno PS1.
 
-## Desactivar SELinux
+## Desactivar SELinux.
 
 ## Configurar la red y eliminar el Network Manager.
 
