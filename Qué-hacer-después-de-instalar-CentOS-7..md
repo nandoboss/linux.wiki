@@ -204,6 +204,10 @@ o
 
 ## ASLR.
 
+## Comprobar cuentas sin contaseña.
+
+`cat /etc/shadow | awk -F: '(==""){print }'`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
