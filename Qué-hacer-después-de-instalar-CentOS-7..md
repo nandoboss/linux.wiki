@@ -40,6 +40,10 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `sudo yum -y install wget perl sudo lsof mtr screen nmon numa lm_sensors smartmoontools`
 
+`sudo systemctl start smartd`
+
+`sudo systemctl enable smartd on`
+
 ## Desactivar IPv6.
 
 Ejecutar los siguientes comandos como root **"UID0"**:
