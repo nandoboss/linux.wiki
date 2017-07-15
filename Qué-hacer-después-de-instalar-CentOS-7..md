@@ -138,6 +138,22 @@ o
 
 ## Activar TCPWrappers.
 
+
+## Recursive Lookups.
+
+`allow-recursion {localnets; };`
+
+Las versiones más recientes de named pueden requerir estos ajustes:
+
+`allow-query     { any; };`
+
+`allow-transfer  { none; };`
+
+`allow-recursion { localhost; };`
+
+`recursion yes;`
+
+
 ## MySQL
 
 `bind-address = 127.0.0.1`
