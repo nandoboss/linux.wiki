@@ -21,7 +21,7 @@ swap = 128 o 256 actualmente. Antiguamente era x2.
 
 **/home** solo hay que separarla en **equipos de escritorio**. No en servidores dedicados.
 
-/boot es a menudo simplemente un directorio en la partición del disco duro principal (o sólo). Sin embargo, puede ser una partición separada. Una partición separada generalmente sólo se utiliza cuando los cargadores de arranque son incapaces de leer el sistema de archivos principal (por ejemplo, SILO no reconoce XFS) u otros problemas que los usuarios no resuelven fácilmente.
+**/boot** es a menudo simplemente un directorio en la partición del disco duro principal (o sólo). Sin embargo, puede ser una partición separada. Una partición separada generalmente sólo se utiliza cuando los cargadores de arranque son incapaces de leer el sistema de archivos principal (por ejemplo, SILO no reconoce XFS) u otros problemas que los usuarios no resuelven fácilmente.
 
 ### Fuente:
 https://en.wikipedia.org/wiki//boot/
