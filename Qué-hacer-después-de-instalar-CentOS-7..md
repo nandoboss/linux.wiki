@@ -16,14 +16,10 @@ https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7
 
 `usuario  ALL=(All)       ALL`
 
-## Instalar Perl
-
-`sudo yum -y install perl`
-
 ## Instalar el grupo "Development Tools".
 
 `yum groupinstall "Development Tools"`
 
 ## Instalar paquetes extras:
 
-`sudo yum -y install wget perl sudo lsof mtr screen nmon numa`
+`sudo yum -y install wget perl sudo htop lsof mtr screen nmon numa`
