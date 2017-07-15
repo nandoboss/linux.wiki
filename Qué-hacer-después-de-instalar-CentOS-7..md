@@ -116,7 +116,7 @@ o
 
 ## Limitar Permisos
 
-`chmod 700 /root`
+`echo "tty1" > /etc/securetty` y `chmod 700 /root`
 
 `chmod 700 /var/log/audit`
 
