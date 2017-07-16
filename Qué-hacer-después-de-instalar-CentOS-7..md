@@ -24,7 +24,7 @@ Es necesario instalar los siguientes paquetes para poder compilar el Kernel en C
 
 `yum -y install hmaccalc`
 
-yum -y install ncurses-devel
+`yum -y install ncurses-devel`
 
 `yum -y install qt-devel`
 
