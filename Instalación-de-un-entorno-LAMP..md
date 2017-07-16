@@ -93,7 +93,7 @@ Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 
 Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de MySQL para funcionar correctamente.
 
-sudo yum -y install mysql-server
+`sudo yum -y install mysql-server`
 
 ## Instalar PHP.
 
