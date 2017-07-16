@@ -17,39 +17,51 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 ## TCP_IN and TCP_OUT / UDP_IN and UDP_OUT
 
 20,21
+
 FTP access.
 
 22
+
 SSH Access.
 
 25, 587
+
 SMTP for EXIM to receive e-mail.
 
 53
+
 DNS (Named), The port for your nameservers. Both TCP and UDP ports should be opened here.
 
 80, 443
+
 Apache traffic, http and https.
 
 110, 993
+
 POP e-mail access.
 
 143, 995
+
 IMAP email access.
 
 3306
+
 MySQL. You should not open this port if you don't want to allow remote MySQL access, as most MySQL scripts are accessed locally.
 
 2083
+
 cPanel Access over an encrypted SSL connection.
 
 2082
+
 cPanel Access over an unencrypted connection.
 
 2087
+
 cPanel WHM Access over an encrypted SSL connection.
 
 2086
+
 cPanel WHM Access over an unencrypted connection.
 
 
