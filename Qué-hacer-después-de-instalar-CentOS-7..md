@@ -233,7 +233,7 @@ o
 
 `passwd -l usuario`
 
-## Disable Network Protocols.
+# Disable Network Protocols
 
 `echo "install dccp /bin/false" > /etc/modprobe.d/dccp.conf`
 
@@ -243,15 +243,13 @@ o
 
 `echo "install tipc /bin/false" > /etc/modprobe.d/tipc.conf`
 
-# Disable Network Protocols
-
 ## Ver los módulos cargados en el Kernel:
 
 `/sbin/lsmod`
 
 ## Para descargar un módulo del kernel:
 
-/sbin/rmmod
+`/sbin/rmmod`
 
 echo "install dccp /bin/true" >> /etc/modprobe.d/modprobe.conf
 
