@@ -105,6 +105,22 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 `yum install php php-fpm mod_fcgid fcgi php-common php-cli php-pear php-pdo php-mysqlnd php-opcache php-gd php-mbstring php-mcrypt php-xml mod_ssl`
 
+vi /etc/httpd/conf.d/php.conf
+
+`<FilesMatch \.php$>`
+
+`#   SetHandler application/x-httpd-php`
+
+`    SetHandler "proxy:fcgi://127.0.0.1:9000"`
+
+`</FilesMatch>`
+
+`systemctl start php-fpm.service`
+
+`systemctl enable php-fpm.service`
+
+`systemctl restart httpd.service`
+
 php-mysqlnd es el nuevo reemplazo de php-mysql.
 
 php-mysqlnd is the better choice. It is a drop-in replacement for the php-mysql extension. Here you can find more information about it.
@@ -129,3 +145,7 @@ Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service
 ### Truco:
 
 `echo '<?php phpinfo(); ?>' > /var/www/html/info.php `
+
+### Fuente:
+
+https://www.kutukupret.com/2016/06/04/centos-7-apache-event-mpm-with-php-fpm/
