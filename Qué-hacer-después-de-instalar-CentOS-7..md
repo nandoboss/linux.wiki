@@ -166,6 +166,23 @@ o
 
 `chmod 705 /usr/bin/wget`
 
+----------------------------
+/bin/chmod 644 /etc/passwd
+
+/bin/chmod 000 /etc/shadow
+
+/bin/chmod 000 /etc/gshadow
+
+chmod 644 /etc/group
+
+chown root:root /etc/passwd
+
+/bin/chown root:root /etc/shadow
+
+chown root:root /etc/gshadow
+
+/bin/chown root:root /etc/group
+
 ## Activar PAM.
 
 ## Activar TCPWrappers.
