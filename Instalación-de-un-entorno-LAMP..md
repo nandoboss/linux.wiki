@@ -75,6 +75,10 @@ Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 
 `sudo httpd -V | grep MPM`
 
+`sudo httpd -V`
+
+`vi /etc/httpd/conf.modules.d/00-mpm.conf`
+
 ### Los diferentes MPM de Apache.
 
 ## Algunos valores para FastCGI.
