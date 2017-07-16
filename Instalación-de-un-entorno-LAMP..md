@@ -43,6 +43,12 @@ En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. 
 
 `sudo yum groupinstall 'Development Tools'`
 
+## Cambiar el hostname.
+
+`sudo vi /etc/sysconfig/network`
+
+`service network restart`
+
 ## Instalar Apache 2.4.
 
 CentOS:
