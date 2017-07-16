@@ -32,7 +32,7 @@ Comprobar Kernel:
 
 `uname -r`
 
-En caso de que se use la versión estandar del kernel:
+En caso de que se use la versión estándar del kernel. La última que compila CentOs 7 es: `3.10.0-514.26.2.el7.x86_64`.
 
 `yum install kernel-devel`
 
