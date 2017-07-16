@@ -32,19 +32,19 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 **SSH Access.**
 
-22
+22 by default. Changue to 2220.
+
+**SMTP for EXIM to receive e-mail.**
 
 25, 587
 
-SMTP for EXIM to receive e-mail.
+**DNS (Named), The port for your nameservers. Both TCP and UDP ports should be opened here.**
 
 53
 
-DNS (Named), The port for your nameservers. Both TCP and UDP ports should be opened here.
+**Apache traffic, http and https.**
 
 80, 443
-
-Apache traffic, http and https.
 
 110, 993
 
