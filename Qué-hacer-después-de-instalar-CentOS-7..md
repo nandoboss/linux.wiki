@@ -20,13 +20,13 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 Es necesario instalar los siguientes paquetes para poder compilar el Kernel en CentOS.
 
-`yum groupinstall "Development Tools"`
+`yum groupinstall "Development Tools"` # Esto asegurará que tenga todas las herramientas requeridas para la compilación.
 
-`yum -y install hmaccalc`
+`yum -y install hmaccalc` # Esto se requiere para proveer las herramientas capaces de calcular valores HMAC para los archivos.
 
-`yum -y install ncurses-devel`
+`yum -y install ncurses-devel` # Esto se requiere para hacer que un comando make *config se ejecute correctamente.
 
-`yum -y install qt-devel`
+`yum -y install qt-devel` # Esto solamente es necesario si desea usar make xconfig en lugar de make gconfig o make menuconfig.
 
 ## Añadir password en GRUB.
 
