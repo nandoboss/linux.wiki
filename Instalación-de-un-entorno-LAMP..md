@@ -103,7 +103,9 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 ## Instalar PHP.
 
-`yum install php php-fpm mod_fcgid fcgi php-common php-cli php-pear php-pdo php-mysqlnd php-opcache php-gd php-mbstring php-mcrypt php-xml mod_ssl`
+`yum install php php-fpm mod_fcgid fcgi php-common php-cli php-pear php-pdo php-mysqlnd php-opcache php-gd php-mbstring php-mcrypt php-xml mod_ssl
+
+php-mysqlnd es el nuevo reemplazo de php-mysql.
 
 `sudo systemctl start php-fpm`
 
