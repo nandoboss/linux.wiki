@@ -14,6 +14,8 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 * Número de activo (si estás trabajando para una empresa, tienes que incluir el número de activo que la empresa utiliza para etiquetar los hosts).
 
+## Remover Plymouth. 
+
 ## Compilar el Kernel.
 
 `su - root`
