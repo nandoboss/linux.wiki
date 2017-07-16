@@ -178,9 +178,7 @@ Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service
 
 Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos mediante el repo EPEL.
 
-`sudo yum install epel-release`
-
-`yum -y install --enablerepo=epel phpmyadmin`
+`sudo yum --enablerepo=epel update && yum -y install --enablerepo=epel phpmyadmin`
 
 ### Truco:
 
