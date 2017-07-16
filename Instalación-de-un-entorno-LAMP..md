@@ -97,6 +97,8 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 ## Instalar MariaDB.
 
+`sudo yum remove mysql-server`
+
 `sudo yum -y install mariadb-server`
 
 ## Instalar PHP.
