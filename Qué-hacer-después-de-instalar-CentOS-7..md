@@ -32,9 +32,13 @@ Comprobar Kernel:
 
 `uname -r`
 
-En caso de que se use la versión estándar del kernel. La última que compila CentOS 7 es: `3.10.0-514.26.2.el7.x86_64`.
+### En caso de que se use la versión estándar del kernel. La última que compila CentOS 7 es: `3.10.0-514.26.2.el7.x86_64`.
 
 `yum install kernel-devel`
+
+### Para un núcleo con Xen:
+
+`yum install kernel-xen-devel`
 
 ## Añadir password en GRUB.
 
