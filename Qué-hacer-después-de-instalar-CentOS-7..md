@@ -18,7 +18,7 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 `su - root`
 
-Es necesario instalar los siguientes paquetes para poder compilar el Kernel en CentOS.
+### Es necesario instalar los siguientes paquetes para poder compilar el Kernel en CentOS.
 
 `yum groupinstall "Development Tools"` # Esto asegurará que tenga todas las herramientas requeridas para la compilación.
 
@@ -32,7 +32,9 @@ Comprobar Kernel:
 
 `uname -r`
 
-### En caso de que se use la versión estándar del kernel. La última que compila CentOS 7 es: `3.10.0-514.26.2.el7.x86_64`.
+### En caso de que se use la versión estándar del kernel. La última que compila CentOS 7 es: 
+
+`3.10.0-514.26.2.el7.x86_64`.
 
 `yum install kernel-devel`
 
