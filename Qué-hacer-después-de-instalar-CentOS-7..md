@@ -28,6 +28,14 @@ Es necesario instalar los siguientes paquetes para poder compilar el Kernel en C
 
 `yum -y install qt-devel` # Esto solamente es necesario si desea usar make xconfig en lugar de make gconfig o make menuconfig.
 
+Comprobar Kernel:
+
+`uname -r`
+
+En caso de que se use la versión estandar del kernel:
+
+`yum install kernel-devel`
+
 ## Añadir password en GRUB.
 
 ## Encriptar el disco duro.
