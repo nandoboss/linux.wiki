@@ -133,7 +133,7 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 `sudo yum --enablerepo=remi install`
 
-`yum install php5-fpm mod_fastcgi php-cli php-common php-pear php-pdo php-mysqlnd php-gd php-mbstring php-xml mod_ssl`
+`yum install php-fpm mod_fastcgi php-cli php-common php-pear php-pdo php-mysqlnd php-gd php-mbstring php-xml mod_ssl`
 
 `yum -y install --enablerepo=epel php-mcrypt`
 
