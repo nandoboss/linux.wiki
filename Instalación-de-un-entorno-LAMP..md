@@ -107,6 +107,19 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 php-mysqlnd es el nuevo reemplazo de php-mysql.
 
+php-mysqlnd is the better choice. It is a drop-in replacement for the php-mysql extension. Here you can find more information about it.
+
+Excerpt from the above-mentioned link:
+
+The mysqlnd library is highly optimized for and tightly integrated into PHP. The MySQL Client Library cannot offer the same optimizations because it is a general-purpose client library.
+
+The mysqlnd library is using PHP internal C infrastructure for seamless integration into PHP. In addition, it is using PHP memory management, PHP Streams (I/O abstraction) and PHP string handling routines. The use of PHP memory management by mysqlnd allows, for example, memory savings by using read-only variables (copy on write) and makes mysqlnd apply to PHP memory limits. Additional advantages include:
+
+* Powerful plugin API to extend feature set
+* Asynchronous, non-blocking queries
+* 150+ performance statistics
+* Powerful plugins
+
 `sudo systemctl start php-fpm`
 
 `sudo systemctl enable php-fpm`
