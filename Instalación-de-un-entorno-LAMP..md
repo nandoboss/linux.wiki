@@ -101,4 +101,10 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 ## Instalar PHP.
 
-sudo yum -y install php-fpm.
+`sudo yum -y install php-fpm`
+
+`sudo systemctl start php-fpm`
+
+`sudo systemctl enable php-fpm`
+
+Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service to /usr/lib/systemd/system/php-fpm.service.
