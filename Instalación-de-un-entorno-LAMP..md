@@ -51,8 +51,6 @@ En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. 
 
 ## Instalar Apache 2.4.
 
-sudo yum -y install httpd
-
 CentOS:
 
 `sudo yum clean all && sudo yum -y update`
@@ -94,6 +92,8 @@ Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 ## Instalar MySQL.
 
 Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de MySQL para funcionar correctamente.
+
+sudo yum -y install mysql-server
 
 ## Instalar PHP.
 
