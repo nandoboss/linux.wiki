@@ -14,7 +14,7 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 * Número de activo (si estás trabajando para una empresa, tienes que incluir el número de activo que la empresa utiliza para etiquetar los hosts).
 
-## TCP_IN and TCP_OUT / UDP_IN and UDP_OUT
+## TCP_IN and TCP_OUT / UDP_IN and UDP_OUT.
 
 20,21
 
