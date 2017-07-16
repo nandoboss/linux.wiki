@@ -286,6 +286,8 @@ echo "install tipc /bin/true" >> /etc/modprobe.d/modprobe.conf
 
 https://wiki.centos.org/HowTos/OS_Protection
 
+https://access.redhat.com/discussions/1588813
+
 https://highon.coffee/blog/security-harden-centos-7/
 
 https://help.directadmin.com/item.php?id=115
