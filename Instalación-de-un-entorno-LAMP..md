@@ -142,6 +142,12 @@ The mysqlnd library is using PHP internal C infrastructure for seamless integrat
 
 Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service to /usr/lib/systemd/system/php-fpm.service.
 
+## Instalar phpMyAdmin.
+
+Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos mediante el repo EPEL.
+
+`yum -y install --enablerepo=epel phpmyadmin`
+
 ### Truco:
 
 `echo '<?php phpinfo(); ?>' > /var/www/html/info.php `
