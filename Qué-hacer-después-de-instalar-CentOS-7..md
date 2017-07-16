@@ -84,9 +84,11 @@ o
 
 `sysctl -w net.ipv6.conf.default.disable_ipv6=1`
 
+`sudo sysctl -p`
+
 Comprobar los valores de IPv6 de los parámetros disponibles en el kernel:
 
-`sysctl -a | grep ipv6 | more`
+`sudo sysctl -a | grep ipv6 | more`
 
 ### Comprobar con:
 
