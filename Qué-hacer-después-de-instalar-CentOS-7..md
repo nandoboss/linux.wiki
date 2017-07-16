@@ -351,6 +351,11 @@ o
 
 Datagram Congestion Control Protocol (DCCP) se implementa en el kernel de linux a partir de la versión Linux 2.6.14. Se recomienda desactivarlo por seguridad.
 
+### CVE DCCP:
+
+CVE-2017-6074 kernel: use after free in dccp protocol:
+https://access.redhat.com/security/cve/cve-2017-6074
+
 `echo "install sctp /bin/false" > /etc/modprobe.d/sctp.conf`
 
 `echo "install rds /bin/false" > /etc/modprobe.d/rds.conf`
