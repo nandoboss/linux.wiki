@@ -249,9 +249,16 @@ o
 
 `/sbin/lsmod`
 
+## Para descargar un módulo del kernel:
+
+/sbin/rmmod
+
 echo "install dccp /bin/true" >> /etc/modprobe.d/modprobe.conf
+
 echo "install sctp /bin/true" >> /etc/modprobe.d/modprobe.conf
+
 echo "install rds /bin/true" >> /etc/modprobe.d/modprobe.conf
+
 echo "install tipc /bin/true" >> /etc/modprobe.d/modprobe.conf
 
 ## Enable UMASK 077.
