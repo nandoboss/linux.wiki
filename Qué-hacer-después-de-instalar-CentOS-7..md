@@ -74,15 +74,7 @@ Como root:
 
 Ejecutar los siguientes comandos como root **"UID0"**:
 
-`echo 1 > /proc/sys/net/ipv6/conf/all/disable_ipv6`
-
-`echo 1 > /proc/sys/net/ipv6/conf/default/disable_ipv6`
-
-o
-
-`sysctl -w net.ipv6.conf.all.disable_ipv6=1`
-
-`sysctl -w net.ipv6.conf.default.disable_ipv6=1`
+`lsmod | grep ipv6`
 
 `sudo sysctl -p`
 
