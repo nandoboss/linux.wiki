@@ -28,11 +28,13 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 **FTP access.**
 
-20,21
+20, 21.
+
+20/TCP: FTP-Data.
 
 **SSH Access.**
 
-22 by default. Changue to 2220.
+22 by default. Changue to 2220 for increase security.
 
 **SMTP for EXIM to receive e-mail.**
 
