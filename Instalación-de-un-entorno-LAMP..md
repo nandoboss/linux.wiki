@@ -108,3 +108,11 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 `sudo systemctl enable php-fpm`
 
 Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service to /usr/lib/systemd/system/php-fpm.service.
+
+### Trucos:
+
+`cd /var/www`
+
+`mkdir directorio`
+
+`touch /var/www/directorio/phpinfo.php && echo '<?php phpinfo(); ?>'`
