@@ -233,7 +233,7 @@ o
 
 `passwd -l usuario`
 
-## Disable Uncommon Protocols.
+## Disable Network Protocols.
 
 `echo "install dccp /bin/false" > /etc/modprobe.d/dccp.conf`
 
@@ -242,6 +242,17 @@ o
 `echo "install rds /bin/false" > /etc/modprobe.d/rds.conf`
 
 `echo "install tipc /bin/false" > /etc/modprobe.d/tipc.conf`
+
+# Disable Network Protocols
+
+## Ver los módulos cargados en el Kernel:
+
+`/sbin/lsmod`
+
+echo "install dccp /bin/true" >> /etc/modprobe.d/modprobe.conf
+echo "install sctp /bin/true" >> /etc/modprobe.d/modprobe.conf
+echo "install rds /bin/true" >> /etc/modprobe.d/modprobe.conf
+echo "install tipc /bin/true" >> /etc/modprobe.d/modprobe.conf
 
 ## Enable UMASK 077.
 
