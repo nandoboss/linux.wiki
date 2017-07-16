@@ -111,4 +111,4 @@ Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service
 
 ### Trucos:
 
-echo '<?php phpinfo(); ?>' > /var/www/html/info.php 
+`echo '<?php phpinfo(); ?>' > /var/www/html/info.php `
