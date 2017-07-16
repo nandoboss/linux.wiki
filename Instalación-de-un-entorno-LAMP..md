@@ -105,17 +105,25 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 ### Instalar EPEL.
 
+`yum -y install epel-release`
+
+`sed -i.bak 's/enabled=1/enabled=0/g' /etc/yum.repos.d/epel.repo`
+
+`yum repolist`
+
+`yum -y install --enablerepo=epel`
+
 ### Instalar REMI.
 
 `wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm`
 
 `sudo rpm -Uvh remi-release-7*.rpm`
 
-`vi /etc/yum.repos.d/remi.repo`
-
-`enabled=0`
+`sed -i.bak 's/enabled=1/enabled=0/g' /etc/yum.repos.d/remi.repo`
 
 `yum repolist`
+
+
 
 ### Instalar paquetes con el repo EMI:
 
