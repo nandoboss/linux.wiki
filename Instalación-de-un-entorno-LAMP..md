@@ -51,6 +51,8 @@ En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. 
 
 ## Instalar Apache 2.4.
 
+sudo yum -y install httpd
+
 CentOS:
 
 `sudo yum clean all && sudo yum -y update`
