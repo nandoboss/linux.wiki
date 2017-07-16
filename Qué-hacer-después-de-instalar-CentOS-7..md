@@ -282,6 +282,8 @@ echo "install tipc /bin/true" >> /etc/modprobe.d/modprobe.conf
 
 `perl -npe 's/umask\s+0\d2/umask 077/g' -i /etc/csh.cshrc`
 
+## Identificar los binarios SUID y SGID no deseados.
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
