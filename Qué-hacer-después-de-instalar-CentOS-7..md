@@ -26,13 +26,13 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 ## TCP_IN and TCP_OUT / UDP_IN and UDP_OUT.
 
+**FTP access.**
+
 20,21
 
-FTP access.
+**SSH Access.**
 
 22
-
-SSH Access.
 
 25, 587
 
