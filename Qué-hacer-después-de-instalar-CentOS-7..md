@@ -266,6 +266,8 @@ o
 
 # Disable Network Protocols
 
+`cat /etc/modprobe.d/modprobe.conf`
+
 `echo "install dccp /bin/false" > /etc/modprobe.d/dccp.conf`
 
 `echo "install sctp /bin/false" > /etc/modprobe.d/sctp.conf`
