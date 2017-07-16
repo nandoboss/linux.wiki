@@ -337,6 +337,8 @@ o
 
 `echo "install dccp /bin/false" > /etc/modprobe.d/dccp.conf`
 
+Datagram Congestion Control Protocol (DCCP) se implementa en el kernel de linux a partir de la versión Linux 2.6.14. Se recomienda desactivarlo por seguridad.
+
 `echo "install sctp /bin/false" > /etc/modprobe.d/sctp.conf`
 
 `echo "install rds /bin/false" > /etc/modprobe.d/rds.conf`
