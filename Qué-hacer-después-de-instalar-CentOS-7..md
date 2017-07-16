@@ -164,6 +164,8 @@ o
 
 `chmod 705 /usr/bin/perl`
 
+`chmod 705 /usr/bin/python`
+
 `chmod 705 /usr/bin/wget`
 
 ## Activar PAM.
@@ -184,7 +186,6 @@ Las versiones más recientes de named pueden requerir de estos ajustes:
 `allow-recursion { localhost; };`
 
 `recursion yes;`
-
 
 ## MySQL
 
