@@ -316,6 +316,14 @@ echo "install tipc /bin/true" >> /etc/modprobe.d/modprobe.conf
 
 ## Identificar los binarios SUID y SGID no deseados.
 
+Eliminar los siguientes módulos:
+
+/sbin/lsmod
+
+/sbin/rmod
+
+`iptable_nat`
+
 ### Fuente:
 
 https://wiki.centos.org/HowTos/OS_Protection
