@@ -14,6 +14,20 @@ Cada vez que realizes un proceso de hardening en Linux deberas crear un nuevo do
 
 * Número de activo (si estás trabajando para una empresa, tienes que incluir el número de activo que la empresa utiliza para etiquetar los hosts).
 
+## Compilar el Kernel.
+
+`su - root`
+
+Es necesario instalar los siguientes paquetes para poder compilar el Kernel en CentOS.
+
+`yum groupinstall "Development Tools"`
+
+`yum -y install hmaccalc`
+
+yum -y install ncurses-devel
+
+`yum -y install qt-devel`
+
 ## Añadir password en GRUB.
 
 ## Encriptar el disco duro.
