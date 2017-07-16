@@ -103,7 +103,7 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 ## Instalar PHP.
 
-`yum install php php-fpm mod_fcgid fcgi php-common php-cli php-pear php-pdo php-mysqlnd php-opcache php-gd php-mbstring php-mcrypt php-xml mod_ssl`
+`yum install php php-fpm mod_fcgid fcgi php-common php-cli php-pear php-pdo php-mysqlnd php-gd php-mbstring php-mcrypt php-xml mod_ssl`
 
 vi /etc/httpd/conf.d/php.conf
 
@@ -145,6 +145,8 @@ Created symlink from /etc/systemd/system/multi-user.target.wants/php-fpm.service
 ## Instalar phpMyAdmin.
 
 Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos mediante el repo EPEL.
+
+`sudo yum install epel-release`
 
 `yum -y install --enablerepo=epel phpmyadmin`
 
