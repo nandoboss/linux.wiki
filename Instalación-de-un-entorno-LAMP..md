@@ -111,7 +111,9 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 `yum repolist`
 
-`yum -y install --enablerepo=epel`
+`yum -y install --enablerepo=epel paquete`
+
+`yum --enablerepo=epel update`
 
 ### Instalar REMI.
 
@@ -123,7 +125,9 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 `yum repolist`
 
+`yum -y install --enablerepo=remi paquete`
 
+`yum --enablerepo=remi update`
 
 ### Instalar paquetes con el repo EMI:
 
