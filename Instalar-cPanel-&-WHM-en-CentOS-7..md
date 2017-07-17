@@ -62,7 +62,7 @@ Hay que tener la licencia activa y verificar la misma una vez que haya finalizad
 
 ## Disable SELinux permanently.
 
-sed -i 's/SELINUX=enforcing/SELINUX=disabled/' /etc/selinux/config
+`sed -i 's/SELINUX=enforcing/SELINUX=disabled/' /etc/selinux/config`
 
 o
 
