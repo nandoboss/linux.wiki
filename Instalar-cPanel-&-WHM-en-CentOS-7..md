@@ -54,13 +54,17 @@ Hay que tener la licencia activa y verificar la misma una vez que haya finalizad
 
 `sudo iptables-save > ~/firewall.rules`
 
-`sudo systemctl stop firewalld.service`
+`sudo systemctl stop firewalld`
 
-`sudo systemctl disable firewalld.service`
+`sudo systemctl disable firewalld`
 
-`sudo systemctl status firewalld.service`
+`sudo systemctl status firewalld`
 
 ## Disable SELinux permanently.
+
+sed -i 's/SELINUX=enforcing/SELINUX=disabled/' /etc/selinux/config
+
+o
 
 ### Editamos el archivo de configuración de SELinux y ponemos: SELINUX=**disabled**.
 
@@ -92,7 +96,7 @@ Hay que tener la licencia activa y verificar la misma una vez que haya finalizad
 
 ### Hacemos un reboot a la máquina:
 
-`sudo reboot`
+`reboot`
 
 ### Y a continuación verificamos el estado de SELinux mediante el siguiente comando:
 
