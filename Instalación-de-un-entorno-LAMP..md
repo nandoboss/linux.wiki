@@ -182,6 +182,8 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 ### Truco:
 
+`echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
+
 `echo '<?php phpinfo(); ?>' > /var/www/html/info.php `
 
 ### Fuente:
