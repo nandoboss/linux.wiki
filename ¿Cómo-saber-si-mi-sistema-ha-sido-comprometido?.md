@@ -26,4 +26,4 @@ En Debian:
 
 ## ¿Es posible pillar al ciberdelincuente?
 
-No. Lo más probable es que el cibedelincuente, en caso de que se trate de un ataque deliverado, use una VPN más TOR y su dirección IP sea de otro país. En otras palabras. No es posible identificar a un posible atacante.
+No. Lo más probable es que el cibedelincuente, en caso de que se trate de un ataque deliverado, use una VPN más TOR y su dirección IP sea de otro país. En otras palabras. No es posible identificar a un posible atacante mediante los logs.
