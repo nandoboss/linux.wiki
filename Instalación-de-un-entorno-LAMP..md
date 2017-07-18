@@ -69,8 +69,6 @@ CentOS:
 
 `sudo systemctl status httpd`
 
-`sudo systemctl stop httpd`
-
 ### ¿Cómo elegir un MPM?
 
 Actualmente se está usando el MPM Event para montar servidores web bajo Apache. **MPM Event** es el módulo de **Apache** que actualmente ofrece un mayor rendimiento. Bastante similar a la velocidad de despacho que puede alcanzar el webserver ligero **Nginx**. **Nginx** es ideal para servir contenido estático.
