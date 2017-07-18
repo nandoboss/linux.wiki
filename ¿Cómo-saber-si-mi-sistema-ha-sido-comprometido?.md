@@ -1,3 +1,5 @@
+## Primero de todo: ¿Porqué ha sido comprometido mi ssistema?
+
 Para saber si nuestro servidor ha sido comprometido podemos realizar las siguientes actuaciones:
 
 ## Bruteforce SSH attacks.
