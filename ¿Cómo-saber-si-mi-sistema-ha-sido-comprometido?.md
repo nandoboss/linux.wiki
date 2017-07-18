@@ -23,3 +23,7 @@ En Debian:
 ## Detectar Inyecciones SQL en los logs de Apache.
 
 `access.log` `error.log` `access.log`
+
+¿Es posible pillar al ciberdelincuente?
+
+No. Lo más probable es que el cibedelincuente en caso de un ataque deliverado use una VPN más TOR y su dirección IP sea de otro país.
