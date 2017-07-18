@@ -1,5 +1,7 @@
 Para saber si nuestro servidor ha sido comprometido podemos realizar las siguientes actuaciones:
 
+Si usted detecta en los logs de su sistema ataques de fuerza bruta por ssh compruebe:
+
 En CentOS
 
 `sudo tail -f /var/log/secure`
