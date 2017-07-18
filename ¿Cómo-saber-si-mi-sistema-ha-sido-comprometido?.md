@@ -6,6 +6,8 @@
 
 * No se han actualizado los CMS.
 
+* En caso de que sea un desarrollo propio el programador no ha pasado una auditoría o un test de intrusión de forma regular.
+
 Para saber si nuestro servidor ha sido comprometido podemos realizar las siguientes actuaciones:
 
 ## Bruteforce SSH attacks.
