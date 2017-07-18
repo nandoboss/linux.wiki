@@ -226,11 +226,21 @@ Si tienes el SELinux activado en CentOS 7:
 
 ## Instalar Webmin:
 
+### Descargamos el paquete .rpm de Webmin en el path `/var/tmp` :
+
 `cd /var/tmp`
 
 `sudo wget http://prdownloads.sourceforge.net/webadmin/webmin-1.850-1.noarch.rpm`
 
-### Instalar las dependencias para Webmin:
+### Descargamos la llave:
+
+sudo wget http://www.webmin.com/jcameron-key.asc
+
+### Se aplica la llave:
+
+`sudo rpm --import jcameron-key.asc`
+
+### Instalamos las dependencias para Webmin:
 
 `sudo yum -y update && sudo yum -y install perl perl-Net-SSLeay openssl perl-IO-Tty perl-Encode-Detect`
 
@@ -239,6 +249,14 @@ Si tienes el SELinux activado en CentOS 7:
 ### Instalamos Webmin:
 
 `rpm -U webmin-1.850-1.noarch.rpm`
+
+`Abrimos el puerto 10000 para Webmin en el firewall:`
+
+sudo firewall-cmd --permanent --add-port=10000/tcp
+
+Hacemos un reload de las reglas del firewall:
+
+`sudo firewall-cmd --reload`
 
 ## Trucos:
 
