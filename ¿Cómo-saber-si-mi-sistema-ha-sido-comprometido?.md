@@ -1,5 +1,7 @@
 Para saber si nuestro servidor ha sido comprometido podemos realizar las siguientes actuaciones:
 
+Bruteforce SSH attacks.
+
 Si usted detecta en los logs de su sistema ataques de fuerza bruta por ssh compruebe:
 
 En CentOS
@@ -10,4 +12,4 @@ En Debian:
 
 `sudo tail -f /var/log/auth.log`
 
-Detectar Inyecciones SQL en los logs de Apache:
+## Detectar Inyecciones SQL en los logs de Apache.
