@@ -214,7 +214,7 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 `firewall-cmd --reload `
 
-### Truco:
+## Trucos:
 
 `echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
 
