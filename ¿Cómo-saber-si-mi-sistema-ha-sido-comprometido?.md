@@ -24,6 +24,10 @@ En Debian:
 
 `sudo tail -f /var/log/auth.log`
 
+## Detectar una posible inundación SYN Flood.
+
+`sudo netstat -ant | grep SYN_RECV | wc -l`
+
 ## Detectar Inyecciones SQL en los logs de Apache.
 
 `access.log` `error.log` `access.log`
