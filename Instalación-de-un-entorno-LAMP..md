@@ -224,6 +224,22 @@ Si tienes el SELinux activado en CentOS 7:
 
 `sudo setsebool -P ftpd_full_access on`
 
+## Instalar Webmin:
+
+`cd /var/tmp`
+
+`sudo wget http://prdownloads.sourceforge.net/webadmin/webmin-1.850-1.noarch.rpm`
+
+### Instalar las dependencias para Webmin:
+
+`sudo yum -y update && sudo yum -y install perl perl-Net-SSLeay openssl perl-IO-Tty perl-Encode-Detect`
+
+`sudo yum clean all`
+
+### Instalamos Webmin:
+
+`rpm -U webmin-1.850-1.noarch.rpm`
+
 ## Trucos:
 
 `sudo echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
