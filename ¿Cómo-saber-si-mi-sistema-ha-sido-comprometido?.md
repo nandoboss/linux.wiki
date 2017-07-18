@@ -30,7 +30,7 @@ En Debian:
 
 ## Detectar Inyecciones SQL en los logs de Apache.
 
-`access.log` `error.log` `access.log`
+`access.log` `error.log`
 
 ## ¿Es posible pillar al ciberdelincuente?
 
