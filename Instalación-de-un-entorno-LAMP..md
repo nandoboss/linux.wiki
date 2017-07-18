@@ -248,7 +248,7 @@ Si tienes el SELinux activado en CentOS 7:
 
 ### Instalamos Webmin:
 
-`rpm -U webmin-1.850-1.noarch.rpm`
+`sudo rpm -U webmin-1.850-1.noarch.rpm`
 
 ### Abrimos el puerto 10000 para Webmin en el firewall:
 
