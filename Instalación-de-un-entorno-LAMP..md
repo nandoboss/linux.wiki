@@ -182,7 +182,11 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 `sudo yum --enablerepo=epel update && sudo yum --enablerepo=epel -y install pure-ftpd`
 
-`vi /etc/pure-ftpd/pure-ftpd.conf`
+`sudo vi /etc/pure-ftpd/pure-ftpd.conf`
+
+sudo systemctl start pure-ftpd
+
+sudo systemctl enable pure-ftpd
 
 ### Truco:
 
