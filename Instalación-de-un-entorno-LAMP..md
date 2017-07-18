@@ -250,11 +250,11 @@ Si tienes el SELinux activado en CentOS 7:
 
 `rpm -U webmin-1.850-1.noarch.rpm`
 
-`Abrimos el puerto 10000 para Webmin en el firewall:`
+### Abrimos el puerto 10000 para Webmin en el firewall:
 
-sudo firewall-cmd --permanent --add-port=10000/tcp
+`sudo firewall-cmd --permanent --add-port=10000/tcp`
 
-Hacemos un reload de las reglas del firewall:
+### Hacemos un reload de las reglas del firewall:
 
 `sudo firewall-cmd --reload`
 
