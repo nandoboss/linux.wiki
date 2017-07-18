@@ -13,3 +13,5 @@ En Debian:
 `sudo tail -f /var/log/auth.log`
 
 ## Detectar Inyecciones SQL en los logs de Apache.
+
+`access.log` `error.log` `access.log`
