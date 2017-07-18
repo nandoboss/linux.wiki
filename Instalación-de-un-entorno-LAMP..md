@@ -214,6 +214,10 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 `firewall-cmd --reload `
 
+Si tienes el SELinux activado en CentOS 7:
+
+`setsebool -P ftpd_full_access on`
+
 ## Trucos:
 
 `echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
