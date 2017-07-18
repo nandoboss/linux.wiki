@@ -234,7 +234,7 @@ Si tienes el SELinux activado en CentOS 7:
 
 ### Descargamos la llave:
 
-sudo wget http://www.webmin.com/jcameron-key.asc
+`sudo wget http://www.webmin.com/jcameron-key.asc`
 
 ### Se aplica la llave:
 
