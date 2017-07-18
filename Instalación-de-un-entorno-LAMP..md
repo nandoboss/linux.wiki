@@ -208,6 +208,12 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 `sudo systemctl enable pure-ftpd`
 
+### Añadir reglas en firewalld:
+
+`firewall-cmd --add-service=ftp --permanent`
+
+`firewall-cmd --reload `
+
 ### Truco:
 
 `echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
