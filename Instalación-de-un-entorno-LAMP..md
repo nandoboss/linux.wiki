@@ -67,7 +67,7 @@ En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. 
 
 `sudo vi /etc/sysconfig/network`
 
-`service network restart`
+`sudo service network restart`
 
 ## Instalar Apache 2.4
 
@@ -101,7 +101,7 @@ Por defecto en **Apache** viene configurado el **MPM** **Prefork**.
 
 `sudo httpd -V`
 
-`vi /etc/httpd/conf.modules.d/00-mpm.conf`
+`sudo vi /etc/httpd/conf.modules.d/00-mpm.conf`
 
 ### Los diferentes MPM de Apache.
 
@@ -123,39 +123,39 @@ Es necesario instalar el MySQL antes que el PHP. Pues PHP requiere librerías de
 
 ### Instalar EPEL.
 
-`yum -y install epel-release`
+`sudo yum -y install epel-release`
 
-`sed -i.bak 's/enabled=1/enabled=0/g' /etc/yum.repos.d/epel.repo`
+`sudo sed -i.bak 's/enabled=1/enabled=0/g' /etc/yum.repos.d/epel.repo`
 
-`yum repolist`
+`sudo yum repolist`
 
-`yum -y install --enablerepo=epel paquete`
+`sudo yum -y install --enablerepo=epel paquete`
 
-`yum --enablerepo=epel update`
+`sudo yum --enablerepo=epel update`
 
 ### Instalar REMI.
 
-`wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm`
+`sudo wget http://rpms.famillecollet.com/enterprise/remi-release-7.rpm`
 
 `sudo rpm -Uvh remi-release-7*.rpm`
 
-`sed -i.bak 's/enabled=1/enabled=0/g' /etc/yum.repos.d/remi.repo`
+`sudo sed -i.bak 's/enabled=1/enabled=0/g' /etc/yum.repos.d/remi.repo`
 
-`yum repolist`
+`sudo yum repolist`
 
-`yum -y install --enablerepo=remi paquete`
+`sudo yum -y install --enablerepo=remi paquete`
 
-`yum --enablerepo=remi update`
+`sudo yum --enablerepo=remi update`
 
 ### Instalar paquetes con el repo EMI:
 
 `sudo yum --enablerepo=remi install`
 
-`yum install php-fpm mod_fastcgi php-cli php-common php-pear php-pdo php-mysqlnd php-gd php-mbstring php-xml mod_ssl`
+`sudo yum install php-fpm mod_fastcgi php-cli php-common php-pear php-pdo php-mysqlnd php-gd php-mbstring php-xml mod_ssl`
 
-`yum -y install --enablerepo=epel php-mcrypt`
+`sudo yum -y install --enablerepo=epel php-mcrypt`
 
-vi /etc/httpd/conf.d/php.conf
+`sudo vi /etc/httpd/conf.d/php.conf`
 
 `<FilesMatch \.php$>`
 
@@ -165,11 +165,13 @@ vi /etc/httpd/conf.d/php.conf
 
 `</FilesMatch>`
 
-`systemctl start php-fpm.service`
+`sudo systemctl start php-fpm.service`
 
-`systemctl enable php-fpm.service`
+`sudo systemctl enable php-fpm.service`
 
-`systemctl restart httpd.service`
+`sudo systemctl restart httpd.service`
+
+### Sobre php-mysqlnd.
 
 php-mysqlnd es el nuevo reemplazo de php-mysql.
 
@@ -210,19 +212,19 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 ### Añadir reglas en firewalld:
 
-`firewall-cmd --add-service=ftp --permanent`
+`sudo firewall-cmd --add-service=ftp --permanent`
 
-`firewall-cmd --reload `
+`sudo firewall-cmd --reload `
 
 Si tienes el SELinux activado en CentOS 7:
 
-`setsebool -P ftpd_full_access on`
+`sudo setsebool -P ftpd_full_access on`
 
 ## Trucos:
 
-`echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
+`sudo echo "ServerName localhost" >> /etc/httpd/conf.d/servername.conf`
 
-`echo '<?php phpinfo(); ?>' > /var/www/html/info.php `
+`sudo echo '<?php phpinfo(); ?>' > /var/www/html/info.php `
 
 ### Fuente:
 
