@@ -1,6 +1,7 @@
 ## Primero de todo: ¿Por qué ha sido comprometido mi sistema?
 
 No se han aplicado las actualizaciones ni los parches de seguridad correspondientes.
+El OS no ha sido correctamente segurizado.
 No se han actualizado los CMS.
 
 Para saber si nuestro servidor ha sido comprometido podemos realizar las siguientes actuaciones:
