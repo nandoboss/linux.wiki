@@ -2,9 +2,9 @@ Para saber si nuestro servidor ha sido comprometido podemos realizar las siguien
 
 ## Bruteforce SSH attacks.
 
-Si usted detecta en los logs de su sistema ataques de fuerza bruta por ssh compruebe:
+Si usted detecta en los logs de su sistema ataques de fuerza bruta a través de ssh compruebe en los logs:
 
-En CentOS
+En CentOS:
 
 `sudo tail -f /var/log/secure`
 
