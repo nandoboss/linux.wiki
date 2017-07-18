@@ -43,13 +43,33 @@ En CentOS basta con instalar el grupo **"Development Tools"** mediante **YUM**. 
 
 `sudo yum groupinstall 'Development Tools'`
 
+## Instalar el plugin fastestmirror.
+
+`sudo yum install yum-plugin-fastestmirror`
+
+### Editar /etc/yum/pluginconf.d/fastestmirror.conf
+
+`sudo vi /etc/yum/pluginconf.d/fastestmirror.conf`
+
+`[main]`
+
+`verbose = 0`
+
+`socket_timeout = 3`
+
+`enabled = 1`
+
+`hostfilepath = /var/cache/yum/timedhosts.txt`
+
+`maxhostfileage = 1`
+
 ## Cambiar el hostname.
 
 `sudo vi /etc/sysconfig/network`
 
 `service network restart`
 
-## Instalar Apache 2.4.
+## Instalar Apache 2.4
 
 CentOS:
 
@@ -184,9 +204,9 @@ Por defecto en CentOS 7 no viene el paquete de phpMyAdmin en yum. Lo instalamos 
 
 `sudo vi /etc/pure-ftpd/pure-ftpd.conf`
 
-sudo systemctl start pure-ftpd
+`sudo systemctl start pure-ftpd`
 
-sudo systemctl enable pure-ftpd
+`sudo systemctl enable pure-ftpd`
 
 ### Truco:
 
