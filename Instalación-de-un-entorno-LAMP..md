@@ -272,4 +272,4 @@ Si tienes el SELinux activado en CentOS 7:
 
 ### Fuente:
 
-https://www.kutukupret.com/2016/06/04/centos-7-apache-event-mpm-with-php-fpm/
+https://blog.remirepo.net/post/2014/03/28/PHP-FPM-and-HTTPD-2.4-improvement
