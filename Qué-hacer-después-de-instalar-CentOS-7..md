@@ -123,6 +123,20 @@ Puedes usar LUKS.
 
 https://ferranvillalba.wordpress.com/2017/07/15/configurar-la-red-en-centos-7-con-ip-estatica/
 
+`sudo systemctl status NetworkManager.service`
+
+`sudo systemctl stop NetworkManager.service`
+
+`sudo systemctl disable NetworkManager.service`
+
+`sudo rpm -qa | less`
+
+`sudo rpm -q NetworkManager-team-1.4.0-20.el7_3.x86_64z`
+
+`sudo rpm -e NetworkManager-team-1.4.0-20.el7_3.x86_64z`
+
+`reboot `
+
 ## Instalar el repositorio EPEL.
 
 https://github.com/nandoboss/linux/wiki/Instalar-el-repositorio-EPEL-en-CentOS-7-m%C3%A1s-cPanel-&-WHM.
