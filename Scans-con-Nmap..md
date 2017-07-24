@@ -18,6 +18,6 @@ ClamAV
 
 etc.
 
-sudo su
+`sudo su`
 
-nmap -sM -v -A <ip>
+`nmap -sM -v -A <ip>`
