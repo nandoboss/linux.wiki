@@ -1,5 +1,7 @@
 NOTA: Algunos servicios como el de Incapsula bloquean los scans de Nmap.
 
+¿Qué tipos de scans hacen los hactivistas de Anonymous o un cracker o ciberdelincuente? Pues hacen uso de el SYN Stealth.
+
 Detectar WAF.
 
 Scans TCP.
@@ -15,3 +17,7 @@ Usuario Anónimo FTP.
 ClamAV
 
 etc.
+
+sudo su
+
+nmap -sM -v -A <ip>
